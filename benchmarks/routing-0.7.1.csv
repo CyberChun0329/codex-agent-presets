@@ -1,0 +1,75 @@
+id,parent_id,scenario,economy,balance,quality,extra-quality,benchmark,qualification
+01,,Independently acceptable deliverable; branch not yet determined,Sol/M,Sol/M,Sol/H,Astra/H,,Use only when a deliverable can be accepted independently.
+02,01,Prescribed work: obtain a determinate result from explicit instructions,Terra/M,Terra/M,Terra/H,Terra/H,,
+03,02,Direct reading or literal operation on source material,Terra/M,Terra/M,Terra/H,Terra/H,,
+04,03,"Read, copy, count, or replace fixed values in text or structured data",Luna/M,Luna/H,Luna/H,Luna/H,,Check directly against source values.
+05,03,"Read labels, positions, or relations visible only in an image",Terra/M,Terra/H,Terra/H,Terra/H,MMMU-Pro,Indirect reference; benchmark also requires reasoning.
+06,02,Map or merge records under complete rules,Luna/H,Luna/H,Luna/H,Luna/H,,Verify each item against the rules.
+07,02,Return a source list meeting fixed selection criteria,Terra/M,Terra/M,Terra/H,Terra/H,,Check coverage within the specified source scope.
+08,02,Return the result of a specified operation,Terra/M,Terra/M,Terra/H,Terra/H,,Accept against specified target values or checks.
+09,01,Evidence and explanation: provide evidence or conclusions about an existing question,Sol/M,Sol/M,Sol/H,Astra/H,,
+10,09,Select sources judged sufficient to cover the question,Sol/M,Sol/M,Sol/H,Astra/H,,Assess coverage and authority; comparable tier costs are unavailable.
+11,09,Explain existing facts or behavior,Sol/M,Sol/M,Sol/H,Astra/H,,
+12,11,Combine facts already stated in supplied material,Terra/M,Sol/M,Sol/M,Sol/M,GDP.pdf,Source-constrained question answering; refer to complete pass rate.
+13,11,Trace bounded code or runtime behavior,Terra/H,Terra/H,Terra/H,Terra/H,SWE-Atlas-QnA-AA; ITBench-AA,References for repository questions and offline incident diagnosis respectively.
+14,11,Reconstruct conflicting facts or interacting paths,Terra/Max,Sol/X,Sol/Max,Astra/Max,MLCR-AA,Cross-record reference; verify code paths against actual behavior.
+15,14,Reconstruct a sequence of events,Terra/Max,Sol/X,Sol/Max,Astra/Max,MLCR-AA,Indirect reference for non-medical timelines.
+16,15,Reconstruct a history from fragmented medical records with itemized citations and accuracy and completeness checks,Terra/Max,Sol/X,Sol/Max,Astra/Max,MLCR-AA,Check completeness and claims against the records.
+17,14,Reconstruct execution across components,Terra/Max,Sol/X,Sol/Max,Astra/Max,ITBench-AA; ReviewBench,Incident diagnosis and review omissions are related references; matched costs are unavailable.
+18,09,Compare a deliverable with an accepted reference,Terra/H,Terra/H,Terra/H,Terra/H,,"Use the accepted source, specification, or example."
+19,18,Check content or behavior against a reference,Terra/H,Terra/H,Terra/H,Terra/H,,Check agreed requirements and differences item by item.
+20,18,Check presentation against a reference,Terra/H,Terra/H,Terra/H,Terra/H,Image-to-WebDev,Checks rendered output; generation benchmark does not price independent review.
+21,09,Evaluate evidence,Sol/M,Sol/M,Sol/H,Astra/H,,
+22,21,"Reconcile quantities, definitions, and periods",Sol/M,Sol/M,Sol/H,Astra/H,AA-AnalystAgent,Reference for quantitative analysis across tables and documents.
+23,22,"Calculate a verifiable answer across tables and documents, judging definitions and exceptions",Sol/M,Sol/M,Sol/H,Astra/H,AA-AnalystAgent,pass^5 requires five correct runs; corresponding total cost is unavailable.
+24,21,"Interpret shapes, spatial relationships, or trends identifiable from an image",Sol/M,Sol/M,Sol/H,Astra/H,VIALS-AA,Indirect reference for general image interpretation.
+25,24,Use life-science experimental images as evidence to answer a domain question,Sol/M,Sol/M,Sol/H,Astra/H,VIALS-AA,pass^3 requires three correct runs.
+26,21,"Assess support, counterevidence, and scope of claims",Sol/M,Sol/M,Sol/H,Astra/H,,Apply the given framework; comparable cross-domain tier costs are unavailable.
+27,09,Explain the meaning or result of established rules,Sol/M,Sol/M,Sol/H,Astra/H,,
+28,27,Explain the meaning and scope of a general rule,Sol/M,Sol/M,Sol/H,Astra/H,Harvey LAB-AA,Full case work is an indirect reference; check the rule and its scope.
+29,27,"Decide a case using interacting rules, exceptions, and decisive facts",Sol/M,Sol/M,Sol/H,Astra/H,,Inherits general rule interpretation; see the case-file condition below.
+30,29,Produce a case-file assessment requiring rule coverage and material record-error checks,Sol/H,Sol/Max,Sol/Max,Astra/H,Harvey LAB-AA v1.1,Assess strict pass and material record errors separately; Balance may use Sol/H when avoiding record errors takes priority and coverage is reviewable.
+31,09,"Solve a difficult question independently, accepted by final answer",Sol/M,Sol/M,Astra/H,Astra/Max,HLE-Diamond,Accuracy and cost per question for difficult fixed-answer questions.
+32,31,Mathematical final answer,Sol/M,Sol/M,Astra/H,Astra/Max,,A final answer alone does not establish comparability with ArXivMath.
+33,32,Research mathematics with comparable offline tools and only an independently checkable final answer,Sol/M,Sol/M,Astra/H,Sol/Max,ArXivMath,The Extra Quality choice applies only when the task already warrants Max. The benchmark compared two Max settings.
+34,31,Other verifiable professional answer,Sol/M,Sol/M,Astra/H,Astra/Max,,
+35,34,Tool-assisted research-level physics accepted by fixed answer,Sol/M,Sol/M,Astra/H,Astra/Max,CritPt v2 Difficult,"Astra/M is an available option in all four tiers when tool assistance, research level, and fixed-answer acceptance all apply."
+36,34,Financial modeling under a given valuation framework accepted by final numerical answer,Sol/M,Sol/M,Astra/H,Astra/Max,Vals Finance Agent v2.1,Max settings are compared; lower tiers lack a tier-by-tier comparison.
+37,01,"Implementation, operations, and recovery: deliver a working, usable, or effective result under an established goal",Terra/M,Sol/H,Sol/X,Astra/X,,
+38,37,Write prose with settled content and claims,Terra/H,Terra/H,Terra/H,Terra/H,,OpenAI recommends Terra for natural writing; matched quality and cost comparisons are unavailable.
+39,37,Software behavior,Terra/M,Terra/H,Terra/H,Terra/H,,"If the assignment delivers a substantial browser 3D scene or interaction judged on its experience, use node 71 and its matching child for the model and effort."
+40,39,Implementation accepted within a component boundary,Terra/M,Terra/H,Terra/H,Terra/H,FrontierCode-AA 2.0,Repository score is indirect; component-only results are not separately published.
+41,40,Implement newly agreed behavior,Terra/M,Terra/H,Terra/H,Terra/H,FrontierCode-AA 2.0,Verify new behavior and tests; benchmark does not price this change separately.
+42,40,Fix behavior that violates an existing agreement,Terra/M,Terra/H,Terra/H,Terra/H,SWE-bench,Issue repair and patch verification are related; component-only tier costs are unavailable.
+43,40,Refactor while preserving existing behavior,Terra/M,Terra/H,Terra/H,Terra/H,,Verify preserved behavior and regressions; matched comparisons are unavailable.
+44,39,Integration accepted across components,Terra/H,Sol/M,Sol/Max,Astra/X,FrontierCode-AA 2.0; PatchBench,Run the real cross-component path. The 3D condition at node 39 also applies here.
+45,44,Endpoints independently verifiable against established interfaces,Terra/H,Sol/M,Sol/Max,Astra/X,,Also verify the real call chain; costs for this decomposition are not isolated.
+46,44,Endpoints require shared state or ordering before effective verification,Terra/H,Sol/M,Sol/Max,Astra/X,,"Establish shared state or ordering, then verify the full chain; optimal model and team size are unmeasured."
+47,37,Completed tool workflow,Terra/M,Sol/H,Sol/X,Astra/X,,
+48,47,Update a permission- or state-constrained system through a known workflow,Terra/M,Sol/M,Sol/H,Astra/Max,AutomationBench-AA,Assess target completion and permission or state violations separately.
+49,48,Final state of one system,Terra/M,Sol/M,Sol/H,Astra/Max,EnterpriseOps-Gym-AA,Final-state checks are relevant; costs are not separated by system count.
+50,48,Consistent state across multiple systems,Terra/M,Sol/M,Sol/H,Astra/Max,AutomationBench-AA; EnterpriseOps-Gym-AA,Useful for acceptance checks; matched cross-system tier costs are unavailable.
+51,47,Find a delivery path using tool feedback,Terra/M,Sol/H,Sol/X,Astra/X,LifeVal; AA Robotics Sim,Robotics reference uses different success and cost denominators.
+52,37,Editable model that preserves constraints when inputs change,Terra/M,Sol/H,Sol/X,Astra/X,,Change inputs and verify dependencies in the native application.
+53,52,"Numerical relationships among formulas, references, and scenarios",Terra/M,Sol/H,Sol/X,Astra/X,Vals Finance Agent,Recalculate and check formula dependencies; final-answer benchmark does not test workbook editability.
+54,52,"Spatial relationships among geometry, dimensions, and assemblies",Terra/M,Sol/H,Sol/X,Astra/X,,Check relationships in the deliverable; native-model iterative validation is a narrower condition.
+55,54,Iteratively modify parametric CAD and check constraints in the native model,Terra/M,Sol/X,Sol/Max,Astra/X,BenchCAD 2.1 Core,No Terra observation under matching conditions.
+56,37,Restore an unfamiliar runtime environment and repeat the recovery check,Terra/H,Sol/H,Sol/H,Astra/X,Terminal-Bench 4.1,mini-swe-agent results are indirect; accept using the task-specific recovery check.
+57,37,Produce and validate a scientific computation using an established method,Terra/H,Sol/M,Sol/H,Astra/X,Terminal-Bench-Science,Compare success and cost within each execution environment.
+58,57,Acceptance determined by numerical error or stability,Terra/H,Sol/H,Sol/H,Astra/X,Terminal-Bench-Science,Use Balance Sol/H when error or stability determines acceptance. A convergence check alone uses the scientific computation default.
+59,57,Acceptance determined by an estimate and its statistical uncertainty,Terra/H,Sol/M,Sol/H,Astra/X,,Verify estimate and uncertainty; tier costs for this work are not separately available.
+60,01,"Design, method, and derivation: construct a new proposal, design, or proof for independent acceptance",Sol/H,Sol/H,Astra/H,Astra/H,,
+61,60,Rules or research methods,Sol/H,Sol/H,Astra/H,Astra/H,,
+62,61,"Define system contracts, rules, or evaluation criteria",Sol/H,Sol/H,Astra/H,Astra/H,,Check whether the resulting agreement determines behavior; matched tier comparison is unavailable.
+63,61,"Jointly design assumptions, methods, and observables",Sol/X,Sol/X,Astra/X,Astra/Max,,Check whether selected observations can test the assumptions; matched tier comparison is unavailable.
+64,60,"Difficult derivation, proof, or counterexample",Sol/X,Sol/Max,Astra/Max,Astra/Max,,Acceptance requires a valid argument.
+65,64,Deliver a mathematical argument or counterexample verifiable step by step,Sol/X,Sol/Max,Astra/Max,Astra/Max,BrokenArXiv,Related to identifying flawed propositions and reasons; does not price general proof quality.
+66,64,Deliver a formal argument or counterexample checked by a specified proof assistant,Sol/X,Sol/Max,Astra/Max,Astra/Max,ArXivLean,Not all proof assistants are comparable with Lean tasks.
+67,66,Complete a given Lean declaration and verify the target statement and proof,Sol/X,Sol/Max,Astra/Max,Astra/Max,ArXivLean,The archived comparison includes per-problem results for two Max settings.
+68,60,Original visual or interaction design,Sol/H,Sol/H,Astra/H,Astra/H,,
+69,68,Visual communication for reading and understanding,Sol/H,Sol/H,Astra/H,Astra/H,,Accept according to audience understanding of hierarchy and meaning; matched tier costs are unavailable.
+70,68,Interaction design centered on a two-dimensional interface,Sol/H,Sol/H,Sol/X,Astra/H,Arena WebDev Frontend,Frontend generation preferences; archived snapshot lacks a same-panel comparison of 6.2 M/H/X.
+71,68,Browser design centered on a three-dimensional scene or key 3D interaction,Sol/Max,Sol/Max,Sol/Max,Sol/Max,Arena WebDev 3D; AA-3D,Also applies to implementation under node 39 when the substantial 3D experience itself is graded. Local asset replacements and unrelated code use their own route.
+72,71,Accept a standalone scene and its internal interaction,Sol/Max,Sol/Max,Sol/Max,Sol/Max,,Use general 3D candidates unless the narrower brief and fidelity conditions apply.
+73,72,Build one high-fidelity interactive scene from a clear visual brief,Sol/Max,Sol/Max,Astra/Max,Astra/Max,AA-3D,"Requires one scene, a clear brief, and fidelity and interaction polish to determine acceptance; benchmark does not isolate fidelity gains."
+74,71,Accept a complete experience including user flows outside the scene,Sol/Max,Sol/Max,Sol/Max,Sol/Max,Arena WebDev 3D,Economy may use Terra/Max when the user prioritizes lower cost and explicitly accepts lower quality.

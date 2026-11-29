@@ -26,6 +26,10 @@ Run the same frontier calculation on the additional results.
 python3 -B benchmarks/compare_refresh.py > /tmp/codex-v0.7.0-refresh.csv
 ```
 
+## v0.7.1 routing
+
+The [v0.7.1 routing table](routing-0.7.1.csv) lists the current defaults. [0.7.1 observations](routing-evidence-0.7.1.csv) preserve the selected Arena and MathArena scores and their cost bases; the AA scene inputs remain in [frontend.csv](frontend.csv). Arena costs are median per battle; MathArena costs are token-price estimates for one run per problem. The 6.2 models carry a post-release warning on the MathArena constituent cohorts; training exposure is unknown. See the [evidence discussion](../EVIDENCE.md#frontend-design-and-implementation) for scope and limits.
+
 ## Compare the v0.7.0 defaults
 
 The [routing table](routing-0.7.0.csv) lists the four defaults for every task,
@@ -41,7 +45,7 @@ python3 -B benchmarks/compare_routing.py --output /tmp/codex-v0.7.0-tradeoffs.cs
 python3 -B benchmarks/compare_budget.py --output /tmp/codex-v0.7.0-budgets.csv
 ```
 
-The offline comparison checks the routing table against the four profiles and
+The offline comparison uses the archived v0.7.0 routing table and
 reports score and cost differences from Balance, the observed Pareto frontier
 and the conditional preference intervals. It applies these calculations within
 each selected source, metric and unit. Use the source CSV to inspect the other
@@ -171,7 +175,7 @@ First match the remaining work and acceptance requirements to relevant evidence.
 Balance chooses a competitive quality/cost compromise using those comparisons. Economy accepts less quality margin where the requirements permit it. Quality and Extra Quality accept larger task-relevant premiums. There is no fitted universal `v` for the four profiles, no automatic maximum-ratio selection, and no requirement to change pair at every tier. [The design explanation](../EVIDENCE.md#choosing-the-balance-defaults) gives concrete Balance choices and the four-profile heavy-synthesis example.
 
 The historical 32 branch comparisons use the v0.5.0 defaults. The current routing
-comparison uses the v0.7.0 defaults. Native application quality, rework, handoff
+comparison uses the v0.7.0 defaults; the current mapping is v0.7.1. Native application quality, rework, handoff
 cost and subscription usage remain unmeasured.
 
 ## Cost units and exclusions

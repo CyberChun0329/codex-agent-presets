@@ -23,7 +23,7 @@
 | 困难代码集成 | 跨组件变更且预期行为已明确时，Balance 用 Sol/Medium。在 AA FrontierCode 上，它拿到 41.40% 的评分点，每题 $0.458，Economy 的 Terra/High 为 37.46%、$0.392。Quality 用 Sol/Max（44.38%、$1.30），Extra Quality 用 Astra/Xhigh（48.95%、$3.75）。在 PatchBench 上，Astra/Xhigh 和 Astra/Max 同为 79.7%，每题分别为 $2.45 和 $4.18。 |
 | 重证据综合 | 在 AA MLCR 上，Economy、Balance、Quality 和 Extra Quality 所用组合的通过率分别为 30.56%（Terra/Max，每题 $0.06395）、35.00%（Sol/Xhigh，$0.08963）、37.22%（Sol/Max，$0.10856）和 39.44%（Astra/Max，$0.42003）。费用均按 AA 客户端的分词计价公式复算。该评测要求答案完整且准确。单看准确性，Sol/Max 为 98.89%，Astra/Max 为 96.67%。验收更重视事实准确性时可选 Sol/Max。医疗记录题可为证据综合提供参考，独立审查耦合代码行为仍需要审查任务的证据。 |
 
-补充表列出来源报告的费用，并说明复算或估算的依据。[评测结果](benchmarks/quality-6.2.csv) · [补充结果与费用估算](benchmarks/task-tradeoffs-6.2.csv) · [分工与证据对照表](benchmarks/routing-0.7.0.csv)
+补充表列出来源报告的费用，并说明复算或估算的依据。[评测结果](benchmarks/quality-6.2.csv) · [补充结果与费用估算](benchmarks/task-tradeoffs-6.2.csv) · [当前分工对照表](benchmarks/routing-0.7.1.csv) · [0.7.1 观测](benchmarks/routing-evidence-0.7.1.csv)
 
 ### Quality 的四类任务怎么分
 
@@ -42,7 +42,7 @@
 
 原创 2D 界面要决定视觉或交互并在浏览器中验证时，Balance 和 Economy 用 Sol/High。已有设计与行为规范的局部实现，Economy 用 Terra/Medium。Quality 的原创界面默认用 Sol/Xhigh，视觉设计本身是主要验收项时用 Astra/High。Extra Quality 默认用 Astra/High，多个相互影响的页面或流程需要一并设计和测试时用 Xhigh。这些默认依据工作特点和 [OpenAI 的设计建议](https://developers.openai.com/api/docs/guides/model-selection)。[WebDev Arena Frontend](https://arena.ai/leaderboard/code/webdev/frontend) 和 [Image-to-WebDev](https://arena.ai/leaderboard/code/image-to-webdev) 分别提供前端生成与参考图还原的评测。11 月 20 日的 WebDev 快照补入了 6.2 Max 档数据。目前仍缺少 6.2 的 Medium、High 和 Xhigh 对照。[WebDev 得分与费用](benchmarks/benchmark-refresh-6.2.csv)
 
-AA-3D 用 55 个 Three.js 场景进行人工盲评。Sol/Max 为 1259.28 Elo，每场景约 $3.77。Astra/Max 为 1317.62 Elo，每场景约 $15.29。两项费用均按 AA 图表输入复算。Balance 和 Economy 选 Sol/Max。Quality 也默认用 Sol/Max，明确要求较高视觉保真度和成熟交互时选 Astra/Max。Extra Quality 默认用 Astra/Max。榜单没有 Terra 的结果，也没有两款 6.2 的较低推理档结果。[AA-3D](https://artificialanalysis.ai/evaluations/aa-3d) · [得分与费用输入](benchmarks/frontend.csv)
+对按整体体验验收的可操作浏览器 3D 应用，Arena 3D 快照中 Sol/Max 为 1869 分、中位费用 $1.49/次对战，Astra/Max 为 1818 分、$5.50，Terra/Max 为 1731 分、$0.70。Extra Quality 选 Sol/Max；Economy 在明确接受质量退让以降低典型费用时可选 Terra/Max。Arena 的 3D 请求及人工偏好分不能与 AA-3D 直接比较。对给定明确视觉简报、以高视觉保真度和精细交互为主要验收的单场景，AA-3D 的 55 个 Three.js 简报中 Sol/Max 为 1259.28 Elo、$3.77/场景，Astra/Max 为 1317.62、$15.29；费用按图表输入复算。满足上述单场景条件时，Quality 和 Extra Quality 均选 Astra/Max。这一任务边界依据题集相似度判断，并非隔离应用与场景差异的对照实验。两榜均未给出这些 6.2 模型的较低档结果。[Arena 3D](https://arena.ai/leaderboard/code/webdev/3d) · [AA-3D](https://artificialanalysis.ai/evaluations/aa-3d) · [观测数据](benchmarks/routing-evidence-0.7.1.csv) · [AA 费用输入](benchmarks/frontend.csv)
 
 AA-3D 的七个子场景能看出差异。在按对手等权的票数胜率上，Astra 在游戏、运动与驾驶组领先 Sol 9.3 个百分点，Sol 在故事与幻想组领先 4.5 个百分点。每组有 5 到 10 个场景，胜率是对其他对手的平均值，也没有对应的分组费用。是否值得加价，仍要结合交付要求的视觉和交互质量。[AA-3D 分场景结果](https://artificialanalysis.ai/evaluations/aa-3d)
 
@@ -84,6 +84,8 @@ Vals 发布的 Astra 与 Sol Max 档结果在各指数的差距不同。科学�
 Coding Agent Index v2.1 的分项表现支持分别比较仓库问答和终端执行。在同一 Codex 环境中，Sol/High、Xhigh、Max 在 SWE-Atlas-QnA-AA 的通过率分别为 **50.54%、51.34%、46.24%**，在 Terminal-Bench 4.1 则为 **53.54%、57.58%、58.08%**。4.1 对 4.0 的同一批 66 道题重新评分。包括 FrontierCode-AA 2.0 在内的整套评测，平均 API 费用分别为每题 **$0.764、$0.898、$1.216**。独立的跨组件审查仍需用审查任务评估。[Coding Agent Index 方法](https://artificialanalysis.ai/methodology/coding-agents-benchmarking/) · [Codex 成绩](benchmarks/codex-agent-2.1.csv)
 
 **允许保留未知的问答。** AA-Omniscience v1.1 上，Astra/Medium 的净分为 44.77，准确率为 64.17%，每题 $0.00673。Sol/Max 为 40.37、61.63%、每题 $0.05284。净分计入答对的得分并扣除错误答案的分数。允许弃答的知识问答值得考虑 Astra/Medium。查找和核实来源的能力需用取证任务另行评估。[AA-Omniscience](https://artificialanalysis.ai/evaluations/omniscience) · [对照数据](benchmarks/task-tradeoffs-6.2.csv)
+
+**数学答案与证明。** 对与 ArXivMath 相近、原本就要 Max、使用相近的离线数学工具且只验收可独立核对的最终答案的难题，Extra Quality 选 Sol/Max。MathArena 对 8–10 月题集等权汇总，Sol/Max 为 97.37%、估算 $0.59/题，Astra/Max 为 96.74%、$2.08；157 题的净差为 1 题。持续证明、推导或反例搜索仍走证明分工。53 道 9 月 ArXivLean 题中，Astra/Max 为 79.25%、$5.10/题，Sol/Max 为 71.70%、$2.02；配对差异不确定：仅 Astra 通过 5 题，仅 Sol 通过 1 题（双侧精确 McNemar 检验 p = 0.219）。MathArena 标记两款 6.2 模型发布晚于对应题集，训练数据是否包含这些题目未知。费用是该平台按 token 价格估算的单次每题费用。这些观测不能证明普遍优劣。[MathArena 对照](https://matharena.ai/models/compare) · [观测数据](benchmarks/routing-evidence-0.7.1.csv)
 
 **求解研究级物理题。** 在 CritPt v2 困难子集上，Astra/Medium 得分为 67.5%，每题 $0.1928。High 与 Max 同为 71.5%，每题分别为 $0.4471 和 $1.2756。得分和费用均对应困难子集，支持在验收明确、可借助工具的求解任务中考虑 Medium。完整题集使用不同的题目分母。[CritPt v2](https://artificialanalysis.ai/evaluations/critpt-v2) · [完整题集与困难子集对照](benchmarks/task-tradeoffs-6.2.csv)
 

@@ -1,6 +1,6 @@
 # Codex Agent Presets
 
-**v0.7.0** · [简体中文](README.zh-CN.md)
+**v0.7.1** · [简体中文](README.zh-CN.md)
 
 See how [industry evidence and task budgets](INDUSTRY.md) inform each preset's choices.
 
@@ -45,8 +45,13 @@ the same task categories.
 4. **Design, method or derivation** covers deciding what to build or measure,
    creating an original design, and developing a proof.
 
-Keep decisions that depend on each other with one owner. Checks that can be
-judged independently can run in parallel.
+Each category has a default model and effort. Follow a narrower branch when its
+acceptance conditions fit. If one deliverable fits several branches equally well,
+use their common parent's default.
+
+For a component change, the owner tests the behavior and fixes issues in scope.
+When correctness depends on several components working together, one owner tests
+the real end-to-end path and reruns it after integration fixes.
 
 ## Why these defaults?
 
@@ -65,7 +70,8 @@ premiums for gains that matter to the task. Several profiles can share the same 
 | Hard questions with a fixed answer | Sol/Medium | Sol/Medium | Astra/High | Astra/Max |
 | Demanding code integration | Terra/High | Sol/Medium | Sol/Max | Astra/Xhigh |
 | Original 2D interface design | Sol/High | Sol/High | Sol/Xhigh | Astra/High |
-| Complex interactive 3D in the browser | Sol/Max | Sol/Max | Sol/Max | Astra/Max |
+| Interactive browser 3D judged on the whole experience | Sol/Max | Sol/Max | Sol/Max | Sol/Max |
+| Single interactive 3D scene with a visual brief, judged on fidelity and interaction polish | Sol/Max | Sol/Max | Astra/Max | Astra/Max |
 | Bounded extraction that requires reading an image | Terra/Medium | Terra/High | Terra/High | Terra/High |
 | Recovery of an unfamiliar terminal environment with a repeatable check | Terra/High | Sol/High | Sol/High | Astra/Xhigh |
 
@@ -77,10 +83,15 @@ Balance uses Sol/High when error or stability determines acceptance. Extra
 Quality can use Astra/Max when directly relevant evidence supports an accuracy
 gain worth the cost.
 
-For editable workbooks, presentations and documents, use end-to-end tools when
-figuring out how to assemble or verify the file determines acceptance, even
-with a supplied layout. See the [full routing table](benchmarks/routing-0.7.0.csv)
-and the [benchmark evidence](EVIDENCE.md).
+The 3D rows apply to design or implementation when the substantial 3D experience itself is graded.
+For a whole 3D app, Economy can use Terra/Max when the user explicitly accepts
+lower quality to reduce cost. For research mathematics that already warrants Max,
+Extra Quality uses Sol/Max when the tools are comparable to ArXivMath and only the
+final answer is graded. A difficult proof still uses Astra/Max.
+
+The [full routing tree](benchmarks/routing-0.7.1.csv) gives the four defaults at
+each stopping point and the closest benchmarks. The [evidence guide](EVIDENCE.md)
+explains how the scores and costs inform those choices.
 
 ### Model and data
 
@@ -110,7 +121,7 @@ usage limits.
 Paste this prompt into Codex:
 
 ```text
-Install Codex Agent Presets v0.7.0 from the matching ZIP if I supply one. Otherwise use the official v0.7.0 tag at:
+Install Codex Agent Presets v0.7.1 from the matching ZIP if I supply one. Otherwise use the official v0.7.1 tag at:
 https://github.com/CyberChun0329/codex-agent-presets
 If the tag is unavailable, ask me for the matching ZIP. Use that same version and source for every file.
 
@@ -123,9 +134,11 @@ After selection, read only profiles/<chosen-profile>.md and the agents/cqp_*.tom
 
 Global targets are AGENTS.md, config.toml and agents/ under $CODEX_HOME (default ~/.codex). Project targets are <project>/AGENTS.md, <project>/.codex/config.toml and <project>/.codex/agents/.
 
-Before writing, check that the selected profile has a complete marked block for the chosen tier and v0.7.0 and that all eight role files are present. For a supplied ZIP, compare its SHA-256 with the official digest if available. Stop before writing if any check fails.
+Before writing, check that the selected profile has a complete marked block for the chosen tier and v0.7.1 and that all eight role files are present. For a supplied ZIP, compare its SHA-256 with the official digest if available. Stop before writing if any check fails.
 
 Check which guidance, roles and model would apply in the intended directory after the change. If higher-priority files or settings such as AGENTS.override.md or a project preset, disabled subagents, project trust or the instruction byte limit would prevent the selected preset from taking effect, report the specific blocker and wait for my decision before writing. Keep those files and settings unless I authorize a change.
+
+If adding AGENTS.md would shadow an active fallback instruction file, or a preset role path or name conflicts with an unrelated role definition, report the conflict and wait for my decision. Existing copies of the selected preset's role files can be updated in place.
 
 Add the complete selected profile to AGENTS.md using its start/end markers. Replace the existing marked block when present; preserve all text outside it. Copy the eight role files to the selected scope's agents/.
 

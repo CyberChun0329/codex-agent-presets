@@ -1,5 +1,15 @@
 # Changelog / 版本记录
 
+## 0.7.1
+
+### English
+
+- Shorten all four presets and refine task routing with defaults at every level.
+
+### 简体中文
+
+- 精简四档指引，细化任务分类，每一层都可直接选型。
+
 ## 0.7.0
 
 ### English

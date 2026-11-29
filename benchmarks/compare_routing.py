@@ -1,6 +1,5 @@
 """Compare the v0.7.0 task defaults within their selected benchmark panels."""
 import argparse
-import re
 from collections import defaultdict
 from pathlib import Path
 
@@ -15,7 +14,6 @@ EFFORTS = {'M': 'medium', 'H': 'high', 'X': 'xhigh', 'Max': 'max'}
 PAIRS = {(model, effort): f'{name}/{level}'
          for name, model in MODELS.items() for level, effort in EFFORTS.items()
          if (name, level) != ('Luna', 'Max')}
-ROW = re.compile(r'^\| (.*?) \| (\w+/\w+) \|$', re.M)
 
 
 def read_panels(keys):
@@ -61,12 +59,10 @@ def compare():
     labels = [route['task'] for route in routes]
     if len(labels) != len(set(labels)):
         raise ValueError('Duplicate task in routing table')
-    for profile in PROFILES:
-        actual = ROW.findall((HERE.parent / 'profiles' / f'{profile}.md').read_text(
-            encoding='utf-8'))
-        expected = [(route['task'], route[profile]) for route in routes]
-        if actual != expected:
-            raise ValueError(f'Routing table differs from {profile} profile')
+    for route in routes:
+        for profile in PROFILES:
+            if route[profile] not in PAIRS.values():
+                raise ValueError(f'Unknown v0.7.0 pair for {route["task"]} / {profile}: {route[profile]}')
 
     fields = ('data_file', 'source', 'benchmark', 'metric', 'unit')
     keys = [tuple(route[k] for k in fields) for route in routes]
