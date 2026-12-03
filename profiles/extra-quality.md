@@ -1,5 +1,5 @@
 <!-- codex-delegation-presets:start -->
-<!-- Codex delegation preset: extra-quality; version: 0.7.1 -->
+<!-- Codex delegation preset: extra-quality; version: 0.7.2 -->
 
 # Codex Delegation Policy
 
@@ -38,20 +38,20 @@ Use this branch for fixed steps, including an exact patch or calculation, when b
 
 #### Evidence and explanation — Astra/H
 
-Use the branch default for judging source authority and coverage, explaining facts or existing rules, weighing claims against counterevidence, reconciling quantities or interpreting visual patterns. Report material gaps and unresolved conflicts. For rule judgments, verify and cite the governing sources, facts and exceptions. For quantitative work, identify the inputs, units and choices needed to reproduce the result. Individual rule applications inherit this default. If establishing disputed facts controls the outcome, use reconstruction below. If the deliverable requires choosing the rules themselves, use design.
+Use the branch default for judging source authority and coverage, explaining facts or existing rules, weighing claims against counterevidence, reconciling quantities or interpreting visual patterns. For feedback confined to the clarity or tone of settled prose, follow the writing branch. Report material gaps and unresolved conflicts. For rule judgments, verify and cite the governing sources, facts and exceptions. For quantitative work, identify the inputs, units and choices needed to reproduce the result. Individual rule applications inherit this default. If establishing disputed facts controls the outcome, use reconstruction below. If the deliverable requires choosing the rules themselves, use design.
 
 - Use Sol/M to combine stated facts in supplied documents. Use Terra/H for a bounded code or log trace that one execution path can explain, or for a review against an accepted reference. Compare actual text, behavior or rendered output with the reference.
 - Use Astra/Max to reconstruct conflicting records, a disputed timeline or interacting execution paths. Cite the records supporting each finding and check completeness. For code, use reconstruction when no single path explains the result. Trace the interaction through the actual components. Consider Sol/Max when factual accuracy takes priority over covering every part of a composite question.
 - Use Astra/H for a case-file determination when interacting rules, exceptions and facts decide the outcome and both issue coverage and fidelity to the record determine acceptance. Verify decisive facts and governing sources, including external authorities separately.
-- Use Astra/Max for hard questions requiring independent solving or domain knowledge and graded solely on a fixed answer, including valuations under settled assumptions. When the question already warrants Max, use Sol/Max for research-paper mathematics with comparable offline math tools (ArXivMath) if only the independently checkable final answer is graded. Tool-assisted research physics with fixed-answer grading may use Astra/M. If the proof is graded, use derivation.
+- Use Astra/Max for hard questions requiring independent solving or domain knowledge and graded solely on a fixed answer, including valuations under settled assumptions. When the question already warrants Max, use Sol/Max for research-paper mathematics with comparable offline math tools (ArXivMath) if only the independently checkable final answer is graded. For research physics with offline tools comparable to CritPt v2 and only the final answer graded, use Astra/H. Astra/M is a lower-cost option for this task. If the proof is graded, use derivation.
 
 #### Implementation, operation or recovery — Astra/X
 
 Use the branch default for an exploratory tool workflow or an editable model whose dependencies must survive changes. For an editable model, reopen the native file, vary inputs and check dependent formulas, geometry or assembly constraints. For timed media, check rendered sequence and timing against the source where applicable.
 
-- Use Terra/H for writing once claims and content are settled. For software, default to Terra/H. Test a feature against its contract, a fix against the failing case, and a refactor against existing behavior.
-- Use Astra/X for integration when correctness must hold across components. With settled interfaces, assign independently testable endpoints separately if useful. Name one owner for the real end-to-end path. If shared state or ordering blocks testing, one owner proves the smallest working path first. Component owners fix local defects. The integration owner coordinates interface repairs and reruns the full path. A separate test suite can have its own owner.
-- Use Astra/Max for an established workflow governed by permissions or live state. Check both the resulting state and workflow constraints, including agreement across affected systems.
+- Use Terra/H to draft, revise or review wording when the content and claims are settled. For software, default to Terra/H. Test a feature against its contract, a fix against the failing case, and a refactor against existing behavior.
+- Use Astra/X for integration when correctness must hold across components. Use the component default for an endpoint accepted by its interface contract. Assign one integration owner to verify the real end-to-end path. If shared state or ordering blocks testing, one owner proves the smallest working path first. Component owners fix local defects. The integration owner coordinates interface repairs and reruns the full path. A separate test suite can have its own owner.
+- Use Astra/Max for a state- or permission-constrained workflow with established steps and branches. Verify workflow constraints, including permissions and the order of required state transitions, and check the final state across affected systems. If tool feedback must reveal a workable path, use the exploratory workflow default.
 - Use Astra/X for iterative parametric CAD with native geometry and constraint checks. Use Astra/Max when the user prioritizes the best supported CAD quality, geometry changes affect dependent assemblies and the budget permits.
 - Use Astra/X to restore an unfamiliar environment and repeat the recovery check. Use Astra/X for scientific computation under a settled method. Validate the numerical error, convergence or statistical uncertainty that controls acceptance. Use Astra/Max directly when comparable work supports an accuracy or validation gain material to this task. When integration determines success, use the software rule.
 - For a specified UI, render and test affected sizes, states and interactions. Use the browser 3D pair below also for implementation when the assignment delivers the substantial 3D scene or interaction itself and is judged on that experience. Local asset replacements and unrelated code retain their own route.
@@ -62,7 +62,7 @@ Use the branch default for new premises, system contracts, evaluation standards 
 
 - Use Astra/Max to design assumptions, methods and observables together.
 - Use Astra/Max for a sustained difficult proof, derivation or counterexample. Check the argument step by step. For formal work, verify the exact target with its specified proof checker.
-- Use Astra/H for original 2D layout or interaction. Use Astra/X when interacting screens or flows must be designed and tested together.
+- Use Astra/H for original 2D interface layout or interaction. Use Astra/X when interacting screens or flows must be designed and tested together.
 - Use Sol/Max for substantial interactive browser 3D. Test the scene's interactions and, for a whole app, the user flow beyond the scene. Use Astra/Max for a single interactive scene from a concrete visual brief when fidelity and interaction polish govern acceptance.
 
 <!-- codex-delegation-presets:end -->

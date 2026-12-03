@@ -1,6 +1,6 @@
 # Codex Agent Presets
 
-**v0.7.1** · [English](README.md)
+**v0.7.2** · [English](README.md)
 
 了解[行业证据和任务预算](INDUSTRY.zh-CN.md)如何影响四档选型。
 
@@ -23,12 +23,14 @@
 
 1. **按既定要求处理**，例如直接读取无歧义的数据、按完整规则筛选或映射、执行已明确的步骤。范围预先界定、筛选标准可直接应用的来源查找，可交给 scout。
 2. **取证与解释**，例如判断哪些来源能回答开放问题、汇集文档中明示的事实、适用规则、消解证据之间的冲突。
-3. **实现、操作与恢复**，例如修改代码、按状态约束操作、恢复可用的工作环境。
+3. **实现、操作与恢复**，例如修改代码、按状态约束操作、恢复可用的工作环境。已有步骤覆盖当前情况时走既定流程，需要试用工具找出可行路径时走探索分支。
 4. **设计、方法或推导**，例如决定要做什么或如何度量、原创设计、构造证明。
 
 每个类别都有默认模型和推理档位。交付物符合更具体的验收条件时，再往下细分。一份成果同样符合几个分支、难以区分时，采用它们共同父节点的默认组合。
 
-改动单个组件时，由其负责人测试行为并修复职责范围内的问题。如果必须连起多个组件才能判断结果是否正确，就由一位负责人验证真实的端到端路径，并在集成修复后重跑。
+内容和论点已定，只需指出表达不清或语气不当之处时，走写作分支。需要判断来源能支持哪些论点时，走取证与解释分支。
+
+端点负责人采用单组件实现的默认组合，测试接口契约并修复组件内的问题。如果必须连起多个组件才能判断结果是否正确，就由一位负责人验证真实的端到端路径，并在集成修复后重跑。
 
 ## 为什么这样分工？
 
@@ -42,6 +44,7 @@
 | 需要探索环境并按反馈调整的工具任务 | Terra/Medium | Sol/High | Sol/Xhigh | Astra/Xhigh |
 | 科学计算与验证 | Terra/High | Sol/Medium | Sol/High | Astra/Xhigh |
 | 答案固定的困难问答 | Sol/Medium | Sol/Medium | Astra/High | Astra/Max |
+| 可用与 CritPt 相当的离线工具、只验最终答案的研究级物理题 | Sol/Medium | Sol/Medium | Astra/High | Astra/High |
 | 困难代码集成 | Terra/High | Sol/Medium | Sol/Max | Astra/Xhigh |
 | 原创 2D 界面设计 | Sol/High | Sol/High | Sol/Xhigh | Astra/High |
 | 按整体体验验收的浏览器交互式 3D | Sol/Max | Sol/Max | Sol/Max | Sol/Max |
@@ -53,7 +56,7 @@ Sol 和 Astra 使用 GPT-6.2，Terra 使用 GPT-6.1，Luna 使用 GPT-6。各预
 
 以实质性的 3D 体验本身为验收对象时，设计和实现都适用表中的 3D 分工。对于整款 3D 应用，用户明确愿意牺牲质量换取更低成本时，Economy 可选 Terra/Max。原本就需要 Max 的研究数学题，若工具条件与 ArXivMath 相近且只验最终答案，Extra Quality 用 Sol/Max。困难证明仍用 Astra/Max。
 
-[完整分工树](benchmarks/routing-0.7.1.csv)列出每个停点的四档默认组合与对口评测。[评测依据](EVIDENCE.zh-CN.md)解释如何用成绩和成本选型。
+[完整分工树](benchmarks/routing-0.7.2.csv)列出每个停点的四档默认组合与对口评测。[评测依据](EVIDENCE.zh-CN.md)解释如何用成绩和成本选型。
 
 ### 评价模型与数据
 
@@ -77,7 +80,7 @@ Sol 和 Astra 使用 GPT-6.2，Terra 使用 GPT-6.1，Luna 使用 GPT-6。各预
 将下面这段提示词交给 Codex：
 
 ```text
-请安装 Codex Agent Presets v0.7.1。如果我提供了对应的 ZIP，就从该 ZIP 安装；否则使用以下仓库的官方 v0.7.1 标签：
+请安装 Codex Agent Presets v0.7.2。如果我提供了对应的 ZIP，就从该 ZIP 安装；否则使用以下仓库的官方 v0.7.2 标签：
 https://github.com/CyberChun0329/codex-agent-presets
 如果标签还不可用，向我索取对应的 ZIP。全部文件使用同一来源、同一版本。
 
@@ -90,7 +93,7 @@ https://github.com/CyberChun0329/codex-agent-presets
 
 全局目标为 $CODEX_HOME 下的 AGENTS.md、config.toml 和 agents/（默认 ~/.codex）；项目目标为 <project>/AGENTS.md、<project>/.codex/config.toml 和 <project>/.codex/agents/。
 
-写入前，确认预设的起止标记完整、档位和版本为所选档位和 v0.7.1，并确认八个角色文件齐全。如果我提供了 ZIP 且有官方 SHA-256，就核对摘要。任何一项核验失败时，先停止写入。
+写入前，确认预设的起止标记完整、档位和版本为所选档位和 v0.7.2，并确认八个角色文件齐全。如果我提供了 ZIP 且有官方 SHA-256，就核对摘要。任何一项核验失败时，先停止写入。
 
 检查改动后，预期工作目录会应用哪些指引、角色和模型。如果 AGENTS.override.md、项目预设等更高优先级的文件或设置，或子代理被禁用、项目的信任状态、指引字节上限会妨碍所选预设生效，请说明具体原因，等我决定后再写入。除非我授权，保留这些文件和设置。
 

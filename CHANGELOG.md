@@ -1,5 +1,15 @@
 # Changelog / 版本记录
 
+## 0.7.2
+
+### English
+
+- Just a few small tweaks.
+
+### 简体中文
+
+- 就做了一点微小的工作
+
 ## 0.7.1
 
 ### English

@@ -26,9 +26,9 @@ Arena 报告每任务成本中位数。Vals 按其测试环境报告每题费用
 python3 -B benchmarks/compare_refresh.py > /tmp/codex-v0.7.0-refresh.csv
 ```
 
-## v0.7.1 分工
+## v0.7.2 分工
 
-[0.7.1 分工表](routing-0.7.1.csv)列出当前默认；[0.7.1 观测](routing-evidence-0.7.1.csv)保留所选 Arena 与 MathArena 成绩及费用口径，AA 场景费用输入仍在 [frontend.csv](frontend.csv)。Arena 费用为每次对战中位数，MathArena 费用为按 token 价格估算的单次每题费用。MathArena 对 6.2 模型在组成题集上标记发布日期晚于题集，训练数据接触情况未知。适用范围和限制见[证据说明](../EVIDENCE.zh-CN.md#前端设计与实现)。
+[0.7.2 分工表](routing-0.7.2.csv)列出当前默认；[0.7.1 观测](routing-evidence-0.7.1.csv)保留所选 Arena 与 MathArena 成绩及费用口径，AA 场景费用输入仍在 [frontend.csv](frontend.csv)。Arena 费用为每次对战中位数，MathArena 费用为按 token 价格估算的单次每题费用。MathArena 对 6.2 模型在组成题集上标记发布日期晚于题集，训练数据接触情况未知。适用范围和限制见[证据说明](../EVIDENCE.zh-CN.md#前端设计与实现)。
 
 ## 比较 v0.7.0 的默认组合
 
@@ -134,7 +134,7 @@ Pareto 前沿上的候选即使没有偏好区间，也可能满足预算上限�
 
 Balance 根据这些比较选择有竞争力的质量与费用折中。Economy 在要求允许时减少质量余量；Quality 和 Extra Quality 接受更高的任务相关溢价。四档没有拟合出的通用 `v`，不自动选择质量/费用比最大者，也不要求每档都换一个组合。[设计说明](../EVIDENCE.zh-CN.md#如何选择-balance-基准)提供 Balance 的具体选择及重证据综合的四档例子。
 
-历史的 32 行分支比较使用 v0.5.0 默认，历史分工对照使用 v0.7.0 默认；当前映射为 v0.7.1。原生
+历史的 32 行分支比较使用 v0.5.0 默认，历史分工对照使用 v0.7.0 默认；当前映射为 v0.7.2。原生
 应用质量、返工、交接费用和订阅用量尚未测量。
 
 ## 费用单位与排除项

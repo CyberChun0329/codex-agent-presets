@@ -23,7 +23,7 @@
 | 困难代码集成 | 跨组件变更且预期行为已明确时，Balance 用 Sol/Medium。在 AA FrontierCode 上，它拿到 41.40% 的评分点，每题 $0.458，Economy 的 Terra/High 为 37.46%、$0.392。Quality 用 Sol/Max（44.38%、$1.30），Extra Quality 用 Astra/Xhigh（48.95%、$3.75）。在 PatchBench 上，Astra/Xhigh 和 Astra/Max 同为 79.7%，每题分别为 $2.45 和 $4.18。 |
 | 重证据综合 | 在 AA MLCR 上，Economy、Balance、Quality 和 Extra Quality 所用组合的通过率分别为 30.56%（Terra/Max，每题 $0.06395）、35.00%（Sol/Xhigh，$0.08963）、37.22%（Sol/Max，$0.10856）和 39.44%（Astra/Max，$0.42003）。费用均按 AA 客户端的分词计价公式复算。该评测要求答案完整且准确。单看准确性，Sol/Max 为 98.89%，Astra/Max 为 96.67%。验收更重视事实准确性时可选 Sol/Max。医疗记录题可为证据综合提供参考，独立审查耦合代码行为仍需要审查任务的证据。 |
 
-补充表列出来源报告的费用，并说明复算或估算的依据。[评测结果](benchmarks/quality-6.2.csv) · [补充结果与费用估算](benchmarks/task-tradeoffs-6.2.csv) · [当前分工对照表](benchmarks/routing-0.7.1.csv) · [0.7.1 观测](benchmarks/routing-evidence-0.7.1.csv)
+补充表列出来源报告的费用，并说明复算或估算的依据。[评测结果](benchmarks/quality-6.2.csv) · [补充结果与费用估算](benchmarks/task-tradeoffs-6.2.csv) · [当前分工对照表](benchmarks/routing-0.7.2.csv) · [0.7.1 观测](benchmarks/routing-evidence-0.7.1.csv)
 
 ### Quality 的四类任务怎么分
 
@@ -87,7 +87,7 @@ Coding Agent Index v2.1 的分项表现支持分别比较仓库问答和终端�
 
 **数学答案与证明。** 对与 ArXivMath 相近、原本就要 Max、使用相近的离线数学工具且只验收可独立核对的最终答案的难题，Extra Quality 选 Sol/Max。MathArena 对 8–10 月题集等权汇总，Sol/Max 为 97.37%、估算 $0.59/题，Astra/Max 为 96.74%、$2.08；157 题的净差为 1 题。持续证明、推导或反例搜索仍走证明分工。53 道 9 月 ArXivLean 题中，Astra/Max 为 79.25%、$5.10/题，Sol/Max 为 71.70%、$2.02；配对差异不确定：仅 Astra 通过 5 题，仅 Sol 通过 1 题（双侧精确 McNemar 检验 p = 0.219）。MathArena 标记两款 6.2 模型发布晚于对应题集，训练数据是否包含这些题目未知。费用是该平台按 token 价格估算的单次每题费用。这些观测不能证明普遍优劣。[MathArena 对照](https://matharena.ai/models/compare) · [观测数据](benchmarks/routing-evidence-0.7.1.csv)
 
-**求解研究级物理题。** 在 CritPt v2 困难子集上，Astra/Medium 得分为 67.5%，每题 $0.1928。High 与 Max 同为 71.5%，每题分别为 $0.4471 和 $1.2756。得分和费用均对应困难子集，支持在验收明确、可借助工具的求解任务中考虑 Medium。完整题集使用不同的题目分母。[CritPt v2](https://artificialanalysis.ai/evaluations/critpt-v2) · [完整题集与困难子集对照](benchmarks/task-tradeoffs-6.2.csv)
+**可用离线工具、只验最终答案的研究级物理题。** 对于与 CritPt v2 条件相近的题目，Extra Quality 采用 GPT-6.2 Astra/High。完整题集共 70 题，High 与 Max 均得 83.71%，按 AA 客户端口径复算每题分别为 $0.3268 和 $0.9725。其中 40 道困难题上，两档均得 71.5%，AA 报告的每题费用分别为 $0.4471 和 $1.2756。Astra/Medium 在该子集上得 67.5%，每题 $0.1928。 [CritPt v2](https://artificialanalysis.ai/evaluations/critpt-v2) · [完整题集与困难子集对照](benchmarks/task-tradeoffs-6.2.csv)
 
 **从图像证据推断。** 可直接从图中读取的细节，包括跨视图的简单对照，按读图提取分工。如果结论依赖解释视觉线索或应用领域知识，按相应的证据判断或问答任务处理。VIALS-AA 测试科学图像解读，MKA 测试依据视觉信息密集的材料制作专业交付物。[VIALS-AA](https://artificialanalysis.ai/evaluations/vials-aa) · [MKA](https://artificialanalysis.ai/evaluations/mka)
 

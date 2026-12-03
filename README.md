@@ -1,6 +1,6 @@
 # Codex Agent Presets
 
-**v0.7.1** · [简体中文](README.zh-CN.md)
+**v0.7.2** · [简体中文](README.zh-CN.md)
 
 See how [industry evidence and task budgets](INDUSTRY.md) inform each preset's choices.
 
@@ -41,7 +41,9 @@ the same task categories.
    question, combining stated facts from documents, applying rules and resolving
    conflicts in the evidence.
 3. **Implementation, operation or recovery** covers making changes, operating
-   under state constraints and restoring a working environment.
+   under state constraints and restoring a working environment. Use the known
+   workflow when its steps cover the case, and exploratory tool work when the
+   child must discover a workable path.
 4. **Design, method or derivation** covers deciding what to build or measure,
    creating an original design, and developing a proof.
 
@@ -49,7 +51,11 @@ Each category has a default model and effort. Follow a narrower branch when its
 acceptance conditions fit. If one deliverable fits several branches equally well,
 use their common parent's default.
 
-For a component change, the owner tests the behavior and fixes issues in scope.
+Feedback on clarity or tone follows the writing branch when the content and
+claims are settled. A review that must determine which claims the sources
+support follows the evidence branch.
+
+An endpoint owner uses the component default, tests the interface contract and fixes local defects.
 When correctness depends on several components working together, one owner tests
 the real end-to-end path and reruns it after integration fixes.
 
@@ -68,6 +74,7 @@ premiums for gains that matter to the task. Several profiles can share the same 
 | Tool work that requires exploration and adjustment | Terra/Medium | Sol/High | Sol/Xhigh | Astra/Xhigh |
 | Scientific computation and validation | Terra/High | Sol/Medium | Sol/High | Astra/Xhigh |
 | Hard questions with a fixed answer | Sol/Medium | Sol/Medium | Astra/High | Astra/Max |
+| Research physics with CritPt-like offline tools and fixed-answer grading | Sol/Medium | Sol/Medium | Astra/High | Astra/High |
 | Demanding code integration | Terra/High | Sol/Medium | Sol/Max | Astra/Xhigh |
 | Original 2D interface design | Sol/High | Sol/High | Sol/Xhigh | Astra/High |
 | Interactive browser 3D judged on the whole experience | Sol/Max | Sol/Max | Sol/Max | Sol/Max |
@@ -89,7 +96,7 @@ lower quality to reduce cost. For research mathematics that already warrants Max
 Extra Quality uses Sol/Max when the tools are comparable to ArXivMath and only the
 final answer is graded. A difficult proof still uses Astra/Max.
 
-The [full routing tree](benchmarks/routing-0.7.1.csv) gives the four defaults at
+The [full routing tree](benchmarks/routing-0.7.2.csv) gives the four defaults at
 each stopping point and the closest benchmarks. The [evidence guide](EVIDENCE.md)
 explains how the scores and costs inform those choices.
 
@@ -121,7 +128,7 @@ usage limits.
 Paste this prompt into Codex:
 
 ```text
-Install Codex Agent Presets v0.7.1 from the matching ZIP if I supply one. Otherwise use the official v0.7.1 tag at:
+Install Codex Agent Presets v0.7.2 from the matching ZIP if I supply one. Otherwise use the official v0.7.2 tag at:
 https://github.com/CyberChun0329/codex-agent-presets
 If the tag is unavailable, ask me for the matching ZIP. Use that same version and source for every file.
 
@@ -134,7 +141,7 @@ After selection, read only profiles/<chosen-profile>.md and the agents/cqp_*.tom
 
 Global targets are AGENTS.md, config.toml and agents/ under $CODEX_HOME (default ~/.codex). Project targets are <project>/AGENTS.md, <project>/.codex/config.toml and <project>/.codex/agents/.
 
-Before writing, check that the selected profile has a complete marked block for the chosen tier and v0.7.1 and that all eight role files are present. For a supplied ZIP, compare its SHA-256 with the official digest if available. Stop before writing if any check fails.
+Before writing, check that the selected profile has a complete marked block for the chosen tier and v0.7.2 and that all eight role files are present. For a supplied ZIP, compare its SHA-256 with the official digest if available. Stop before writing if any check fails.
 
 Check which guidance, roles and model would apply in the intended directory after the change. If higher-priority files or settings such as AGENTS.override.md or a project preset, disabled subagents, project trust or the instruction byte limit would prevent the selected preset from taking effect, report the specific blocker and wait for my decision before writing. Keep those files and settings unless I authorize a change.
 
