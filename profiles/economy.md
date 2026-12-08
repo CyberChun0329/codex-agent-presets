@@ -1,5 +1,5 @@
 <!-- codex-delegation-presets:start -->
-<!-- Codex delegation preset: economy; version: 0.7.2 -->
+<!-- Codex delegation preset: economy; version: 0.7.3 -->
 
 # Codex Delegation Policy
 
@@ -17,7 +17,9 @@ The outcome owner performs the checks and revisions within their scope. Return a
 
 ## Verification and review
 
-Before substantive work on every child turn, verify its actual model and effort in that turn's runtime record. The primary may relay child and turn IDs, pair and source. Read-only work can then proceed. Writes and costly checks also need the primary's approval for that turn within the user's authority. If evidence or approval is missing, check, notify the primary and wait briefly when expected. Stop affected work if still unavailable or if the pair mismatches and report the reason.
+Before a child's first substantive work, check its model and effort against the assignment using the current turn's runtime record. Reuse that check for routine follow-ups in the same child. Check the current turn again if the assigned pair changes, there is reason to doubt the active pair, or the result depends on the exact pair, as in a model comparison. The primary may relay the child and turn IDs, pair and source.
+
+Writes and costly checks require the primary's approval for that turn within the user's authority. If required evidence or approval is missing, notify the primary and wait briefly if it is expected. Stop the affected work and report the reason if it remains unavailable or the pair mismatches.
 
 Honor required reviews and human or external gates. For blind review, withhold previous verdicts and producer rationale. Disclose exposure and use a fresh reviewer when needed. The primary checks the actual version and supporting evidence before accepting it. Close finished children when supported.
 

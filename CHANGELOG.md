@@ -1,5 +1,15 @@
 # Changelog / 版本记录
 
+## 0.7.3
+
+### English
+
+- Skip repeat model and effort checks on routine subagent follow-ups.
+
+### 简体中文
+
+- 子代理按原模型和推理档位续办时，省去重复核验。
+
 ## 0.7.2
 
 ### English

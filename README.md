@@ -1,6 +1,6 @@
 # Codex Agent Presets
 
-**v0.7.2** · [简体中文](README.zh-CN.md)
+**v0.7.3** · [简体中文](README.zh-CN.md)
 
 See how [industry evidence and task budgets](INDUSTRY.md) inform each preset's choices.
 
@@ -33,6 +33,8 @@ work when that helps. For each assignment, the primary identifies which work
 will determine whether the result meets the requirements. It then uses the
 installed profile to choose the role, model and effort. All four profiles use
 the same task categories.
+
+On routine follow-ups, a subagent can reuse its verified model and effort. Check again if the assignment changes model or effort, the active pair is in doubt, or the result depends on the exact pair.
 
 1. **Prescribed work** covers direct, unambiguous lookup, applying complete
    selection or mapping rules, and carrying out specified steps. A scout can
@@ -128,7 +130,7 @@ usage limits.
 Paste this prompt into Codex:
 
 ```text
-Install Codex Agent Presets v0.7.2 from the matching ZIP if I supply one. Otherwise use the official v0.7.2 tag at:
+Install Codex Agent Presets v0.7.3 from the matching ZIP if I supply one. Otherwise use the official v0.7.3 tag at:
 https://github.com/CyberChun0329/codex-agent-presets
 If the tag is unavailable, ask me for the matching ZIP. Use that same version and source for every file.
 
@@ -141,7 +143,7 @@ After selection, read only profiles/<chosen-profile>.md and the agents/cqp_*.tom
 
 Global targets are AGENTS.md, config.toml and agents/ under $CODEX_HOME (default ~/.codex). Project targets are <project>/AGENTS.md, <project>/.codex/config.toml and <project>/.codex/agents/.
 
-Before writing, check that the selected profile has a complete marked block for the chosen tier and v0.7.2 and that all eight role files are present. For a supplied ZIP, compare its SHA-256 with the official digest if available. Stop before writing if any check fails.
+Before writing, check that the selected profile has a complete marked block for the chosen tier and v0.7.3 and that all eight role files are present. For a supplied ZIP, compare its SHA-256 with the official digest if available. Stop before writing if any check fails.
 
 Check which guidance, roles and model would apply in the intended directory after the change. If higher-priority files or settings such as AGENTS.override.md or a project preset, disabled subagents, project trust or the instruction byte limit would prevent the selected preset from taking effect, report the specific blocker and wait for my decision before writing. Keep those files and settings unless I authorize a change.
 
