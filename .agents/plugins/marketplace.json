@@ -1,0 +1,12 @@
+{
+  "name": "codex-agent-presets",
+  "interface": {"displayName": "Codex Agent Presets"},
+  "plugins": [
+    {
+      "name": "codex-agent-presets",
+      "source": {"source": "local", "path": "./plugins/codex-agent-presets"},
+      "policy": {"installation": "AVAILABLE", "authentication": "ON_INSTALL"},
+      "category": "Developer Tools"
+    }
+  ]
+}

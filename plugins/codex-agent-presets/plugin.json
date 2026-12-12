@@ -1,0 +1,30 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "codex-agent-presets",
+  "version": "0.8.0",
+  "description": "Choose, inspect, switch or restore a Codex delegation preset for one project or your whole account on this device.",
+  "author": {
+    "name": "CyberChun0329"
+  },
+  "repository": "https://github.com/CyberChun0329/codex-agent-presets",
+  "license": "MIT",
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/presets/SKILL.md",
+      "interface": {
+        "displayName": "Codex Agent Presets",
+        "shortDescription": "Manage four Codex delegation presets",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "defaultPrompt": [
+          "Open the preset panel and compare all four tiers.",
+          "Preview Quality for this project.",
+          "Check this plugin for an update."
+        ]
+      }
+    }
+  }
+}

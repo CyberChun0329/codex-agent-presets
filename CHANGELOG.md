@@ -1,5 +1,19 @@
 # Changelog / 版本记录
 
+## 0.8.0
+
+### English
+
+- Open the new Codex plugin to compare and apply four presets, preview changes or update the plugin.
+- Applying a preset enables subagents. Keep a custom concurrency limit or use the tier default.
+- Add GPT-6.3 Astra, revise primary models and task routing, and compare benchmark scores, cost and time in the panel.
+
+### 简体中文
+
+- 新增 Codex 插件，支持四档对照、一键应用、可选预览和手动更新。
+- 应用预设时开启子代理，可保留自设并发或改用档位上限。
+- 引入 GPT-6.3 Astra，调整默认主模型和部分分工。面板可对比评测得分、费用和耗时。
+
 ## 0.7.3
 
 ### English

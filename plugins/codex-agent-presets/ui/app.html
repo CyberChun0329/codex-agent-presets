@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agent Presets</title>
+<style>
+:root{color-scheme:light dark;--bg:#f6f8fa;--card:#fff;--fg:#17272c;--muted:#607077;--line:#dce3e7;--ink:#007964;--tint:#e8f6f0;--blue:#1b5d9b;--sky:#eaf3fc;--plum:#7a4ba7;--lilac:#f2eeff;--honey:#98601b;--sand:#fdf3e4}
+@media(prefers-color-scheme:dark){:root{--bg:#12171b;--card:#1b2329;--fg:#eff3f4;--muted:#a4b4bb;--line:#33414a;--ink:#71dcc5;--tint:#153c35;--blue:#99cbff;--sky:#173755;--plum:#d2b0ff;--lilac:#342950;--honey:#ffca87;--sand:#43321f}}
+*{box-sizing:border-box}body{margin:0;color:var(--fg);background:var(--bg);font:14px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,select,input{font:inherit;color:inherit}button,select,a{cursor:pointer}button{border:0;padding:0;background:none}button:hover,.scope:hover{color:var(--ink)}button:focus-visible,input:focus-visible,summary:focus-visible,select:focus-visible{outline:2px solid var(--ink);outline-offset:2px}button:disabled{opacity:.55;cursor:wait}a{color:var(--ink)}.page{max-width:1100px;padding:26px 32px;margin:auto}.row,.between,header,.tabs,.chip,.icon,.actions,.bar{display:flex;align-items:center;gap:10px}.between,header,.bar{justify-content:space-between}.row,.between,header,.bar{flex-wrap:wrap}header{margin-bottom:25px}.brand{width:38px;height:38px;border-radius:12px;background:#103e38;display:grid;place-items:center;color:#9bf1d1}.btn,.scope,.primary,input{background:var(--card);border:1px solid var(--line);border-radius:9px;padding:8px 13px}.primary{background:#007760;color:white;font-weight:600;border-color:#007760}.primary:hover{background:#006353;color:white}.btn,.primary,.scope{font-size:13px;white-space:nowrap}.btn svg{width:16px}.btn{display:inline-flex;align-items:center;gap:6px}.btn:hover,.option:hover{border-color:var(--ink)}h1,h2,h3,p{margin:0}h1{font-size:21px;letter-spacing:-.65px;line-height:1.3}h2{font-size:16px;letter-spacing:-.25px}h3{font-size:14px}.muted,small{color:var(--muted);font-size:12px}small{display:block}.badge{border:1px solid var(--line);border-radius:6px;font:11px ui-monospace,monospace;padding:3px 6px;color:var(--muted);background:var(--card)}.choices{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:11px 0 12px}.option,.box,dialog{background:var(--card);border:1px solid var(--line);border-radius:14px}.option{padding:16px;text-align:left;display:flex;flex-direction:column;gap:10px;color:var(--fg)}.option.selected{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink);background:var(--tint)}.option b{font-size:15px;letter-spacing:-.2px}.option>div{width:100%}.circle{width:15px;height:15px;border:1px solid var(--line);border-radius:50%;display:flex;align-items:center;justify-content:center}.selected .circle{border:4px solid var(--ink);background:var(--card)}.levels{display:flex;gap:3px;align-items:end;height:19px}.levels i{width:5px;background:var(--line);border-radius:2px}.levels i.on{background:var(--ink)}.pair{display:inline-flex;align-items:center;font:600 12px/1.4 ui-monospace,monospace;white-space:nowrap;padding:3px 8px;border-radius:6px;background:var(--tint);color:var(--ink)}.pair.Sol{background:var(--sky);color:var(--blue)}.pair.Astra{background:var(--lilac);color:var(--plum)}.pair.Luna{background:var(--sand);color:var(--honey)}.tabs{gap:24px;border-bottom:1px solid var(--line);margin-top:18px;overflow:auto}.tabs button{font-weight:550;white-space:nowrap;color:var(--muted);padding:12px 1px;border-bottom:2px solid transparent}.tabs button.active{color:var(--ink);border-color:var(--ink)}.bar{margin:16px 0 12px}.bar input{font-size:13px;width:min(218px,100%);padding:7px 12px}.split{display:grid;grid-template-columns:230px minmax(0,1fr);gap:14px;align-items:start}.box{padding:16px;min-width:0}aside.box{padding:8px}.branch{display:flex;text-align:left;flex-direction:column;align-items:start;gap:7px;width:100%;border-radius:9px;padding:13px 12px}.branch b{display:flex;gap:10px;align-items:baseline}.branch label{font:12px ui-monospace,monospace;color:var(--muted);cursor:pointer}.branch .pair{margin-left:25px}.branch.active{background:var(--tint);color:var(--ink)}.branch:hover{background:var(--bg)}.route{padding:1px 5px 13px;border-bottom:1px solid var(--line)}.route p,details p, dialog p{margin-top:6px;color:var(--muted);font-size:13px}.leaf{position:relative;border-left:1px solid var(--line);padding:5px 0 0 20px;margin-left:11px}.leaf:before{content:"";width:17px;height:1px;background:var(--line);position:absolute;left:0;top:26px}.leaf:last-child{border-color:transparent}.leaf:last-child:after{content:"";width:1px;height:26px;background:var(--line);position:absolute;left:-1px;top:0}.leaf details[open]{background:var(--bg);border-radius:8px}.leaf details p{padding:0 11px 11px;margin-top:0}.sub{margin-left:8px}summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}summary.row{flex-wrap:nowrap;justify-content:space-between;gap:6px;padding:9px;font-size:13px}summary:hover{color:var(--ink)}summary .right{display:flex;align-items:center;gap:8px}summary .right i{font-style:normal;color:var(--muted);font-size:17px;line-height:1}details[open]>summary .right i{transform:rotate(90deg)}.dot{font-size:11px;color:var(--ink);padding:3px 5px;background:var(--tint);border-radius:5px;margin-right:6px}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;text-align:left;font-size:13px}th,td{padding:11px 8px;border-bottom:1px solid var(--line)}th{white-space:nowrap;color:var(--muted);font-size:12px}td:first-child{min-width:145px}td.focus,th.focus{background:var(--tint)}th.focus{color:var(--ink)}.roles{display:grid;grid-template-columns:1fr 1fr;gap:10px}.roles p{margin-top:8px;font-size:13px}.roles .muted{font-family:ui-monospace,monospace;overflow-wrap:anywhere}.legend{font-size:12px;color:var(--muted);margin:14px 0}.toggle{display:inline-flex;gap:6px;align-items:center;font-size:13px}.toggle input{width:15px;accent-color:var(--ink)}dialog{color:var(--fg);width:min(480px,93vw);padding:23px}dialog::backdrop{background:#121f2b65;backdrop-filter:blur(2px)}dialog .row{margin-top:14px}dialog h2{font-size:18px}#close{font-size:21px;line-height:1}.tight{font-size:13px}.stat{padding:13px;background:var(--bg);border-radius:8px;margin:13px 0}.bottom{padding-top:15px}.tip{font-size:12px;color:var(--muted);line-height:1.6}#body{min-height:200px}
+@media(max-width:790px){.page{padding:17px}.option{padding:12px}.choices{gap:8px}.option b{font-size:14px}.split{grid-template-columns:175px minmax(0,1fr);gap:10px}.branch{padding:11px 8px}.brand{width:32px;height:32px}.tabs{gap:18px}.box{padding:11px}}
+@media(max-width:680px){.choices,.roles{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr}aside.box{display:grid;grid-template-columns:1fr 1fr;gap:3px}.branch .pair{margin-left:0}.branch{gap:3px;font-size:13px}.branch label{display:none}.leaf{margin-left:4px;padding-left:9px}.leaf:before{width:8px}.option{gap:5px}.page{padding:13px}.tabs{gap:16px;font-size:13px}.actions{gap:6px}.bar input{width:100%}h1{font-size:18px}header{margin-bottom:15px}.version{display:none}.btn,.primary,.scope{padding:7px 10px}.tip{font-size:11px}.option .tight{font-size:12px}.sub{margin-left:2px}}
+@media(max-width:420px){.roles{grid-template-columns:1fr}.choices{gap:6px}.btn,.scope,.primary{font-size:12px}.page{padding:10px}.badge{font-size:10px}.option{padding:10px}.pair{font-size:11px}.tabs{gap:13px}.leaf summary.row{padding-right:3px}.branch{padding:8px 6px}}
+.chart-tabs,.bench-list,.key,.metrics,.bench-head,.benchmark-top{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.benchmark-top{justify-content:space-between;margin-top:17px}
+.chart-tabs{gap:2px;background:var(--line);border:2px solid var(--line);border-radius:10px}
+.chart-tabs button,.bench-list button{padding:6px 11px;font-size:13px;white-space:nowrap;color:var(--muted);border-radius:8px}
+.chart-tabs button[aria-pressed=true]{background:var(--card);color:var(--fg);font-weight:600}
+.bench-list{margin:13px 0;gap:6px}
+.bench-list button{font-size:12px;padding:5px 10px;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:18px}
+.bench-list button[aria-pressed=true]{background:var(--tint);border-color:var(--ink);color:var(--ink);font-weight:600}
+.chart-tabs button:hover,.bench-list button:hover{color:var(--ink)}
+.chart-title a{font-size:12px;text-decoration:none;margin-left:5px;white-space:nowrap}
+.chart-title small{margin-top:4px}
+.chart-top{align-items:flex-start}
+.chart-top .toggle{margin:4px 0}
+.chart-top .scope{max-width:100%;font-size:12px;padding:6px}
+.metrics{margin:10px 0 0;font-size:12px;color:var(--muted);gap:7px}
+.metrics .hint{margin-left:auto}
+.chart{padding:17px 20px}
+.bench-head{justify-content:space-between;margin:12px 0 3px}
+.key{gap:5px;font-size:12px;color:var(--muted)}
+.mark{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--ink);flex-shrink:0}
+.score-row{display:grid;grid-template-columns:110px 1fr 76px 91px;gap:12px;align-items:center;font-size:13px;min-height:38px;border-top:1px solid var(--line);font-variant-numeric:tabular-nums;text-align:right}
+.score-row.has-extra{grid-template-columns:110px 1fr 76px 91px 83px}
+.score-row.head{border:0;min-height:30px;font-size:12px;color:var(--muted);line-height:1.25}
+.score-row .who{display:flex;text-align:left;align-items:center;gap:8px}
+.score-row .pair{font-size:12px}
+.score-row .mark{margin-left:auto}
+.score-row.active{background:var(--tint)}
+.score-row .rail{background:var(--bg);height:8px;border-radius:8px;overflow:hidden}
+.rail i{display:block;height:100%;background:var(--muted);opacity:.4;border-radius:8px}
+.efficient .rail i{opacity:.84;background:var(--ink)}
+.efficient.Astra .rail i{background:var(--plum)}
+.efficient.Sol .rail i{background:var(--blue)}
+.efficient.Luna .rail i{background:var(--honey)}
+.method{margin-top:12px;font-size:12px;color:var(--muted)}
+.method summary{color:var(--ink);width:fit-content}
+.method summary:before{content:'＋ ';font-weight:600}
+.method[open] summary:before{content:'− '}
+.method p{font-size:12px;line-height:1.7}
+.chart .btn{font-size:12px;padding:6px 10px}
+.jump{margin:0 0 10px 11px;font-size:12px;color:var(--ink);text-align:left}
+.bench-head small{font-size:12px}
+@media(max-width:680px){
+ .chart{padding:12px}.chart-tabs button{font-size:12px;padding:5px 8px}.chart-tabs{gap:0}
+ .score-row,.score-row.has-extra{font-size:12px;grid-template-columns:97px minmax(10px,1fr) 58px 71px;gap:6px}
+ .score-row.has-extra{grid-template-columns:97px minmax(10px,1fr) 58px 71px 54px}
+ .score-row .pair{font-size:11px;padding:3px 5px}.metrics .hint{margin-left:0}.score-row.head{font-size:11px}
+ .bench-list{margin:9px 0}.bench-list button{padding:5px 8px}.benchmark-top{margin-top:11px}.score-row .who{gap:3px}
+}
+@media(max-width:405px){
+ .score-row,.score-row.has-extra{grid-template-columns:1fr 65px 72px;grid-template-rows:auto auto;gap:3px 4px;padding:6px 0}
+ .score-row.has-extra{grid-template-columns:1fr 57px 67px 52px}
+ .score-row.head{grid-template-rows:auto}.score-row.head>span:nth-child(2){display:none}
+ .score-row .rail{grid-row:2;grid-column:1/-1;height:4px}
+ .score-row .who{gap:4px}.score-row .mark{margin-left:0}.score-row .pair{padding:2px 4px;font-size:10px}
+}
+
+.actions{flex-wrap:wrap}
+.slot{display:grid;min-width:0;background:var(--card);border:1px solid var(--line);border-radius:14px}
+.slot:has(.selected){border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink);background:var(--tint)}
+.slot .option,.slot .option.selected{border:0;box-shadow:none;background:none}
+.slot .switch{margin:0 12px 12px;padding:6px;justify-content:center}
+.slot .switch.btn{color:var(--ink);border-color:var(--line)}
+.slot .switch:hover:enabled{color:white;background:#006353}
+#project,.targets{max-width:100%;min-width:0}
+#project{width:100%;margin:8px 0}
+#notice:not(:empty){margin:12px 0 6px;padding:11px 14px;border-radius:10px;background:var(--tint);font-size:13px}
+#notice,dialog{overflow-wrap:anywhere}
+#notice[data-error=true]{background:var(--sand);color:var(--honey)}
+#content details{font-size:12px;white-space:pre-wrap}
+.tools{gap:5px}.tools .btn{padding:7px 9px}
+@media(max-width:540px){header{gap:12px}.tools{width:100%;justify-content:flex-end}.tools button:first-child{margin-right:auto}.slot .switch{margin:0 8px 9px}}
+.options-line{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px}
+.options-line .toggle{color:var(--fg);font-size:12px;cursor:pointer}
+.options-line input{margin:0}
+#content .stat{line-height:1.85}
+#content code{font-size:12px}
+</style>
+</head>
+<body><main class="page" id="main"></main>
+<dialog id="dialog"><div class="between"><h2 id="heading"></h2><button id="close" aria-label="Close">×</button></div><div id="content"></div></dialog>
+<script>
+'use strict';
+const DATA={"bench":{"pool":["Luna/M","Luna/H","Luna/X","Terra/M","Terra/H","Terra/X","Terra/Max","Sol/M","Sol/H","Sol/X","Sol/Max","Astra/M","Astra/H","Astra/X","Astra/Max"],"charts":[{"key":"Coding","group":0,"title":"AA Coding Agent Index 2.1","note":["Codex · 综合分。均时只计代理运行时间。","Codex · Index points. Time covers agent execution only."],"route":null,"unit":"pt","source":"https://artificialanalysis.ai/agents/coding-agents/codex","scenarios":false,"values":[{"pair":"Terra/Max","score":48.6481600955794,"cost":1.5308471982459535,"minutes":28.092153923333335},{"pair":"Sol/M","score":45.3516511893125,"cost":0.5717863807280066,"minutes":8.432284263333333},{"pair":"Sol/H","score":47.455238405561,"cost":0.7638440246776945,"minutes":10.589595048333333},{"pair":"Sol/X","score":49.7854108287173,"cost":0.8980194131553201,"minutes":12.597077825000001},{"pair":"Sol/Max","score":48.6171442923862,"cost":1.2157296114476108,"minutes":17.522941318333334},{"pair":"Astra/M","score":49.9572059302704,"cost":1.0543284135146012,"minutes":8.061565566666667},{"pair":"Astra/H","score":53.578635005973695,"cost":2.1484115453991723,"minutes":10.516844955},{"pair":"Astra/X","score":53.616106495058105,"cost":3.3477724256660575,"minutes":14.36988544},{"pair":"Astra/Max","score":55.2875931356577,"cost":6.19719049464992,"minutes":22.671544175}]},{"key":"FC","group":0,"title":"FrontierCode-AA 2.0","note":["Codex · 仓库改动评分，未单测跨组件联调。","Codex · Repository changes. No separate integration test."],"route":"44","unit":"%","source":"https://artificialanalysis.ai/agents/coding-agents/codex","scenarios":true,"values":[{"pair":"Terra/Max","score":41.4071717171717,"cost0":17.64310135,"cost1":1.231290251},{"pair":"Sol/M","score":36.2911868686869,"cost0":4.717985162,"cost1":0.3580388389},{"pair":"Sol/H","score":38.2927272727273,"cost0":6.43914303,"cost1":0.5034153321},{"pair":"Sol/X","score":40.4363888888889,"cost0":7.562384298,"cost1":0.6207601063},{"pair":"Sol/Max","score":41.5340656565656,"cost0":10.91365113,"cost1":0.9301256538},{"pair":"Astra/M","score":39.966111111111104,"cost0":10.24841822,"cost1":0.7703632798},{"pair":"Astra/H","score":43.833005050504994,"cost0":23.95007374,"cost1":1.694376573},{"pair":"Astra/X","score":42.772398989899,"cost0":38.66447161,"cost1":2.715917316},{"pair":"Astra/Max","score":44.5936363636364,"cost0":75.4077924,"cost1":5.418426782}]},{"key":"Terminal","group":0,"title":"Terminal-Bench 4.1","note":["Codex · 首次通过率，包含环境恢复以外的任务。","Codex · Pass@1 across terminal tasks, including more than recovery."],"route":"56","unit":"%","source":"https://artificialanalysis.ai/agents/coding-agents/codex","scenarios":true,"values":[{"pair":"Terra/Max","score":50.5050505050505,"cost0":19.02166292,"cost1":1.502666125},{"pair":"Sol/M","score":49.494949494949495,"cost0":6.090214778,"cost1":0.4868746101},{"pair":"Sol/H","score":53.5353535353535,"cost0":7.530019828,"cost1":0.6363478702},{"pair":"Sol/X","score":57.5757575757576,"cost0":7.441849283,"cost1":0.6995111157},{"pair":"Sol/Max","score":58.0808080808081,"cost0":9.470347242,"cost1":0.9614308369},{"pair":"Astra/M","score":63.13131313131311,"cost0":7.104249778,"cost1":0.6271984485},{"pair":"Astra/H","score":67.1717171717172,"cost0":15.80606889,"cost1":1.319057323},{"pair":"Astra/X","score":65.6565656565656,"cost0":24.57828578,"cost1":2.049434855},{"pair":"Astra/Max","score":66.1616161616162,"cost0":46.39130303,"cost1":3.877266909}]},{"key":"QA","group":0,"title":"SWE-Atlas-QnA-AA","note":["Codex · 仓库问答首次通过率，未单列多路径问题。","Codex · Repository Q&A pass@1. No separate multi-path subset."],"route":"14c","unit":"%","source":"https://artificialanalysis.ai/agents/coding-agents/codex","scenarios":true,"values":[{"pair":"Terra/Max","score":54.0322580645161,"cost0":7.323418833,"cost1":0.5782154874},{"pair":"Sol/M","score":50.2688172043011,"cost0":3.222994514,"cost1":0.2498066587},{"pair":"Sol/H","score":50.537634408602194,"cost0":4.277350705,"cost1":0.3431958112},{"pair":"Sol/X","score":51.3440860215054,"cost0":5.195982486,"cost1":0.4368831995},{"pair":"Sol/Max","score":46.2365591397849,"cost0":6.115483257,"cost1":0.5852345986},{"pair":"Astra/M","score":46.7741935483871,"cost0":4.795650601,"cost1":0.437237071},{"pair":"Astra/H","score":49.7311827956989,"cost0":11.73901311,"cost1":0.9086226284},{"pair":"Astra/X","score":52.419354838709694,"cost0":22.36261284,"cost1":1.632455087},{"pair":"Astra/Max","score":55.1075268817204,"cost0":39.57002765,"cost1":2.943126087}]},{"key":"Migration","group":0,"title":"Vals · Code Migration 1.1","note":["Pi · Vals Index 的 60 题子集。等价迁移需要同时考虑工期。","Pi · 60-task Vals Index subset. Check the time budget for equivalent migrations."],"route":"44m","unit":"%","source":"https://www.vals.ai/benchmarks/vals_index","scenarios":false,"values":[{"pair":"Terra/Max","score":72.185,"cost":6.021213,"minutes":74.39643333333333},{"pair":"Sol/Max","score":85.345,"cost":9.761639,"minutes":86.75231666666667},{"pair":"Astra/M","score":74.503,"cost":12.768557,"minutes":48.971133333333334},{"pair":"Astra/H","score":80.615,"cost":16.07406,"minutes":51.448366666666665},{"pair":"Astra/X","score":82.13,"cost":19.918067,"minutes":55.976350000000004},{"pair":"Astra/Max","score":89.602,"cost":71.515209,"minutes":109.2442}]},{"key":"Vibe","group":0,"title":"Vals · Vibe Code 1.1.1","note":["OpenHands · 从零构建应用，功能得分只能间接反映设计质量。","OpenHands · Greenfield app functionality gives indirect evidence for design."],"route":"70","unit":"%","source":"https://www.vals.ai/benchmarks/vibe-code-v1-1-1","scenarios":false,"values":[{"pair":"Terra/Max","score":75.52,"cost":5.996953,"minutes":37.50003},{"pair":"Sol/Max","score":79.483,"cost":3.228244,"minutes":47.844969999999996},{"pair":"Astra/M","score":75.338,"cost":2.24654,"minutes":11.70902},{"pair":"Astra/H","score":74.081,"cost":4.556986,"minutes":20.272479999999998},{"pair":"Astra/X","score":82.092,"cost":6.237086,"minutes":28.20918},{"pair":"Astra/Max","score":85.217,"cost":16.006979,"minutes":62.75172}]},{"key":"Auto","group":1,"title":"AutomationBench-AA","note":["657 项模拟操作。严格成功率与违规事件总数分开看。","657 simulated workflows. Strict success and total violation events are separate metrics."],"route":"48","unit":"%","source":"https://artificialanalysis.ai/evaluations/automationbench-aa","scenarios":false,"values":[{"pair":"Luna/M","score":10.197869101978691,"cost":0.01657116888405385,"events":782},{"pair":"Luna/H","score":14.61187214611872,"cost":0.020749699267145254,"events":641},{"pair":"Luna/X","score":14.916286149162861,"cost":0.023298294600704986,"events":624},{"pair":"Terra/M","score":31.05022831050228,"cost":0.095672051788299,"events":432},{"pair":"Terra/H","score":30.59360730593607,"cost":0.10816495593633714,"events":446},{"pair":"Terra/X","score":32.87671232876712,"cost":0.12758763996683659,"events":445},{"pair":"Terra/Max","score":33.02891933028919,"cost":0.18528505343384066,"events":396},{"pair":"Sol/M","score":41.400304414003045,"cost":0.17997779781243728,"events":261},{"pair":"Sol/H","score":40.48706240487062,"cost":0.2091046258718835,"events":237},{"pair":"Sol/X","score":40.791476407914764,"cost":0.23728898860246972,"events":240},{"pair":"Sol/Max","score":40.63926940639269,"cost":0.27067527266975455,"events":240},{"pair":"Astra/M","score":43.987823439878234,"cost":0.6002054116265302,"events":224},{"pair":"Astra/H","score":47.64079147640791,"cost":0.7547732818710864,"events":204},{"pair":"Astra/X","score":49.467275494672755,"cost":0.9228612950749491,"events":209},{"pair":"Astra/Max","score":50.83713850837138,"cost":1.2241413333951485,"events":199}]},{"key":"Briefcase","group":1,"title":"AA-Briefcase 1.1","note":["Stirrup · 91 项办公成品的综合 Elo。","Stirrup · Overall Elo for 91 office deliverables."],"route":null,"unit":"Elo","source":"https://artificialanalysis.ai/evaluations/aa-briefcase","scenarios":false,"values":[{"pair":"Luna/M","score":1096.25,"cost":0.03312303543894964},{"pair":"Luna/H","score":1182.97,"cost":0.06220832086165862},{"pair":"Luna/X","score":1233.04,"cost":0.08249954686550107},{"pair":"Terra/M","score":1191.23,"cost":0.18372845655950434},{"pair":"Terra/H","score":1264.39,"cost":0.2755634102049543},{"pair":"Terra/X","score":1331.91,"cost":0.4058535648421719},{"pair":"Terra/Max","score":1397.25,"cost":0.8077762402973093},{"pair":"Sol/M","score":1495.09,"cost":0.5247631033795994},{"pair":"Sol/H","score":1537.3,"cost":0.7930632606358786},{"pair":"Sol/X","score":1572.04,"cost":1.008191832237692},{"pair":"Sol/Max","score":1610.61,"cost":1.565543569896423},{"pair":"Astra/M","score":1488.99,"cost":1.5059285235890496},{"pair":"Astra/H","score":1646.0,"cost":3.9144751124496713},{"pair":"Astra/X","score":1690.92,"cost":5.876611699066258},{"pair":"Astra/Max","score":1755.0,"cost":14.426026568426222}]},{"key":"EMB","group":1,"title":"Vals · EMB 1.1","note":["工作簿建模评分。修改输入后仍需检查公式联动。","Workbook modeling. Check recalculation after changing inputs."],"route":"52","unit":"%","source":"https://www.vals.ai/benchmarks/emb-v1-1","scenarios":false,"values":[{"pair":"Astra/H","score":77.114,"cost":1.799768,"minutes":8.43245},{"pair":"Astra/M","score":76.247,"cost":1.044745,"minutes":4.242933333333333},{"pair":"Astra/Max","score":78.235,"cost":5.033673,"minutes":26.959266666666668},{"pair":"Astra/X","score":77.864,"cost":3.188799,"minutes":13.62215},{"pair":"Sol/Max","score":74.294,"cost":0.840823,"minutes":14.784616666666667},{"pair":"Terra/Max","score":73.33,"cost":0.559258,"minutes":12.614816666666666}]},{"key":"MMMU","group":1,"title":"MMMU-Pro","note":["多模态推理首次通过率。图中读值仅是其中一种能力。","Multimodal reasoning pass@1. Reading values is only part of the task."],"route":"05","unit":"%","source":"https://artificialanalysis.ai/evaluations/mmmu-pro","scenarios":false,"values":[{"pair":"Luna/M","score":77.8612716763006,"cost":0.00037759693641618494},{"pair":"Luna/H","score":77.514450867052,"cost":0.0005838197687861272},{"pair":"Luna/X","score":79.7109826589595,"cost":0.0008239449132947977},{"pair":"Terra/M","score":82.7745664739884,"cost":0.0016448768786127168},{"pair":"Terra/H","score":83.8150289017341,"cost":0.0024015329479768785},{"pair":"Terra/X","score":83.8150289017341,"cost":0.004480645664739884},{"pair":"Terra/Max","score":84.6820809248555,"cost":0.014714610982658959},{"pair":"Astra/M","score":85.72254335260119,"cost":0.011101350289017342},{"pair":"Astra/H","score":87.1676300578035,"cost":0.013520332947976879},{"pair":"Astra/X","score":87.7456647398844,"cost":0.01748213641618497},{"pair":"Astra/Max","score":88.49710982658961,"cost":0.03911214797687861}]},{"key":"Science","group":2,"title":"Terminal-Bench-Science 0.1","note":["mini-swe-agent · 科学计算首次通过率。","mini-swe-agent · Scientific computation pass@1."],"route":"57","unit":"%","source":"https://artificialanalysis.ai/evaluations/terminal-bench-science","scenarios":false,"values":[{"pair":"Luna/M","score":1.42857142857143,"cost":0.14474355924279256},{"pair":"Luna/H","score":2.85714285714286,"cost":0.2954554477421711},{"pair":"Luna/X","score":5.23809523809524,"cost":0.48956844299492475},{"pair":"Terra/M","score":24.7619047619048,"cost":0.3783359665846979},{"pair":"Terra/H","score":33.3333333333333,"cost":0.6151487093281068},{"pair":"Terra/X","score":41.9047619047619,"cost":1.040012694284339},{"pair":"Terra/Max","score":57.619047619047606,"cost":2.8695334432059747},{"pair":"Sol/M","score":60.476190476190496,"cost":1.0300012942650167},{"pair":"Sol/H","score":67.6190476190476,"cost":1.4782674241226306},{"pair":"Sol/X","score":66.6666666666667,"cost":1.4876585212598836},{"pair":"Sol/Max","score":67.6190476190476,"cost":2.4532817648364063},{"pair":"Astra/M","score":73.3333333333333,"cost":2.398247627500384},{"pair":"Astra/H","score":78.0952380952381,"cost":3.863027557505072},{"pair":"Astra/X","score":79.047619047619,"cost":5.165593463489372},{"pair":"Astra/Max","score":82.85714285714289,"cost":12.826119921688177}]},{"key":"Crit","group":2,"title":"CritPt v2","note":["研究物理首次通过率，只验最终答案。","Research physics pass@1. Only the final answer is graded."],"route":"35","unit":"%","source":"https://artificialanalysis.ai/evaluations/critpt-v2","scenarios":false,"values":[{"pair":"Luna/M","score":47.142857142857096,"cost":0.00518586029537853},{"pair":"Luna/H","score":53.4285714285714,"cost":0.008427312124045613},{"pair":"Luna/X","score":59.142857142857096,"cost":0.011108869344302144},{"pair":"Terra/M","score":74.5714285714286,"cost":0.03457739412894485},{"pair":"Terra/H","score":76.8571428571429,"cost":0.05792549476319764},{"pair":"Terra/X","score":77.1428571428571,"cost":0.09789127307905889},{"pair":"Terra/Max","score":81.42857142857139,"cost":0.20813318355268673},{"pair":"Sol/M","score":78.2857142857143,"cost":0.06611695603904738},{"pair":"Sol/H","score":77.71428571428571,"cost":0.11043056525839896},{"pair":"Sol/X","score":78.2857142857143,"cost":0.15280705932442518},{"pair":"Sol/Max","score":78.5714285714286,"cost":0.24086103047780694},{"pair":"Astra/M","score":79.71428571428571,"cost":0.15878769819673125},{"pair":"Astra/H","score":83.1428571428571,"cost":0.31081151229382525},{"pair":"Astra/X","score":83.4285714285714,"cost":0.4622250752498417},{"pair":"Astra/Max","score":84.0,"cost":0.8567832473276977}]},{"key":"Harvey","group":2,"title":"Harvey LAB-AA 1.1","note":["同时检查争点覆盖和记录准确性的全通过率。","All-pass rate with a material record-error check."],"route":"30","unit":"%","source":"https://artificialanalysis.ai/evaluations/harvey-lab-aa","scenarios":false,"values":[{"pair":"Sol/M","score":5.0,"cost":0.7134679025076991},{"pair":"Sol/H","score":5.833333333333333,"cost":1.0301585606637933},{"pair":"Sol/X","score":6.111111111111111,"cost":1.2253130314630631},{"pair":"Sol/Max","score":11.11111111111111,"cost":1.9184484550167669},{"pair":"Astra/Max","score":17.5,"cost":14.241103427950389}]},{"key":"HLAB","group":2,"title":"Vals · HLAB 1.1","note":["Vals 的独立法律任务评分，和 AA 分开比较。","Separate Vals legal evaluation. Compare only within this run."],"route":"30","unit":"%","source":"https://www.vals.ai/benchmarks/hlab","scenarios":false,"values":[{"pair":"Terra/Max","score":1.667,"cost":1.477673,"minutes":13.69175},{"pair":"Sol/Max","score":12.083,"cost":2.246196,"minutes":26.9926},{"pair":"Astra/M","score":5.0,"cost":2.748151,"minutes":11.43175},{"pair":"Astra/H","score":7.5,"cost":4.560633,"minutes":17.06452},{"pair":"Astra/X","score":8.75,"cost":5.638505,"minutes":22.11183},{"pair":"Astra/Max","score":17.083,"cost":14.493591,"minutes":48.000750000000004}]},{"key":"Strategy","group":3,"title":"Strategy & Operations","note":["战略与运营","Strategy & operations"],"route":null,"unit":"pt","source":"https://artificialanalysis.ai/indexes/strategy-and-ops","scenarios":false,"values":[{"pair":"Astra/H","score":61.7201540223898,"cost":1.5137032071897818},{"pair":"Astra/M","score":58.0406961953704,"cost":0.7332397479460004},{"pair":"Astra/Max","score":63.4156621911528,"cost":4.898356142016167},{"pair":"Astra/X","score":62.5703916487554,"cost":2.1704638517961095},{"pair":"Luna/H","score":37.7884911868679,"cost":0.027506481051998426},{"pair":"Luna/M","score":33.7579007952605,"cost":0.017177027066103738},{"pair":"Luna/X","score":39.3931007927836,"cost":0.034679464694897064},{"pair":"Sol/H","score":57.9550818366234,"cost":0.3301477364459228},{"pair":"Sol/M","score":56.3279187875219,"cost":0.23777944344823285},{"pair":"Sol/Max","score":59.4019797848511,"cost":0.6000701576033409},{"pair":"Sol/X","score":57.8705130482227,"cost":0.40936551388217185},{"pair":"Terra/H","score":47.4487526644231,"cost":0.12997079713920429},{"pair":"Terra/M","score":45.4493471931894,"cost":0.09742600559375594},{"pair":"Terra/Max","score":50.0150723234021,"cost":0.33169603169103706},{"pair":"Terra/X","score":48.6588482534288,"cost":0.17790833044104437}]},{"key":"Engineering","group":3,"title":"Engineering","note":["工程","Engineering"],"route":null,"unit":"pt","source":"https://artificialanalysis.ai/indexes/engineering","scenarios":false,"values":[{"pair":"Astra/H","score":64.8616052489178,"cost":1.412093222674644},{"pair":"Astra/M","score":59.6693795454545,"cost":0.6785533414805217},{"pair":"Astra/Max","score":68.2962351190476,"cost":4.721168610003574},{"pair":"Astra/X","score":65.8301183441558,"cost":2.0299762853335688},{"pair":"Luna/H","score":27.2949658008658,"cost":0.05754159845785282},{"pair":"Luna/M","score":24.9270749458874,"cost":0.030529725273224548},{"pair":"Luna/X","score":28.9893617965368,"cost":0.09266394914911746},{"pair":"Sol/H","score":58.6676577922078,"cost":0.39882234768095587},{"pair":"Sol/M","score":56.0195319264069,"cost":0.2797573512240263},{"pair":"Sol/Max","score":61.164913474026,"cost":0.7515057008537384},{"pair":"Sol/X","score":59.8421556818182,"cost":0.4708804608048927},{"pair":"Terra/H","score":46.5004481060606,"cost":0.17649657692222245},{"pair":"Terra/M","score":42.5741491883117,"cost":0.11170580612805435},{"pair":"Terra/Max","score":54.7933615800866,"cost":0.6835641948252393},{"pair":"Terra/X","score":49.4166886904762,"cost":0.27931641388175393}]},{"key":"FinanceIndex","group":3,"title":"Finance & Accounting","note":["金融与会计","Finance & accounting"],"route":null,"unit":"pt","source":"https://artificialanalysis.ai/indexes/finance-and-accounting","scenarios":false,"values":[{"pair":"Astra/H","score":59.6034194909802,"cost":1.3437713592553433},{"pair":"Astra/M","score":54.8024962518168,"cost":0.5903472289060346},{"pair":"Astra/Max","score":60.7402726520747,"cost":4.700443428534047},{"pair":"Astra/X","score":60.2099826818809,"cost":1.9773880105607051},{"pair":"Luna/H","score":29.2597336990213,"cost":0.022920180113545442},{"pair":"Luna/M","score":26.28493125715,"cost":0.013328942306756943},{"pair":"Luna/X","score":30.5505719071355,"cost":0.029872995599720814},{"pair":"Sol/H","score":54.8045133818589,"cost":0.2848617339446186},{"pair":"Sol/M","score":51.5655753831382,"cost":0.19580530846179023},{"pair":"Sol/Max","score":57.2061223535043,"cost":0.5600170954025689},{"pair":"Sol/X","score":55.4500514500154,"cost":0.3634138156982211},{"pair":"Terra/H","score":44.2078975186639,"cost":0.10596318485512},{"pair":"Terra/M","score":42.4945442070845,"cost":0.07501454976334786},{"pair":"Terra/Max","score":48.9942076168811,"cost":0.3116017009992435},{"pair":"Terra/X","score":47.6360436870371,"cost":0.15299121098266855}]},{"key":"Economics","group":3,"title":"Economics","note":["经济学","Economics"],"route":null,"unit":"pt","source":"https://artificialanalysis.ai/indexes/economics","scenarios":false,"values":[{"pair":"Astra/H","score":59.39,"cost":1.4187868225349014},{"pair":"Astra/M","score":54.0115166666667,"cost":0.6741059578767149},{"pair":"Astra/Max","score":62.1141666666667,"cost":4.776458989327867},{"pair":"Astra/X","score":60.8188,"cost":2.048331612519877},{"pair":"Luna/H","score":29.0440333333333,"cost":0.023969534533497587},{"pair":"Luna/M","score":26.6959166666667,"cost":0.014471714531684892},{"pair":"Luna/X","score":31.1937333333333,"cost":0.031093640009650314},{"pair":"Sol/H","score":54.6573166666667,"cost":0.30162297889076356},{"pair":"Sol/M","score":51.0954166666667,"cost":0.2129119132138798},{"pair":"Sol/Max","score":57.3505666666667,"cost":0.5821942606689269},{"pair":"Sol/X","score":55.4372166666667,"cost":0.38119020437130746},{"pair":"Terra/H","score":43.11615,"cost":0.11379383656148628},{"pair":"Terra/M","score":40.7578,"cost":0.0828522377178513},{"pair":"Terra/Max","score":48.4951333333333,"cost":0.3269900344891928},{"pair":"Terra/X","score":45.9988,"cost":0.16179494795265156}]},{"key":"Legal","group":3,"title":"Legal","note":["法律","Legal"],"route":null,"unit":"pt","source":"https://artificialanalysis.ai/indexes/legal","scenarios":false,"values":[{"pair":"Astra/H","score":56.8610646219692,"cost":1.1814571470059723},{"pair":"Astra/M","score":53.2669282315397,"cost":0.555199868278589},{"pair":"Astra/Max","score":58.0936156879609,"cost":4.008561087576314},{"pair":"Astra/X","score":57.7851216771688,"cost":1.711842912320312},{"pair":"Luna/H","score":26.6625113851463,"cost":0.020210519698771915},{"pair":"Luna/M","score":24.4588768232253,"cost":0.012194114248940104},{"pair":"Luna/X","score":28.3820559830065,"cost":0.02613699967641052},{"pair":"Sol/H","score":51.4427525828778,"cost":0.25214134615256384},{"pair":"Sol/M","score":48.8375306901849,"cost":0.17739641893552174},{"pair":"Sol/Max","score":55.0250544074692,"cost":0.4906679943075935},{"pair":"Sol/X","score":52.7854515121916,"cost":0.3200654901895465},{"pair":"Terra/H","score":42.4995079663352,"cost":0.09548275729805542},{"pair":"Terra/M","score":40.4989394605543,"cost":0.06946112942929103},{"pair":"Terra/Max","score":46.3841187912948,"cost":0.27583336479601933},{"pair":"Terra/X","score":43.7645095195222,"cost":0.13583186815888482}]},{"key":"Healthcare","group":3,"title":"Healthcare & Medical","note":["医疗健康","Healthcare & medical"],"route":null,"unit":"pt","source":"https://artificialanalysis.ai/indexes/healthcare-and-medical","scenarios":false,"values":[{"pair":"Luna/H","score":29.2476999706794,"cost":0.019891333827153107},{"pair":"Luna/M","score":27.4040799646255,"cost":0.01170781985567882},{"pair":"Luna/X","score":30.4893770348528,"cost":0.025745818501481013},{"pair":"Sol/H","score":51.2202794274198,"cost":0.2488123803730855},{"pair":"Sol/M","score":48.0420828112955,"cost":0.17322245985009876},{"pair":"Sol/Max","score":53.2867243277634,"cost":0.48165155920790226},{"pair":"Sol/X","score":52.1402662728141,"cost":0.3155878236831268},{"pair":"Terra/Max","score":44.7227955763038,"cost":0.26886038727273676}]}]},"versions":{"Luna":"6","Terra":"6.1","Sol":"6.2","Astra":"6.3"},"primary":["6.2 Sol","6.2 Sol","6.3 Astra","6.3 Astra"],"efforts":["Medium","High","High","Xhigh"],"limits":[3,6,8,8],"tree":[{"id":"01","parent":"","condition":false,"name":["任务入口","Assignment"],"note":["按子任务交付物和验收条件选择。信息不足时停在现在的分支。","Route the deliverable by its acceptance test. Stop at the current branch when uncertain."],"values":["Sol/M","Sol/M","Sol/H","Astra/H"]},{"id":"02","parent":"01","condition":false,"name":["固定执行","Prescribed work"],"note":["做法和检查均已确定，核对即可交付。若真实状态或权限决定结果，走操作。","Follow a fixed procedure with fixed checks. Route live state changes to operations."],"values":["Terra/M","Terra/M","Terra/H","Terra/H"]},{"id":"03","parent":"02","condition":false,"name":["逐项读写","Literal operations"],"note":["逐字读取、复制、计数或替换原值。","Read, copy, count or replace exact values."],"values":["Luna/M","Luna/H","Luna/H","Luna/H"]},{"id":"05","parent":"03","condition":true,"name":["图像读值","Image-only values"],"note":["仅在图中可辨认的标签、位置和关系。解释含义属于证据判断。","Check labels, positions or relationships only visible in an image. Interpretation belongs with evidence."],"values":["Terra/M","Terra/H","Terra/H","Terra/H"]},{"id":"06","parent":"02","condition":false,"name":["按规则整理","Field mapping"],"note":["按完整字段规则映射或合并，检查遗漏和重复。","Map or merge under complete field rules, checking omissions and duplicates."],"values":["Luna/H","Luna/H","Luna/H","Luna/H"]},{"id":"07","parent":"02","condition":false,"name":["按条件收集","Bounded search"],"note":["在指定范围按给定条件找齐资料。","Find sources within a fixed scope using explicit selection criteria."],"values":["Terra/M","Terra/M","Terra/H","Terra/H"]},{"id":"09","parent":"01","condition":false,"name":["证据与解释","Evidence & explanation"],"note":["回答现有问题，报告证据缺口和冲突。","Answer an existing question and report evidence gaps or conflicts."],"values":["Sol/M","Sol/M","Sol/H","Astra/H"]},{"id":"10","parent":"09","condition":false,"name":["来源评估","Source coverage"],"note":["交付足以覆盖问题的可靠来源。","Judge authority, coverage and conflicting sources."],"values":["Sol/M","Sol/M","Sol/H","Astra/H"]},{"id":"11","parent":"09","condition":false,"name":["事实与经过","Facts & causes"],"note":["说明发生了什么，或者现有行为如何产生。","Explain what happened or how an existing behavior arises."],"values":["Sol/M","Sol/M","Sol/H","Astra/H"]},{"id":"12","parent":"11","condition":false,"name":["材料综合","Document synthesis"],"note":["只整合材料已明说的事实。","Combine facts directly stated in the supplied materials."],"values":["Terra/M","Sol/M","Sol/M","Sol/M"]},{"id":"13","parent":"11","condition":false,"name":["单路追因","Single-path trace"],"note":["一条可复查的执行或因果路径足以解释结果。","Explain the result through one verifiable causal or execution path."],"values":["Terra/H","Terra/H","Terra/H","Terra/H"]},{"id":"14","parent":"11","condition":false,"name":["事实或路径重建","Reconstruction"],"note":["消解记录冲突，重建缺失的联系，逐项核实依据。","Resolve conflicting records or interacting paths. Check evidence and completeness."],"values":["Terra/Max","Sol/X","Sol/Max","Astra/Max"]},{"id":"14c","parent":"14","condition":true,"name":["只读仓库问答","Repository-only Q&A"],"note":["多条路径相互影响，且仅凭仓库即可作答。需要现场证据则回到重建。","Explain interacting paths using repository evidence alone. Stay at reconstruction if live records are needed."],"values":["Terra/Max","Sol/X","Terra/Max","Astra/Max"]},{"id":"18","parent":"09","condition":false,"name":["对照已定参照","Reference review"],"note":["要判断成品是否符合参照。机械比对走固定执行。","Judge how a result differs from an accepted reference. Purely mechanical comparisons use fixed steps."],"values":["Terra/H","Terra/H","Terra/H","Terra/H"]},{"id":"21","parent":"09","condition":false,"name":["证据判断","Evidence assessment"],"note":["判断证据能支持哪些结论。","Assess what the evidence supports."],"values":["Sol/M","Sol/M","Sol/H","Astra/H"]},{"id":"22","parent":"21","condition":false,"name":["数量核对","Reconciliation"],"note":["说明单位、口径、期间、例外和复算方法。","Reconcile units, definitions, periods and exceptions with a reproducible calculation."],"values":["Sol/M","Sol/M","Sol/H","Astra/H"]},{"id":"26","parent":"21","condition":false,"name":["判断主张","Claim assessment"],"note":["检查支持、反证与适用范围，区分观察和推断。","Check support, counterevidence and scope. Distinguish observations from inferences."],"values":["Sol/M","Sol/M","Sol/H","Astra/H"]},{"id":"27","parent":"09","condition":false,"name":["解释或适用规则","Established rules"],"note":["核对现有条款、例外和决定性事实。","Check existing provisions, exceptions and material facts."],"values":["Sol/M","Sol/M","Sol/H","Astra/H"]},{"id":"28","parent":"27","condition":false,"name":["解释范围","Interpretation"],"note":["说明一般规则的含义与边界。","Explain a rule and its scope."],"values":["Sol/M","Sol/M","Sol/H","Astra/H"]},{"id":"29","parent":"27","condition":false,"name":["适用到具体事项","Rule application"],"note":["把决定性事实对应到规则及例外。","Apply rules and exceptions to relevant facts."],"values":["Sol/M","Sol/M","Sol/H","Astra/H"]},{"id":"30","parent":"29","condition":true,"name":["争点与记录双重验收","Coverage & record fidelity"],"note":["仅当事实、规则与例外相互制约，且覆盖和事实准确均决定验收。","Use when interacting facts, rules and exceptions require both comprehensive coverage and record fidelity."],"values":["Sol/H","Sol/Max","Sol/Max","Astra/H"]},{"id":"31","parent":"09","condition":false,"name":["独立求解","Answer-only problems"],"note":["只按最终答案验收。若需要证明，走论证。","Solve independently, graded only on the final answer. Proofs use the reasoning branch."],"values":["Sol/M","Sol/M","Astra/H","Astra/Max"]},{"id":"33","parent":"31","condition":true,"name":["离线研究数学","Offline research mathematics"],"note":["工具相当且只验答案。最高档仅在任务本身需要 Max 时切换。","Comparable offline tools and final-answer grading. The top-tier exception requires a task that already warrants Max."],"values":["Sol/M","Sol/M","Astra/H","Sol/Max"]},{"id":"35","parent":"31","condition":true,"name":["工具辅助研究物理","Tool-assisted research physics"],"note":["可比离线工具，只验最终结果。","Comparable offline tools with only the final result graded."],"values":["Sol/M","Sol/M","Astra/H","Astra/H"]},{"id":"37","parent":"01","condition":false,"name":["成品与操作","Delivery & operations"],"note":["交回可用成果或达到目标状态，按实际结果复验。","Deliver a working result or the requested end state. Verify it in use."],"values":["Terra/M","Sol/H","Sol/X","Astra/X"]},{"id":"38","parent":"37","condition":false,"name":["文字表达","Writing & editing"],"note":["主张已定，改善措辞和结构，保留原意。","Draft or revise settled claims. Preserve meaning and tone."],"values":["Terra/H","Terra/H","Terra/H","Terra/H"]},{"id":"39","parent":"37","condition":false,"name":["软件功能","Software behavior"],"note":["实现真实功能并验证运行。仅供评审的原型归设计。","Implement and test real behavior. Review-only prototypes belong with design."],"values":["Terra/M","Terra/H","Terra/H","Terra/H"]},{"id":"40","parent":"39","condition":false,"name":["组件交付","Component work"],"note":["按契约验证新功能、复现并修复故障、检查重构前后行为。","Test the contract, reproduce the defect or check preserved behavior."],"values":["Terra/M","Terra/H","Terra/H","Terra/H"]},{"id":"44","parent":"39","condition":false,"name":["跨组件集成","Integration"],"note":["一名负责人验证整条实际路径，协调修复并复跑。","One owner verifies the complete path, coordinates interface fixes and reruns it."],"values":["Terra/H","Sol/M","Sol/Max","Astra/H"]},{"id":"44m","parent":"44","condition":true,"name":["跨语言等价迁移","Equivalent code migration"],"note":["仅在允许额外等待时使用。时间紧或未知则保留集成默认。","Only if equivalent behavior is required and time permits a longer run. Otherwise use integration."],"values":["Terra/H","Sol/M","Sol/Max","Sol/Max"]},{"id":"71","parent":"39","condition":true,"name":["交互三维体验","Interactive 3D"],"note":["浏览器三维场景本身决定验收。整应用还要检查场景外流程。","The browser scene or interaction is the deliverable. Check flows beyond the scene for full apps."],"values":["Sol/Max","Sol/Max","Sol/Max","Sol/Max"]},{"id":"73","parent":"71","condition":true,"name":["单场景保真","Single-scene fidelity"],"note":["有具体样稿，视觉还原和操作手感共同决定验收。","One specific brief, with visual fidelity and interaction polish both graded."],"values":["Sol/Max","Sol/Max","Astra/Max","Astra/Max"]},{"id":"47","parent":"37","condition":false,"name":["实际操作与恢复","Operation & recovery"],"note":["根据反馈探索路径并回读终态。同一负责人跟进到验收。","Explore as needed and read back the final state. Retain one owner through verification."],"values":["Terra/M","Sol/H","Sol/X","Astra/X"]},{"id":"48","parent":"47","condition":true,"name":["状态与权限约束","Constrained workflows"],"note":["已知步骤，权限或必经状态顺序决定成败。","Established steps with permissions or required state transitions."],"values":["Terra/M","Sol/M","Sol/H","Astra/Max"]},{"id":"56","parent":"47","condition":true,"name":["终端环境恢复","Terminal recovery"],"note":["终端主导的失效环境恢复，修复后复跑原失败检查。","Restore a failed environment from the terminal, then rerun the failing check."],"values":["Terra/H","Astra/M","Astra/M","Astra/H"]},{"id":"56o","parent":"47","condition":true,"name":["其他环境恢复","Other recovery"],"note":["非终端主导，仍需恢复并复验。","Restore a non-terminal environment and repeat the original check."],"values":["Terra/H","Sol/H","Sol/H","Astra/X"]},{"id":"52","parent":"37","condition":false,"name":["可调依赖模型","Editable models"],"note":["改变输入后，复查原生文件中公式、几何或装配依赖。","Reopen the native file, vary inputs and check formula or geometry dependencies."],"values":["Terra/M","Sol/H","Sol/X","Astra/X"]},{"id":"55","parent":"52","condition":true,"name":["迭代几何约束","Parametric geometry"],"note":["迭代修改参数化模型，在原生工具中检查约束。","Iterate on parameters and validate native geometry constraints."],"values":["Terra/M","Sol/X","Sol/Max","Astra/X"]},{"id":"57","parent":"37","condition":false,"name":["科学计算","Scientific computing"],"note":["方法已定，保留可复算输入、方法、结果和不确定性。","Use a settled method and verify reproducibility and relevant uncertainty."],"values":["Sol/M","Sol/M","Sol/H","Astra/X"]},{"id":"58","parent":"57","condition":true,"name":["误差与稳定性","Error bounds & stability"],"note":["仅当误差界或稳定性决定验收。常规收敛检查留在上级。","Use only when error bounds or stability determine acceptance."],"values":["Sol/M","Sol/H","Sol/H","Astra/X"]},{"id":"60","parent":"01","condition":false,"name":["方案与论证","Design & reasoning"],"note":["提出需独立评审的新方案、设计或证明。","Develop a new proposal, original design or argument for review."],"values":["Sol/H","Sol/H","Astra/H","Astra/H"]},{"id":"61","parent":"60","condition":false,"name":["规则或方法","Rules & methods"],"note":["明确行为规范或如何获得证据。","Define how a system should behave or how to gather evidence."],"values":["Sol/H","Sol/H","Astra/H","Astra/H"]},{"id":"62","parent":"61","condition":false,"name":["规则与契约","Rules & contracts"],"note":["用目标案例检验边界与例外。","Exercise proposed contracts on typical cases and exceptions."],"values":["Sol/H","Sol/H","Astra/H","Astra/H"]},{"id":"63","parent":"61","condition":false,"name":["研究方法","Research design"],"note":["共同设计假设、方法与观测量。","Design hypotheses, methods and observables together."],"values":["Sol/X","Sol/X","Astra/X","Astra/Max"]},{"id":"64","parent":"60","condition":false,"name":["论证","Proof & derivation"],"note":["验证完整推导、证明或反例。","Verify the argument, derivation or counterexample."],"values":["Sol/X","Sol/Max","Astra/Max","Astra/Max"]},{"id":"65","parent":"64","condition":false,"name":["逐步论证","Stepwise argument"],"note":["逐步检查前提、推导和原命题。","Check each step against the assumptions and target claim."],"values":["Sol/X","Sol/Max","Astra/Max","Astra/Max"]},{"id":"66","parent":"64","condition":false,"name":["形式化论证","Formal proof"],"note":["使用指定检查器，核对目标和假设未被改写。","Use the required proof checker and verify the original statement."],"values":["Sol/X","Sol/Max","Astra/Max","Astra/Max"]},{"id":"68","parent":"60","condition":false,"name":["视觉与交互方案","Visual & interaction design"],"note":["验收原创方案。可点击的评审原型仍属于设计。","Design an original experience, including clickable review prototypes."],"values":["Sol/H","Sol/H","Astra/H","Astra/H"]},{"id":"69","parent":"68","condition":false,"name":["静态表达","Visual communication"],"note":["指定受众能否读懂含义与层次。","Check hierarchy and comprehension for the audience."],"values":["Sol/H","Sol/H","Astra/H","Astra/H"]},{"id":"70","parent":"68","condition":false,"name":["交互方案","Interaction planning"],"note":["设计关键状态、操作和反馈。真实功能交给软件负责人。","Define states, actions and feedback. Running behavior belongs with software."],"values":["Sol/H","Sol/H","Sol/X","Astra/H"]}],"roles":[["cqp_analyst","Read-only analyst for independent analysis, competing constraints, and substantive judgment."],["cqp_bounded_analyst","Read-only analyst for bounded work with fixed criteria and strong validation."],["cqp_bounded_worker","Worker for bounded execution with fixed targets and strong validation."],["cqp_critical","Worker for an independent hard problem; select model and effort for the task."],["cqp_implementer","Worker for independent implementation, dependencies, and proportionate validation."],["cqp_operator","Operator for bounded execution under stable constraints and objective checks."],["cqp_reviewer","Read-only reviewer for a specific risk or change."],["cqp_scout","Read-only collector for bounded, checkable source search and extraction."]],"version":"0.8.0","tiers":["economy","balance","quality","extra-quality"]};
+const el=id=>document.getElementById(id),main=el('main'),dlg=el('dialog');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const titles=['Economy','Balance','Quality','Extra Quality'],models=DATA.primary,limits=DATA.limits;
+const index=Object.fromEntries(DATA.tree.map(r=>[r.id,r])),kids=id=>DATA.tree.filter(r=>r.parent===id);
+let lang=navigator.language.startsWith('zh')?0:1,tab=0,tier=2,scope='global',branch='37',diff=true,query='',active=null,online=false,picked=false;
+let useTierLimit=false,plan=null,busy=false,stale=false,project='',projects=[],available=null,notice='',failed=false
+const t=(a,b)=>lang?b:a, pair=x=>{
+ const [name,effort]=x.split('/')
+ const label='GPT-'+DATA.versions[name]+' '+name+' · '+({M:'Medium',H:'High',X:'Xhigh',Max:'Max'})[effort]
+ return '<span class="pair '+name+'" title="'+label+'" aria-label="'+label+'">'+x+'</span>'
+};
+const b=(act,label,cl='btn')=>'<button class="'+cl+'" data-do="'+act+'">'+label+'</button>';
+function routeName(r){return (r.condition?'<span class="dot">'+t('条件','If')+'</span>':'')+r.name[lang]}
+function path(r){return r.parent&&r.parent!=='01'?path(index[r.parent])+' › '+r.name[lang]:r.name[lang]}
+function found(r){return !query||[...r.name,...r.note,...(tab===1?r.values:[r.values[tier]])].join(' ').toLowerCase().includes(query.toLowerCase())}
+function draw(){
+ document.documentElement.lang=lang?'en':'zh-Hans'
+ const state=stale?t('请重新打开面板','Reopen the panel'):active?.tier?t('全局文件','Global file')+' · '+titles[DATA.tiers.indexOf(active.tier)]+' '+esc(active.version):online?t('未检测到全局预设','No global preset detected'):t('离线预览','Offline preview')
+ const local=scope==='project'
+ const ready=online&&!stale&&(!local||project)
+ main.innerHTML=`<header><div class="row"><div class="brand"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6v10q0 4 4 4h8M6 12h9q4 0 4-4V6"/><circle cx="6" cy="5" r="2.3"/><circle cx="19" cy="5" r="2.3"/><circle cx="20" cy="20" r="2.3"/></svg></div><div><h1>Agent Presets</h1><small>${state}</small></div><span class="badge version">v${DATA.version}</span></div>
+ <div class="actions tools">${b('lang',t('EN','中文'))}${online?b('check',t('检查更新','Check updates'))+b('update','<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M16.5 8A7 7 0 1 0 16 14M16.5 3v5h-5"/></svg>'+t('更新插件','Update plugin')):''}</div></header>
+ <div class="between"><h2>${t('选择档位','Choose a preset')}</h2><div class="actions targets"><select class="scope" id="scope" aria-label="Scope"><option value="global">${t('本机全局','Global')}</option><option value="project" ${local?'selected':''}>${t('指定项目','Project')}</option></select>${b('preview',t('预览改动','Preview changes'))}</div></div>
+ ${local&&online?'<select class="scope" id="project" aria-label="Project"><option value="">'+t('选择受信任的项目','Select a trusted project')+'</option>'+projects.map(p=>'<option value="'+esc(p)+'" '+(p===project?'selected':'')+'>'+esc(p)+'</option>').join('')+'</select>':''}
+ <div class="choices">${titles.map((x,i)=>`<div class="slot"><button class="option ${i===tier?'selected':''}" data-do="tier${i}" aria-pressed="${i===tier}"><div class="between"><div class="levels">${[0,1,2,3].map(j=>'<i class="'+(j<=i?'on':'')+'" style="height:'+(7+j*4)+'px"></i>').join('')}</div><i class="circle"></i></div><div><b>${x}</b><small>${t(['优先节省用量','平衡质量和费用','优先交付质量','追求最高质量'][i],['Lower usage','Value for money','Higher quality','Top quality'][i])}</small></div><div class="tight">GPT-${models[i]}<small>${t('建议推理强度','Suggested effort')} · ${DATA.efforts[i]}</small><small>${t('默认并发','Default limit')} · ${limits[i]}</small></div></button>${online?'<button class="switch '+(tier===i?'primary':'btn')+'" aria-label="'+t('应用 ','Apply ')+x+'" data-do="apply'+i+'" '+(ready?'':'disabled')+'>'+t('应用','Apply')+'</button>':''}</div>`).join('')}</div>
+ <div class="options-line"><div class="tip">${online?t('应用会开启子代理并设置默认主模型，保留你的推理强度。','Apply enables subagents and sets the default primary model. Your effort stays unchanged.'):t('离线可浏览分工。在 Codex 插件面板中应用档位或更新插件。','Explore offline. Open the plugin in Codex to apply a preset or update the plugin.')}</div>
+ ${online?'<label class="toggle"><input type="checkbox" id="useLimit" '+(useTierLimit?'checked ':'')+(ready?'':'disabled')+'>'+t('用档位上限替换自设并发','Replace my concurrency limit with the tier default')+'</label>':''}</div>
+ <div id="notice" role="status" data-error="${failed}">${esc(notice)}</div>
+ <nav class="tabs">${[t('决策树','Decision tree'),t('四档对照','Compare'),t('角色分工','Roles'),t('评测对比','Benchmarks')].map((label,i)=>b('tab'+i,label,tab===i?'active':'')).join('')}</nav>
+ <div id="bar"></div><div id="body"></div>`
+ if(el('useLimit'))el('useLimit').onchange=e=>{useTierLimit=e.target.checked;notice='';el('notice').textContent=''}
+ el('scope').onchange=e=>{scope=e.target.value;useTierLimit=false;project='';notice='';draw();if(scope==='project'&&online)loadProjects()}
+ if(el('project'))el('project').onchange=e=>{project=e.target.value;useTierLimit=false;notice='';draw()}
+ if(stale)main.querySelectorAll('[data-do="check"],[data-do="update"]').forEach(b=>b.disabled=true)
+ if(online&&!ready)main.querySelector('[data-do="preview"]').disabled=true
+ main.inert=busy
+ if(tab<2){
+ el('bar').innerHTML=`<div class="bar">${tab?'<label class="toggle"><input id="diff" type="checkbox" '+(diff?'checked':'')+'>'+t('仅看有差异的分工','Differences only')+'</label>':'<div class="tight">'+t('交付物不明确时','Unclear deliverable')+'　'+pair(index['01'].values[tier])+'</div>'}<input id="q" type="search" placeholder="${t('搜索任务、模型或验收条件','Find tasks or models')}" aria-label="Search" value="${esc(query)}"></div>`
+ el('q').oninput=e=>{query=e.target.value;body()}
+ if(tab)el('diff').onchange=e=>{diff=e.target.checked;body()}
+ }
+ body()
+}
+function leaf(r,flatten=false){
+ return '<div class="leaf"><details><summary class="row"><span>'+routeName(r)+'</span><span class="right">'+pair(r.values[tier])+'<i>›</i></span></summary><p>'+(flatten?esc(path(r))+'<br>':'')+r.note[lang]+'</p>'+chartLink(r)+'</details>'+(flatten?'':'<div class="sub">'+kids(r.id).map(c=>leaf(c)).join('')+'</div>')+'</div>'
+}
+function body(){
+ let h='',rs=DATA.tree.filter(r=>found(r)),none='<div class="box">'+t('没有匹配结果','No matching results')+'</div>'
+ if(tab===0){
+ const r=index[branch];
+ if(query)h=rs.length?'<div class="box">'+rs.map(r=>leaf(r,true)).join('')+'</div>':none;
+ else h=`<div class="split"><aside class="box">${kids('01').map((c,i)=>b('go'+c.id,'<b><label>0'+(i+1)+'</label>'+c.name[lang]+'</b>'+pair(c.values[tier]),'branch '+(branch===c.id?'active':''))).join('')}</aside><section class="box"><div class="route"><div class="between"><h2>${r.name[lang]}</h2>${pair(r.values[tier])}</div><p>${r.note[lang]} ${t('找不到更具体的条件时，使用本级组合。','Use this default if no narrower condition fits.')}</p></div>${kids(branch).map(c=>leaf(c)).join('')}</section></div>`
+ } else if(tab===1){
+ rs=rs.filter(r=>!diff||new Set(r.values).size>1)
+ h=rs.length?`<div class="box scroll"><table><thead><tr><th>${t('交付物','Deliverable')}</th>${titles.map((v,i)=>'<th class="'+(i===tier?'focus':'')+'">'+v+'</th>').join('')}</tr></thead><tbody>${rs.map(r=>'<tr><td><details><summary>'+routeName(r)+'</summary><p>'+r.note[lang]+'</p></details></td>'+r.values.map((v,i)=>'<td class="'+(i===tier?'focus':'')+'">'+pair(v)+'</td>').join('')+'</tr>').join('')}</tbody></table></div>`:none
+ }else if(tab===2){
+ const z=['独立分析证据、冲突与取舍，只读。','按明确标准核验限定范围，只读。','执行边界明确、可独立验证的修改。','负责一个明确的困难问题。','独立实现、处理依赖并验证结果。','按既定流程执行并检查最终状态。','针对特定风险或改动独立审查，只读。','查找并摘录可核实的信息，只读。']
+ h='<p class="legend">'+t('角色决定职责。模型和推理强度由任务的验收条件决定。','Roles define responsibilities. The acceptance test determines model and effort.')+'</p><div class="roles">'+DATA.roles.map(([k,d],i)=>'<div class="box"><h3>'+k+'</h3><p>'+esc(t(z[i],d))+'</p></div>').join('')+'</div>'
+ }else h=evidence()
+ el('body').innerHTML=h
+ if(tab===3){
+  el('frontier').onchange=e=>{frontierOnly=e.target.checked;body();el('frontier').focus({preventScroll:true})}
+  if(el('cache'))el('cache').onchange=e=>{cache=e.target.value;body();el('cache').focus({preventScroll:true})}
+  if(online)el('source').onclick=async e=>{
+   e.preventDefault()
+   const url=e.currentTarget.href
+   try{await request('ui/open-link',{url})}
+   catch{dialog(t('评测来源','Benchmark source'),'<p style="overflow-wrap:anywhere">'+esc(url)+'</p>')}
+  }
+ }
+}
+const charts=DATA.bench.charts
+let chart=charts[0],cache='0',frontierOnly=false
+function chartLink(r){
+ const match=charts.find(c=>c.route===r.id)
+ return match?b('bench-'+match.key,t('查看评测','Compare results')+' · '+esc(match.title)+' ↗','jump'):''
+}
+function evidence(){
+ const c=chart,values=c.values,extra=c.key==='Auto'?'events':values.some(v=>v.minutes!=null)?'minutes':null
+ const cost=r=>r[c.scenarios?'cost'+cache:'cost']
+ const front=r=>cost(r)!=null&&!values.some(v=>cost(v)!=null&&v.score>=r.score&&cost(v)<=cost(r)&&(v.score>r.score||cost(v)<cost(r)))
+ const moneys=n=>n==null?'—':'$'+n.toFixed(n<.01?5:n<1?3:2)
+ const labels=[t('软件开发','Software'),t('工具与办公','Office & tools'),t('研究与判断','Research'),t('行业指数','Industry')]
+ const pill=(x,text)=>'<button data-do="bench-'+x.key+'" aria-pressed="'+(x.key===c.key)+'">'+esc(text)+'</button>'
+ const route=index[c.route],choice=route?.values[tier]
+ const group=labels.map((name,i)=>'<button data-do="group-'+i+'" aria-pressed="'+(i===c.group)+'">'+name+'</button>').join('')
+ const options=charts.filter(x=>x.group===c.group).map(x=>pill(x,x.group===3?x.note[lang]:x.title.replace('AA Coding Agent Index 2.1',t('Codex 综合','Codex index')).replace('Vals · ',''))).join('')
+ const missing=DATA.bench.pool.filter(p=>!values.some(v=>v.pair===p))
+ const note=c.group===3?t('AA 加权行业指数与加权费用，仅代表这个行业的任务组合。','AA weighted score and cost reflect this particular mix of tasks.'):c.note[lang]
+ const extraHeader=extra==='events'?t('违规次数','Violations'):t('均时 / 分','Avg min')
+ const axis=c.unit==='Elo'?Math.max(...values.map(v=>v.score)):100
+ const metric=c.unit==='Elo'?'Elo':c.unit==='%'?t('成绩','Score'):t('分数','Points')
+ const plotted=values.filter(v=>!frontierOnly||front(v)).sort((a,b)=>b.score-a.score||cost(a)-cost(b))
+ const row='score-row'+(extra?' has-extra':'')
+ const calc=c.scenarios?'<select class="scope" aria-label="Cache scenario" id="cache"><option value="0">'+t('估价 · 输入全未命中','Estimate · no input cached')+'</option><option value="1" '+(cache==='1'?'selected':'')+'>'+t('估价 · 输入全命中','Estimate · all input cached')+'</option></select>':''
+ const chartName=c.group===3?'AA · '+c.title:c.title
+ let h='<div class="benchmark-top"><div class="chart-tabs">'+group+'</div><small>'+t('数据截至 2026-12-12','Snapshot · 2026-12-12')+'</small></div><div class="bench-list">'+options+'</div>'
+ h+='<section class="box chart"><div class="between chart-top"><div class="chart-title"><h2>'+esc(chartName)+' <a id="source" target="_blank" rel="noopener noreferrer" href="'+esc(c.source)+'">'+t('来源','Source')+' ↗</a></h2><small>'+esc(note)+'</small></div>'+calc+'</div>'
+ if(route){
+ h+='<div class="metrics"><b>'+titles[tier]+'</b><span>'+route.name[lang]+'</span>'+pair(choice)
+ if(missing.includes(choice))h+='<span>'+t('此组合在本榜缺测','No result here for this pair')+'</span>'
+ else if(frontierOnly&&!front(values.find(v=>v.pair===choice)))h+='<span>'+t('当前组合已被筛选隐藏','Current pair hidden by filter')+'</span>'
+ h+='</div>'
+ }
+ h+='<div class="bench-head"><div class="key"><span class="mark"></span>'+t('质量与费用前沿','Quality–cost frontier')+' · '+values.filter(front).length+'/'+values.length+'</div><label class="toggle"><input id="frontier" type="checkbox" '+(frontierOnly?'checked':'')+'>'+t('只看前沿','Frontier only')+'</label></div>'
+ h+='<div class="'+row+' head"><span class="who">'+t('模型 / 强度','Model / effort')+'</span><span></span><span>'+metric+'</span><span>'+(c.scenarios?t('估价 / 题','Est. / task'):c.group===3?t('加权费用','Wtd. cost'):t('费用 / 题','Cost / task'))+'</span>'+(extra?'<span>'+extraHeader+'</span>':'')+'</div>'
+ for(const v of plotted){
+ const score=v.score.toFixed(c.unit==='Elo'?0:c.title.startsWith('Vals · ')?3:2)+(c.unit==='%'?'%':'')
+ const mark=front(v)?'<i class="mark" role="img" aria-label="'+t('前沿','Frontier')+'"></i>':''
+ const detail=extra==='events'?v.events:v.minutes?.toFixed(1)
+ h+='<div data-pair="'+v.pair+'" class="'+row+' '+v.pair.split('/')[0]+(mark?' efficient':'')+(v.pair===choice?' active':'')+'"><div class="who">'+pair(v.pair)+mark+'</div><div class="rail"><i style="width:'+(v.score/axis*100)+'%"></i></div><strong>'+score+'</strong><span>'+moneys(cost(v))+'</span>'+(extra?'<span>'+(detail??'—')+'</span>':'')+'</div>'
+ }
+ h+='<details class="method"><summary>'+t('读图与覆盖范围','How to read this chart')+' · '+values.length+'/'+DATA.bench.pool.length+' '+t('组有实测','tested')+'</summary>'
+ h+='<p>'+t('绿点表示在有成绩和费用的组合里，没有其他组合能同时做到分数不低、费用不高，并且至少一项更好。前沿只比较本榜分数和费用。派发还要看验收条件、实际耗时和其他证据。','A green dot means no other priced result scores at least as well for the same or lower cost with a strict gain on either measure. Selection also considers acceptance checks, timing and other evidence.')+'</p>'
+ h+='<p>'+t('费用单位为美元，不能直接换算成套餐额度。缺测组合不排名，前代保底分不当作本代实测。','Costs are in USD. They do not measure plan usage. Unmeasured pairs are unranked. Previous generations are excluded.')+'</p>'
+ if(c.scenarios)h+='<p>'+t('估价按同一批输入和输出量分别假设输入全部未命中或全部读取缓存。分项耗时未公布。','Estimates use the same token counts priced with no input cached or all input cached. Component timing is unavailable.')+'</p>'
+ if(missing.length)h+='<p>'+t('缺少本代实测','No current-generation result')+' · '+missing.join(' · ')+'</p>'
+ return h+'</details></section>'
+}
+
+let sequence=0
+const pending=new Map()
+function post(data){parent.postMessage({jsonrpc:'2.0',...data},'*')}
+function request(method,params,ms=10000){
+ return new Promise((resolve,reject)=>{
+ const id=++sequence,timer=setTimeout(()=>{pending.delete(id);reject(new Error('timeout'))},ms)
+ pending.set(id,msg=>{clearTimeout(timer);pending.delete(id);msg.error?reject(new Error(t('请求未获确认','Request not confirmed'))):resolve(msg.result)})
+ post({id,method,params})
+ })
+}
+function dialog(title,html){
+ el('heading').textContent=title
+ el('content').innerHTML=html
+ if(!dlg.open)dlg.showModal()
+}
+async function tool(name,args={}){
+ const result=await request('tools/call',{name,arguments:args},name==='install_presets_update'?480000:150000)
+ if(result?.isError)throw Error(result.content?.[0]?.text||t('操作未完成','Action failed'))
+ if(!result?.structuredContent)throw Error(t('未收到结果','Missing result'))
+ return result.structuredContent
+}
+async function run(message,fn){
+ if(busy||stale||!online)return
+ if(dlg.open)dlg.close()
+ busy=true;failed=false;notice=message;draw()
+ try{notice=await fn()||''}
+ catch(err){
+  failed=true
+  notice=t('未能确认操作完成，请先核对当前状态。','Could not confirm completion. Check the current state first. ')+err.message
+ }finally{busy=false;draw()}
+}
+function loadProjects(){
+ return run(t('读取受信任的项目…','Reading trusted projects…'),async()=>{
+  projects=(await tool('list_preset_projects')).projects
+  if(!projects.length)return t('没有受信任的项目，请在 Codex 中打开并信任目标项目。','Open and trust a project in Codex first.')
+ })
+}
+const selection=i=>({version:DATA.version,tier:DATA.tiers[i],scope,project,concurrency:useTierLimit?'tier':'preserve'})
+function capText(data){
+ const label=data.limitManaged?t('随档位调整','follows tier'):t('沿用已有设置','preserved')
+ return t('并发上限 ','Limit ')+(data.limitValue??t('由运行环境决定','set by runtime'))+' · '+label
+}
+function preview(){
+ const name=titles[tier],where=scope==='project'?esc(project)||t('指定项目','Project'):t('本机全局','Global')
+ const summary='<div class="stat"><b>'+where+' · '+name+'</b><br>GPT-'+models[tier]+' · '+t('建议推理强度 ','Suggested effort ')+DATA.efforts[tier]+'</div>'
+ const title=t('预览改动','Preview changes')
+ if(!online)return dialog(title,summary+'<p>'+t('默认并发 ','Default limit ')+limits[tier]+t('。应用时保留自设上限和推理强度。离线预览未读取本机文件。','. Explicit limits and effort are preserved. Offline preview has no access to your settings.')+'</p>')
+ const args=selection(tier)
+ return run(t('核对配置…','Checking settings…'),async()=>{
+  const data=await tool('preview_preset',args)
+  if(data.version!==DATA.version||data.tier!==args.tier||data.written!==false)throw Error(t('请重新打开面板','Reopen the panel'))
+  if(!data.preview)throw Error(t('请重新预览','Preview again'))
+  plan=data.preview
+  const files=data.files.length?'<details><summary>'+t('将写入的文件','Files to write')+' · '+data.files.length+'</summary>'+esc(data.files.join('\n'))+'</details>':t('无需更改','Already up to date')
+  const toggle=data.enabledBefore===false?t('子代理将从关闭改为开启','Subagents will be enabled'):t('子代理已启用，将保持开启','Subagents will stay enabled')
+  const settings='<p>'+toggle+'<br>'+esc(capText(data))+'</p>'
+  const details=data.limitManaged&&!data.limit.includes(' | ')?'':'<details><summary>'+t('并发设置来源','Limit source')+'</summary>'+esc(data.limit)+'</details>'
+  dialog(title,summary+settings+details+'<p>'+t('保留推理强度。尚未写入。','Effort stays unchanged. No files written.')+'</p>'+files+'<div class="row">'+b('apply'+tier,t('应用 ','Apply ')+name,'primary')+'</div>')
+ })
+}
+function applyTier(i){
+ const args=selection(i),name=titles[i]
+ if(dlg.open&&plan)args.preview=plan
+ plan=null
+ return run(t('正在应用 ','Applying ')+name+'…',async()=>{
+  const data=await tool('apply_preset',args)
+  if(data.version!==DATA.version||data.tier!==args.tier||data.written!==true||data.enabled!==true||!Array.isArray(data.files))throw Error(t('请核对配置','Check settings'))
+  tier=i;picked=true;useTierLimit=false
+  const global=args.scope==='global'
+  if(global)active={tier:args.tier,version:DATA.version}
+  const where=global?t('本机全局','Global'):args.project
+  const next=global?t('请在新会话核对配置，项目设置可能覆盖全局值。','Check the result in a new chat. Project settings can override global defaults.'):t('请在所选项目中新开会话核对配置。','Check the result in a new chat in this project.')
+  return where+' · '+name+t(' · 子代理已开启 · ',' · Subagents on · ')+capText(data)+' · '+(data.files.length?t('已写入并回读。','Saved and verified. '):t('配置已是最新。','Already up to date. '))+next
+ })
+}
+async function install(data){
+ const target=data.available
+ el('notice').textContent=t('正在更新插件至 ','Updating plugin to ')+target+'…'
+ const result=await tool('install_presets_update',{version:DATA.version,target,origin:data.origin})
+ if(result.version!==target||result.presetsChanged!==false)throw Error(t('请核对已安装的版本','Check the installed version'))
+ stale=true
+ return t('插件已更新至 ','Plugin updated to ')+target+t('。已应用的预设未改动。请重新打开面板。','. Presets unchanged. Reopen the panel.')
+}
+function update(installNow){
+ available=null
+ return run(t('正在检查插件更新…','Checking for updates…'),async()=>{
+  const data=await tool('check_presets_update')
+  if(data.version!==DATA.version||!data.origin||!['local','git'].includes(data.kind))throw Error(t('请重新打开面板','Reopen the panel'))
+  if(installNow&&data.available)return install(data)
+  available=data.available?data:null
+  const info='<div class="stat">Agent Presets · '+DATA.version+'<br>'+t('市场版本 ','Marketplace ')+esc(data.market)+' · GitHub '+esc(data.latest||t('未核实','unverified'))+'</div>'
+  const note=available?(data.kind==='git'?t('更新前将核对市场与正式标签。','The marketplace must match the release tag. '):'')+t('已应用的预设将保留。','Applied presets will stay unchanged.'):data.kind==='local'?t('本地市场暂无更新。请先把新版放到原注册目录。','No newer local package. Stage a new version in the registered folder first.'):data.latest?t('已是最新正式版或更高版本。','The current version matches or exceeds the latest release.'):t('未能确认最新正式版。','Could not verify the latest release.')
+  dialog(t('插件更新','Plugin updates'),info+'<p>'+note+'</p>'+(available?b('install',t('更新至 ','Update to ')+esc(data.available),'primary'):''))
+ })
+}
+el('close').onclick=()=>dlg.close()
+document.addEventListener('click',async e=>{
+ const key=e.target.closest('[data-do]')?.dataset.do
+ if(!key||busy)return
+ if(key==='preview')return preview()
+ if(/^apply[0-3]$/.test(key))return applyTier(Number(key.slice(-1)))
+ if(key==='update'||key==='check')return update(key==='update')
+ if(key==='install'&&available)return run(t('更新中…','Updating…'),()=>install(available))
+ if(key.startsWith('bench-')||key.startsWith('group-')){
+  const fromTree=tab!==3
+  chart=charts.find(c=>key==='bench-'+c.key||key==='group-'+c.group)
+  frontierOnly=false
+  tab=3
+  if(fromTree){draw();main.querySelector('.tabs').scrollIntoView({block:'start'})}
+  else {body();main.querySelector('[data-do="'+key+'"]').focus({preventScroll:true})}
+  return
+ }
+ if(key==='lang')lang=1-lang
+ if(key.startsWith('go')){branch=key.slice(2);body();return}
+ if(key.startsWith('tier')){tier=Number(key.slice(-1));picked=true}
+ if(key.startsWith('tab')){tab=Number(key.slice(-1));query=''}
+ draw()
+})
+if(new URLSearchParams(location.search).get('lang')==='zh')lang=0
+if(location.hash==='#benchmarks')tab=3
+draw()
+if(parent!==window){
+ window.addEventListener('message',e=>{
+ const m=e.data
+ if(e.source!==parent||m?.jsonrpc!=='2.0')return
+ if(m.method==='ui/notifications/tool-result'){
+ const status=m.params?.structuredContent?.global
+ if(status&&DATA.tiers.includes(status.tier)){
+ active=status
+ if(!picked)tier=DATA.tiers.indexOf(status.tier)
+ draw()
+ }
+ }else if(m.method==='ui/resource-teardown')post({id:m.id,result:{}})
+ else pending.get(m.id)?.(m)
+ })
+ request('ui/initialize',{appInfo:{name:'agent-presets',version:DATA.version},appCapabilities:{},protocolVersion:'2026-01-26'}).then(r=>{
+ online=r.hostCapabilities?.serverTools!=null
+ post({method:'ui/notifications/initialized',params:{}})
+ draw()
+ new ResizeObserver(()=>post({method:'ui/notifications/size-changed',params:{height:Math.ceil(main.getBoundingClientRect().height)}})).observe(main)
+ }).catch(()=>{})
+}
+</script></body></html>

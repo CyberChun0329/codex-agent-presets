@@ -1,0 +1,245 @@
+﻿tier,panel,n,pick,linear,skip_anchor
+balance,Arena,2,Sol/Max / Terra/Max,Sol/Max / Terra/Max,
+balance,CAD,4,Sol/H,Sol/X,Sol/M→Sol/X / Sol/Max→Sol/H
+balance,Migration,6,Sol/Max,Sol/Max,Terra/Max→Astra/Max / Sol/Max / Astra/Max→Sol/Max / Terra/Max
+balance,Finance,6,Astra/M,Astra/M,Sol/Max→Astra/M / Astra/X→Astra/M
+balance,Life,4,Sol/H,Sol/H,Sol/M→Sol/X / Sol/Max→Sol/H
+balance,Scene,1,—,—,Sol/Max→—
+balance,Analyst,4,Sol/H,Sol/H,Sol/M→Sol/H / Sol/X / Sol/X→Sol/H
+balance,Auto,15,Sol/M,Sol/M,Luna/M→Sol/M / Astra/Max→Sol/M
+balance,Briefcase,15,Sol/M,Sol/X,Luna/M→Sol/M / Astra/Max→Sol/M
+balance,FC0,9,Sol/Max,Sol/X,Sol/M→Sol/Max / Astra/Max→Sol/X
+balance,FC1,9,Sol/Max,Astra/H,Sol/M→Astra/H / Astra/Max→Sol/X
+balance,QA0,9,Terra/Max,Terra/Max,Sol/M→Terra/Max / Astra/Max→Sol/X
+balance,QA1,9,Terra/Max,Terra/Max,Sol/M→Terra/Max / Astra/Max→Sol/X
+balance,Terminal0,9,Astra/M,Astra/M,Sol/M→Astra/H / Astra/M / Astra/H→Astra/M
+balance,Terminal1,9,Astra/M,Astra/M,Sol/M→Astra/H / Astra/M / Astra/H→Astra/M
+balance,Coding,9,Astra/H,Astra/H,Sol/M→Astra/H / Astra/Max→Sol/X
+balance,Crit,15,Terra/M,Terra/M,Luna/M→Terra/M / Astra/Max→Terra/M
+balance,CritHard,15,Terra/M,Sol/M,Luna/M→Terra/M / Astra/Max→Terra/M
+balance,Stirrup,15,Sol/M,Sol/M,Luna/M→Sol/M / Astra/Max→Terra/M
+balance,GDP,15,Terra/M,Terra/M,Luna/M→Terra/M / Astra/X→Terra/M
+balance,Harvey,5,Sol/Max,Sol/Max,Sol/M→Sol/Max / Astra/Max→Sol/H
+balance,HLE,15,Sol/M,Sol/M,Luna/M→Sol/M / Astra/Max→Sol/M
+balance,MLCR,8,Luna/X,Luna/X,Luna/M→Terra/Max / Sol/Max→Luna/X
+balance,MMMU,11,Terra/H,Terra/H,Luna/M→Terra/H / Astra/Max→Terra/H
+balance,Science,15,Sol/M,Sol/H,Luna/M→Sol/M / Astra/Max→Sol/M
+balance,TerminalOther,15,Terra/H,Sol/H,Luna/M→Terra/H / Astra/X→Terra/H
+balance,Vials,2,Sol/Max / Terra/Max,Sol/Max / Terra/Max,
+balance,Ops,4,Sol/X,Sol/X,Sol/M→Sol/X / Sol/Max→Sol/H
+balance,Lean,1,—,—,Sol/Max→—
+balance,Math,1,—,—,Sol/Max→—
+balance,SciCode,7,Terra/X,Luna/X,Luna/M→Luna/X / Terra/Max→Luna/X
+balance,Patch,4,Sol/H,Sol/H,Sol/M→Sol/H / Sol/Max / Sol/Max→Sol/H
+balance,HLAB,6,Sol/Max,Sol/Max,Terra/Max→Astra/Max / Sol/Max / Astra/Max→Sol/Max / Terra/Max
+balance,Vibe,6,Astra/X,Sol/Max,Astra/M→Astra/X / Astra/Max→Sol/Max
+balance,IT,0,—,—,
+balance,Intelligence,15,Sol/M,Sol/M,Luna/M→Sol/M / Astra/Max→Sol/M
+balance,Knowledge,15,Sol/M,Sol/M,Luna/M→Sol/M / Astra/X→Sol/M
+balance,EMB,6,Astra/M,Astra/M,Terra/Max→Astra/H / Astra/Max→Astra/M
+balance,Research,6,Astra/H / Astra/M,Astra/H / Astra/M,
+balance,Tax,6,Astra/M / Astra/X,Astra/M / Astra/X,
+balance,Autoform,2,Astra/Max / Sol/Max,Astra/Max / Sol/Max,
+balance,TerminalVals,6,Astra/H,Astra/H,Sol/Max→Astra/H / Astra/Max→Astra/M
+balance,Calendar,8,Terra/M,Luna/M / Sol/H,Luna/M→Terra/M / Sol/H→Terra/M
+balance,GDPval,8,Luna/X,Luna/H,Luna/M→Luna/X / Sol/Max→Luna/X
+balance,LCR,7,Luna/X,Luna/X,Luna/M→Luna/X / Terra/Max→Luna/X
+balance,Physics,5,Sol/H,Sol/H,Sol/M→Sol/H / Sol/Max / Sol/Max→Sol/H / Sol/M
+balance,health,4,Sol/H,Sol/H,Sol/M→Sol/X / Sol/Max→Sol/H
+balance,Strategy,15,Sol/M,Sol/M,Luna/M→Sol/M / Astra/Max→Sol/M
+balance,FinanceIndex,15,Sol/M,Sol/H,Luna/M→Sol/M / Astra/Max→Sol/M
+balance,Engineering,15,Sol/M,Sol/M,Luna/M→Sol/M / Astra/Max→Sol/M
+balance,Legal,15,Sol/M,Sol/H,Luna/M→Sol/M / Astra/Max→Sol/M
+balance,Economics,15,Sol/M,Sol/H,Luna/M→Sol/H / Astra/Max→Sol/M
+balance,Healthcare,8,Sol/M,Sol/H,Luna/M→Sol/M / Sol/Max→Sol/M
+balance,Analysis,15,Sol/M,Sol/M,Luna/M→Sol/M / Astra/Max→Sol/M
+balance,Presentation,15,Sol/X,Sol/Max,Luna/M→Sol/X / Astra/Max→Sol/M
+balance,Rubric,15,Sol/M,Astra/H,Luna/M→Sol/M / Astra/Max→Sol/M
+balance,Mystery,2,Astra/Max / Sol/Max,Astra/Max / Sol/Max,
+balance,SAGE,1,—,—,Astra/Max→—
+balance,SRE,1,—,—,Astra/Max→—
+balance,ScienceVals,2,Astra/Max / Sol/Max,Astra/Max / Sol/Max,
+balance,TerminalOfficial,4,Astra/H,Astra/H,Astra/M→Astra/H / Astra/Max / Astra/Max→Astra/H / Astra/M
+economy,Arena,2,Terra/Max,Terra/Max,Sol/Max→—
+economy,CAD,4,Sol/H,Sol/M,Sol/M→Sol/X / Sol/Max→Sol/M
+economy,Migration,6,Sol/Max,Sol/Max,Terra/Max→Sol/Max / Astra/Max→Terra/Max
+economy,Finance,6,Astra/M,Sol/Max,Sol/Max→Astra/M / Astra/X→Astra/M
+economy,Life,4,Sol/H,Sol/M,Sol/M→Sol/X / Sol/Max→Sol/H
+economy,Scene,1,—,—,Sol/Max→—
+economy,Analyst,4,Sol/H,Sol/M,Sol/M→Sol/H / Sol/X→Sol/H
+economy,Auto,15,Terra/M,Luna/H,Luna/M→Terra/M / Astra/Max→Terra/M
+economy,Briefcase,15,Sol/M,Luna/M,Luna/M→Sol/M / Astra/Max→Luna/X
+economy,FC0,9,Sol/X,Sol/X,Sol/M→Sol/Max / Astra/Max→Sol/X
+economy,FC1,9,Sol/X,Sol/X,Sol/M→Sol/Max / Astra/Max→Sol/X
+economy,QA0,9,Terra/Max,Terra/Max,Sol/M→Terra/Max / Astra/Max→Sol/M
+economy,QA1,9,Terra/Max,Terra/Max,Sol/M→Terra/Max / Astra/Max→Sol/M
+economy,Terminal0,9,Astra/M,Astra/M,Sol/M→Astra/M / Astra/H→Astra/M
+economy,Terminal1,9,Astra/M,Astra/M,Sol/M→Astra/M / Astra/H→Astra/M
+economy,Coding,9,Sol/X,Sol/X,Sol/M→Sol/X / Astra/Max→Sol/X
+economy,Crit,15,Terra/M,Luna/X,Luna/M→Terra/M / Astra/Max→Terra/M
+economy,CritHard,15,Terra/M,Luna/M,Luna/M→Terra/M / Astra/Max→Terra/M
+economy,Stirrup,15,Terra/M,Luna/M,Luna/M→Sol/M / Astra/Max→Terra/M
+economy,GDP,15,Terra/M,Luna/H,Luna/M→Terra/M / Astra/X→Terra/M
+economy,Harvey,5,Sol/Max,Sol/M,Sol/M→Sol/Max / Astra/Max→Sol/M
+economy,HLE,15,Sol/M,Luna/M,Luna/M→Sol/M / Astra/Max→Sol/M
+economy,MLCR,8,Luna/X,Luna/X,Luna/M→Luna/X / Sol/Max→Luna/X
+economy,MMMU,11,Terra/M,Luna/M,Luna/M→Terra/M / Astra/Max→Terra/M
+economy,Science,15,Sol/M,Luna/M,Luna/M→Sol/M / Astra/Max→Terra/M
+economy,TerminalOther,15,Terra/M,Luna/M,Luna/M→Terra/M / Astra/X→Terra/H
+economy,Vials,2,Terra/Max,Terra/Max,Sol/Max→—
+economy,Ops,4,Sol/H,Sol/M,Sol/M→Sol/X / Sol/Max→Sol/H
+economy,Lean,1,—,—,Sol/Max→—
+economy,Math,1,—,—,Sol/Max→—
+economy,SciCode,7,Luna/X,Luna/M,Luna/M→Luna/X / Terra/Max→Luna/X
+economy,Patch,4,Sol/H,Sol/M,Sol/M→Sol/H / Sol/Max→Sol/H
+economy,HLAB,6,Sol/Max,Sol/Max,Terra/Max→Sol/Max / Astra/Max→Terra/Max
+economy,Vibe,6,Sol/Max,Sol/Max,Astra/M→Astra/X / Astra/Max→Sol/Max
+economy,IT,0,—,—,
+economy,Intelligence,15,Sol/M,Luna/M,Luna/M→Sol/M / Astra/Max→Terra/M
+economy,Knowledge,15,Terra/M,Sol/M,Luna/M→Terra/M / Astra/X→Sol/M
+economy,EMB,6,Astra/M,Astra/M,Terra/Max→Astra/M / Astra/Max→Astra/M
+economy,Research,6,Astra/M,Astra/M,Astra/H→Astra/M
+economy,Tax,6,Astra/M,Astra/M,Astra/X→Astra/M
+economy,Autoform,2,Sol/Max,Sol/Max,Astra/Max→—
+economy,TerminalVals,6,Astra/H,Astra/M,Sol/Max→Astra/H / Astra/Max→Astra/M
+economy,Calendar,8,Luna/M,Luna/M,Sol/H→Luna/M
+economy,GDPval,8,Luna/X,Luna/M,Luna/M→Luna/X / Sol/Max→Luna/X
+economy,LCR,7,Luna/X,Luna/X,Luna/M→Luna/X / Terra/Max→Luna/X
+economy,Physics,5,Sol/H,Sol/M,Sol/M→Sol/H / Sol/Max→Sol/M
+economy,health,4,Sol/H,Sol/M,Sol/M→Sol/H / Sol/Max→Sol/H
+economy,Strategy,15,Sol/M,Luna/M,Luna/M→Sol/M / Astra/Max→Terra/M
+economy,FinanceIndex,15,Terra/M,Luna/M,Luna/M→Sol/M / Astra/Max→Terra/M
+economy,Engineering,15,Sol/M,Luna/M,Luna/M→Sol/M / Astra/Max→Terra/M
+economy,Legal,15,Terra/M,Luna/M,Luna/M→Terra/H / Astra/Max→Terra/M
+economy,Economics,15,Sol/M,Luna/M,Luna/M→Sol/M / Astra/Max→Terra/M
+economy,Healthcare,8,Luna/X,Luna/M,Luna/M→Luna/X / Sol/Max→Luna/X
+economy,Analysis,15,Sol/M,Luna/M,Luna/M→Sol/M / Astra/Max→Luna/X
+economy,Presentation,15,Sol/M,Luna/M,Luna/M→Sol/M / Astra/Max→Luna/X
+economy,Rubric,15,Sol/M,Luna/M,Luna/M→Sol/M / Astra/Max→Luna/X
+economy,Mystery,2,Sol/Max,Sol/Max,Astra/Max→—
+economy,SAGE,1,—,—,Astra/Max→—
+economy,SRE,1,—,—,Astra/Max→—
+economy,ScienceVals,2,Sol/Max,Sol/Max,Astra/Max→—
+economy,TerminalOfficial,4,Astra/H,Astra/M,Astra/M→Astra/H / Astra/Max→Astra/M
+quality,Arena,2,Sol/Max,Sol/Max,Terra/Max→—
+quality,CAD,4,Sol/H,Sol/X,Sol/M→Sol/X / Sol/Max→Sol/H
+quality,Migration,6,Sol/Max,Sol/Max,Terra/Max→Astra/Max / Astra/Max→Sol/Max
+quality,Finance,6,Astra/M,Astra/X,Sol/Max→Astra/M / Astra/X→Astra/M
+quality,Life,4,Sol/H,Sol/X,Sol/M→Sol/X / Sol/Max→Sol/H
+quality,Scene,1,—,—,Sol/Max→—
+quality,Analyst,4,Sol/H,Sol/X,Sol/M→Sol/X / Sol/X→Sol/H
+quality,Auto,15,Sol/M,Astra/Max,Luna/M→Sol/M / Astra/Max→Sol/M
+quality,Briefcase,15,Sol/X,Astra/Max,Luna/M→Sol/X / Astra/Max→Sol/M
+quality,FC0,9,Astra/H,Astra/H,Sol/M→Astra/H / Astra/Max→Sol/Max
+quality,FC1,9,Astra/H,Astra/H,Sol/M→Astra/H / Astra/Max→Sol/X
+quality,QA0,9,Terra/Max,Terra/Max,Sol/M→Terra/Max / Astra/Max→Terra/Max
+quality,QA1,9,Terra/Max,Terra/Max,Sol/M→Terra/Max / Astra/Max→Terra/Max
+quality,Terminal0,9,Astra/M,Astra/M,Sol/M→Astra/H / Astra/H→Astra/M
+quality,Terminal1,9,Astra/M,Astra/M,Sol/M→Astra/H / Astra/H→Astra/M
+quality,Coding,9,Astra/H,Astra/H,Sol/M→Astra/H / Astra/Max→Sol/X
+quality,Crit,15,Terra/M,Sol/M,Luna/M→Sol/M / Astra/Max→Terra/M
+quality,CritHard,15,Sol/M,Astra/H,Luna/M→Sol/M / Astra/Max→Terra/H
+quality,Stirrup,15,Sol/M,Sol/M,Luna/M→Sol/M / Astra/Max→Sol/M
+quality,GDP,15,Terra/M,Terra/M,Luna/M→Terra/M / Astra/X→Terra/M
+quality,Harvey,5,Sol/Max,Astra/Max,Sol/M→Sol/Max / Astra/Max→Sol/Max
+quality,HLE,15,Sol/H,Astra/H,Luna/M→Sol/H / Astra/Max→Sol/M
+quality,MLCR,8,Sol/H,Sol/Max,Luna/M→Sol/X / Sol/Max→Terra/Max
+quality,MMMU,11,Terra/H,Astra/X,Luna/M→Terra/H / Astra/Max→Terra/H
+quality,Science,15,Sol/H,Astra/H,Luna/M→Sol/H / Astra/Max→Sol/M
+quality,TerminalOther,15,Sol/H,Sol/H,Luna/M→Sol/H / Astra/X→Sol/H
+quality,Vials,2,Sol/Max,Sol/Max,Terra/Max→—
+quality,Ops,4,Sol/X,Sol/Max,Sol/M→Sol/X / Sol/Max→Sol/H
+quality,Lean,1,—,—,Sol/Max→—
+quality,Math,1,—,—,Sol/Max→—
+quality,SciCode,7,Terra/X,Terra/Max,Luna/M→Terra/X / Terra/Max→Luna/X
+quality,Patch,4,Sol/H,Sol/Max,Sol/M→Sol/Max / Sol/Max→Sol/H
+quality,HLAB,6,Sol/Max,Sol/Max,Terra/Max→Astra/Max / Astra/Max→Sol/Max
+quality,Vibe,6,Astra/X,Astra/Max,Astra/M→Astra/X / Astra/Max→Sol/Max
+quality,IT,0,—,—,
+quality,Intelligence,15,Sol/M,Astra/H,Luna/M→Sol/M / Astra/Max→Sol/M
+quality,Knowledge,15,Sol/M,Astra/M,Luna/M→Sol/M / Astra/X→Sol/M
+quality,EMB,6,Astra/H,Astra/X,Terra/Max→Astra/H / Astra/Max→Astra/M
+quality,Research,6,Astra/H,Astra/H,Astra/M→Sol/Max
+quality,Tax,6,Astra/X,Astra/X,Astra/M→Sol/Max
+quality,Autoform,2,Astra/Max,Astra/Max,Sol/Max→—
+quality,TerminalVals,6,Astra/H,Astra/H,Sol/Max→Astra/H / Astra/Max→Astra/M
+quality,Calendar,8,Terra/M,Sol/H,Luna/M→Terra/M / Sol/H→Terra/M
+quality,GDPval,8,Luna/X,Sol/Max,Luna/M→Sol/Max / Sol/Max→Luna/X
+quality,LCR,7,Luna/X,Terra/Max,Luna/M→Terra/H / Terra/Max→Luna/X
+quality,Physics,5,Sol/H,Sol/Max,Sol/M→Sol/Max / Sol/Max→Sol/H
+quality,health,4,Sol/H,Sol/Max,Sol/M→Sol/Max / Sol/Max→Sol/H
+quality,Strategy,15,Sol/M,Sol/H,Luna/M→Sol/H / Astra/Max→Sol/M
+quality,FinanceIndex,15,Sol/H,Sol/Max,Luna/M→Sol/H / Astra/Max→Sol/M
+quality,Engineering,15,Sol/M,Astra/H,Luna/M→Sol/H / Astra/Max→Sol/M
+quality,Legal,15,Sol/H,Sol/Max,Luna/M→Sol/H / Astra/Max→Sol/M
+quality,Economics,15,Sol/H,Sol/Max,Luna/M→Sol/H / Astra/Max→Sol/H
+quality,Healthcare,8,Sol/M,Sol/X,Luna/M→Sol/M / Sol/Max→Sol/M
+quality,Analysis,15,Sol/M,Astra/X,Luna/M→Sol/M / Astra/Max→Sol/M
+quality,Presentation,15,Sol/X,Sol/Max,Luna/M→Sol/Max / Astra/Max→Sol/X
+quality,Rubric,15,Sol/X,Astra/Max,Luna/M→Sol/X / Astra/Max→Sol/M
+quality,Mystery,2,Astra/Max,Astra/Max,Sol/Max→—
+quality,SAGE,1,—,—,Astra/Max→—
+quality,SRE,1,—,—,Astra/Max→—
+quality,ScienceVals,2,Astra/Max,Astra/Max,Sol/Max→—
+quality,TerminalOfficial,4,Astra/H,Astra/Max,Astra/M→Astra/Max / Astra/Max→Astra/H
+extra-quality,Arena,2,Sol/Max,Sol/Max,Terra/Max→—
+extra-quality,CAD,4,Sol/X,Sol/Max,Sol/M→Sol/X / Sol/Max→Sol/H
+extra-quality,Migration,6,Sol/Max,Astra/Max,Terra/Max→Astra/Max / Astra/Max→Sol/Max
+extra-quality,Finance,6,Astra/X,Astra/X,Sol/Max→Astra/M
+extra-quality,Life,4,Sol/H,Sol/Max,Sol/M→Sol/X / Sol/Max→Sol/H
+extra-quality,Scene,1,—,—,Sol/Max→—
+extra-quality,Analyst,4,Sol/H,Sol/X,Sol/M→Sol/X / Sol/X→Sol/H
+extra-quality,Auto,15,Sol/M,Astra/Max,Luna/M→Sol/M / Astra/Max→Sol/M
+extra-quality,Briefcase,15,Sol/Max,Astra/Max,Luna/M→Sol/Max / Astra/Max→Sol/X
+extra-quality,FC0,9,Astra/H,Astra/H,Sol/M→Astra/H / Astra/Max→Sol/Max
+extra-quality,FC1,9,Astra/H,Astra/H,Sol/M→Astra/H / Astra/Max→Sol/Max
+extra-quality,QA0,9,Terra/Max,Astra/Max,Sol/M→Terra/Max / Astra/Max→Terra/Max
+extra-quality,QA1,9,Terra/Max,Astra/Max,Sol/M→Terra/Max / Astra/Max→Terra/Max
+extra-quality,Terminal0,9,Astra/M,Astra/H,Sol/M→Astra/H / Astra/H→Astra/M
+extra-quality,Terminal1,9,Astra/M,Astra/H,Sol/M→Astra/H / Astra/H→Astra/M
+extra-quality,Coding,9,Astra/H,Astra/Max,Sol/M→Astra/H / Astra/Max→Astra/H
+extra-quality,Crit,15,Sol/M,Astra/H,Luna/M→Sol/M / Astra/Max→Sol/M
+extra-quality,CritHard,15,Sol/M,Astra/H,Luna/M→Sol/M / Astra/Max→Sol/M
+extra-quality,Stirrup,15,Sol/M,Astra/Max,Luna/M→Sol/M / Astra/Max→Sol/M
+extra-quality,GDP,15,Terra/M,Astra/X,Luna/M→Terra/M / Astra/X→Terra/M
+extra-quality,Harvey,5,Astra/Max,Astra/Max,Sol/M→Astra/Max
+extra-quality,HLE,15,Sol/H,Astra/Max,Luna/M→Sol/H / Astra/Max→Sol/H
+extra-quality,MLCR,8,Sol/X,Sol/Max,Luna/M→Sol/X / Sol/Max→Sol/H
+extra-quality,MMMU,11,Astra/H,Astra/Max,Luna/M→Astra/H / Astra/Max→Terra/H
+extra-quality,Science,15,Sol/H,Astra/H,Luna/M→Sol/H / Astra/Max→Sol/H
+extra-quality,TerminalOther,15,Sol/H,Astra/X,Luna/M→Sol/H / Astra/X→Sol/H
+extra-quality,Vials,2,Sol/Max,Sol/Max,Terra/Max→—
+extra-quality,Ops,4,Sol/X,Sol/Max,Sol/M→Sol/Max / Sol/Max→Sol/X
+extra-quality,Lean,1,—,—,Sol/Max→—
+extra-quality,Math,1,—,—,Sol/Max→—
+extra-quality,SciCode,7,Terra/Max,Terra/Max,Luna/M→Terra/X
+extra-quality,Patch,4,Sol/H,Sol/Max,Sol/M→Sol/Max / Sol/Max→Sol/H
+extra-quality,HLAB,6,Sol/Max,Astra/Max,Terra/Max→Astra/Max / Astra/Max→Sol/Max
+extra-quality,Vibe,6,Astra/X,Astra/Max,Astra/M→Astra/Max / Astra/Max→Sol/Max
+extra-quality,IT,0,—,—,
+extra-quality,Intelligence,15,Sol/H,Astra/X,Luna/M→Sol/X / Astra/Max→Sol/M
+extra-quality,Knowledge,15,Sol/M,Astra/M,Luna/M→Sol/M / Astra/X→Astra/M
+extra-quality,EMB,6,Astra/H,Astra/Max,Terra/Max→Astra/H / Astra/Max→Astra/H
+extra-quality,Research,6,Astra/H,Astra/H,Astra/M→Astra/H
+extra-quality,Tax,6,Astra/X,Astra/X,Astra/M→Astra/X
+extra-quality,Autoform,2,Astra/Max,Astra/Max,Sol/Max→—
+extra-quality,TerminalVals,6,Astra/H,Astra/Max,Sol/Max→Astra/H / Astra/Max→Astra/H
+extra-quality,Calendar,8,Sol/M,Sol/H,Luna/M→Sol/M / Sol/H→Sol/M
+extra-quality,GDPval,8,Sol/Max,Sol/Max,Luna/M→Sol/Max
+extra-quality,LCR,7,Terra/H,Terra/Max,Luna/M→Terra/H / Terra/Max→Terra/H
+extra-quality,Physics,5,Sol/Max,Sol/Max,Sol/M→Sol/Max
+extra-quality,health,4,Sol/Max,Sol/Max,Sol/M→Sol/Max
+extra-quality,Strategy,15,Sol/H,Astra/X,Luna/M→Sol/H / Astra/Max→Sol/H
+extra-quality,FinanceIndex,15,Sol/H,Astra/X,Luna/M→Sol/H / Astra/Max→Sol/H
+extra-quality,Engineering,15,Sol/X,Astra/Max,Luna/M→Sol/X / Astra/Max→Sol/H
+extra-quality,Legal,15,Sol/X,Astra/X,Luna/M→Sol/X / Astra/Max→Sol/H
+extra-quality,Economics,15,Sol/H,Astra/Max,Luna/M→Sol/H / Astra/Max→Sol/H
+extra-quality,Healthcare,8,Sol/M,Sol/Max,Luna/M→Sol/M / Sol/Max→Sol/M
+extra-quality,Analysis,15,Sol/X,Astra/Max,Luna/M→Sol/Max / Astra/Max→Sol/M
+extra-quality,Presentation,15,Sol/Max,Astra/Max,Luna/M→Sol/Max / Astra/Max→Sol/X
+extra-quality,Rubric,15,Astra/H,Astra/Max,Luna/M→Astra/H / Astra/Max→Sol/X
+extra-quality,Mystery,2,Astra/Max,Astra/Max,Sol/Max→—
+extra-quality,SAGE,1,—,—,Astra/Max→—
+extra-quality,SRE,1,—,—,Astra/Max→—
+extra-quality,ScienceVals,2,Astra/Max,Astra/Max,Sol/Max→—
+extra-quality,TerminalOfficial,4,Astra/H,Astra/Max,Astra/M→Astra/Max / Astra/Max→Astra/H

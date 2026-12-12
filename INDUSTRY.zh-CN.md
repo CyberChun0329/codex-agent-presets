@@ -1,42 +1,32 @@
-# 行业证据与派发
+# 行业证据与任务选型
 
 [English](INDUSTRY.md)
 
-先按决定验收的工作选中现有分工。需要行业判断，或存在该行业特有的关键错误时，再用行业证据选择模型和推理档位。混合项目中，能独立验收的工作可以分别交付；相互依赖的判断由一个负责人贯通，再把已确认的结果交给下游。
+按决定验收的检查选型。同一个金融项目可能既要按表核对，又要建可编辑工作簿和判断争议事项。三者需要不同的证据和检查。相互依赖的判断交给同一负责人。
 
-## 先定 Balance
+## 用行业指数找到对口评测
 
-1. **四档共用验收要求。** 把会使交付失效的错误单独检查。费用或关键错误缺测时，保留这个缺口。
-2. **比较同口径数据。** 优先使用与任务相近、且模型、推理档、运行条件、分数和费用相匹配的评测。把验收相关的错误、质量和成本一起比较。有复核和返工费用时，合计到总成本。公开评测通常只覆盖执行成本。
-3. **在已测组合中比较。** 有平均预算时，在预算内选质量最高的，同分取价格较低的。有质量目标时，选满足目标的最低成本组合。两者都未定时，列出各组合领先的预算区间。预设给出常见任务的建议默认。成本或出错代价不同的任务可按条件换档。 [复算预算区间](benchmarks/README.zh-CN.md#比较-v070-的默认组合)
-4. **从 Balance 延伸。** Economy 在能达到同一验收要求时少花钱。Quality 和 Extra Quality 愿意为任务上重要的质量多付费。继续升档如果缺乏收益证据，或带来新的关键错误，两档可以选择同一个组合。
+Artificial Analysis（AA）把独立测量的任务加权为六个行业指数。先看指数的子项和权重，再找与交付物最接近的评测，核对推理档位、运行设置与得分单位。综合指数与其中的子项共享证据。2026 年 12 月的数据中，金融与会计、战略与运营、法律、工程和经济学有 GPT-6.3 Astra 的成绩，医疗健康仍缺同代结果。[六项图表数据](benchmarks/v0.8.0/charts.json)展示实测组合，[观测表](benchmarks/v0.8.0/observations.csv)还保留标明代际的参考值。[AA 行业指数方法与权重](https://artificialanalysis.ai/methodology/capability-indexes)
 
-AA 行业指数给出一组任务的加权得分和费用。用权重和分项检查是否覆盖关键工作、筛选候选；加权费用可用于同一指数内的组合比较。实际派发优先看与交付最相近的分项或专项评测。总分与其分项共享证据。 [AA 方法](https://artificialanalysis.ai/methodology/capability-indexes) · [六项得分与加权成本](benchmarks/aa-capability-indexes.csv) · [32 项组成权重](benchmarks/aa-capability-weights.csv)
+| 行业 | 任务匹配与证据 |
+| --- | --- |
+| 金融与会计 | 对账规则完整时按固定步骤执行。数字冲突时说明单位、期间和例外，让他人能复算。情景联动的工作簿要改变输入并检查重算。Vals EMB 上，Sol/Max 得分 74.29%，每题 0.84 美元、均时 14.8 分钟，Astra/H 对应 77.11%、1.80 美元和 8.4 分钟。评测覆盖工作簿建模，多项默认档位仍缺同场结果。交付时验证实际工作簿中的依赖关系。[Vals Excel 建模评测](https://www.vals.ai/benchmarks/emb-v1-1) |
+| 战略与运营 | 权限或状态顺序决定验收时，使用受约束的流程分支。AutomationBench 的 657 项任务中，Sol/H 的违规事件为 237 起，少于 Sol/M 的 261 起，严格通过率为 40.49% 和 41.40%。检查操作顺序并回读受影响的状态。反馈会改变可行路径时，走一般操作分支。[AutomationBench-AA](https://artificialanalysis.ai/evaluations/automationbench-aa) |
+| 法律 | 应用既定规则时，把决定性事实对应到条款和例外。规则和事实相互作用，且争点覆盖与记录准确均决定验收时，使用相应条件分支。Harvey LAB-AA 检查交付物是否有偏离所给案卷的实质错误。外部权威决定结论时另行核验。[Harvey LAB-AA](https://artificialanalysis.ai/evaluations/harvey-lab-aa) · [Vals HLAB](https://www.vals.ai/benchmarks/hlab) |
+| 医疗健康 | 用材料综合整理明示事实。争议时间线或冲突记录要重建并引用决定性条目。MLCR-AA 同时考查病历问答的完整性和准确性。HealthBench 测量对话任务，普通场景与专业场景口径不同。按实际任务范围使用对应证据，并核对决定结论的记录。[MLCR-AA](https://artificialanalysis.ai/evaluations/mlcr-aa) · [HealthBench Professional](https://artificialanalysis.ai/evaluations/healthbench) |
+| 工程 | 在实际运行环境验收软件。数值有效性决定验收时用科学计算分支。对于可编辑几何，改一个参数，在原生应用检查约束和联动对象。具备可比离线工具的只验答案研究物理题可用 CritPt 对应条件。[BenchCAD 2.1](https://benchcad.com/blog/benchcad-2-1) · [CritPt v2](https://artificialanalysis.ai/evaluations/critpt-v2) |
+| 经济学 | 比较研究与识别主张用证据判断。验证已定估计方法用科学计算，选择识别策略与观测量用研究设计。AA 经济学指数加权知识、推理等多类任务。估计和因果识别的专项证据仍待补充。[AA 经济学指数](https://artificialanalysis.ai/indexes/economics) |
 
-## 六个行业怎样接进现有决策树
+## 用验收条件选型
 
-| 行业 | 什么工作决定验收 | 证据与选择 |
-| --- | --- | --- |
-| 金融与会计 | 按指定流程对账走规定工作。需要判断差异和口径走定量分析。既定框架下、需要独立推理的可核验建模答案，可走困难固定问答。需要交付可编辑工作簿，且要核对公式和情景如何联动时，走受约束模型构建。估值假设未定时走设计。 | Vals Finance Agent 的一般定量分析中，Sol/Max 为 **79.94%／$1.43**，优于 Astra/Max 的 78.08%／$5.50。金融建模中，Astra/Max 为 **50.74%／$6.07**，高于 Sol/Max 的 39.65%／$1.54。建模分项缺低档对照，AA-AnalystAgent 则覆盖多个领域。沿用现有分工，按实际分析任务选候选。 [Vals](https://www.vals.ai/benchmarks/fabv2-1) · [AA-AnalystAgent](https://artificialanalysis.ai/evaluations/aa-analyst-agent) |
-| 战略与运营 | 固定步骤走规定工作。依赖实时权限和状态走有状态工具。要随反馈规划交付走端到端工具。流程和考核规则未定时走设计。 | AutomationBench 上 Sol/Medium→High，运营的违规从 **30 降到 23 次／100 题**，财务则从 **47 升到 52 次／120 题**，分项缺对应费用。EnterpriseOps 全榜最终状态测试支持继续比较同一行的 Medium 与 High。现有默认保留。 [AutomationBench](https://artificialanalysis.ai/evaluations/automationbench-aa) · [EnterpriseOps](https://artificialanalysis.ai/evaluations/enterprise-ops-gym-aa) |
-| 法律 | 直接引用明文走查找或文档问答。具体结论依赖相互影响的规则、例外和关键事实时，走个案规则适用。重建案情控制验收时走重证据综合。制定新的规则走设计。 | Harvey LAB-AA 测完整法律交付，并检查对给定案情记录的忠实性。任务依赖外部判例、法规或法律教义时，仍要单独核查这些依据。 [Harvey LAB-AA](https://artificialanalysis.ai/evaluations/harvey-lab-aa) · [评分方法](https://artificialanalysis.ai/methodology/intelligence-benchmarking#harvey-lab-aa-v11) |
-| 医疗健康 | 汇总病历明示事实走文档问答。消解矛盾记录、重建关键时间线走重证据综合。其他专业判断按实际证据与科学任务派发。 | MLCR-AA 的准确和完整是两项指标，支持现有病历综合路线。原版 HealthBench 是一般健康对话。HealthBench Professional 的 6.2 汇总结果缺匹配推理档和任务成本，现有默认保留。 [MLCR-AA](https://artificialanalysis.ai/evaluations/mlcr-aa) · [HealthBench](https://artificialanalysis.ai/evaluations/healthbench) |
-| 工程 | 软件行为已定时走实现或集成；数值有效性决定验收时走科学计算。规格明确且须核对修改后的几何或装配约束时，走受约束模型构建。待定需求、公差或方法走设计。 | BenchCAD Core 的 Codex 成绩可参考这类 CAD 任务。以原生文件中的几何、约束和可编辑性验收。研究级物理题只验最终答案，且可用相当的离线工具时，走 CritPt 分支。 [BenchCAD](https://benchcad.com/blog/benchcad-2-1) · [CritPt](https://artificialanalysis.ai/evaluations/critpt-v2) |
-| 经济学 | 比较研究及其识别假设走证据判断。估计方法已定、数值有效性决定验收时走科学计算。选择识别策略、变量或观测方式走设计。 | AA 经济学指数混合知识、端到端知识工作、推理和长文本。缺独立的计量执行与因果识别分档成本对照，因此保留现有默认。 [AA 经济学指数](https://artificialanalysis.ai/indexes/economics) |
-
-## 两类任务与组合
-
-**个案规则适用**交付的是具体结论，结果取决于既有规则如何相互作用以及哪些关键事实成立。例如判断过渡条款是否会改变一项申请适用的要求。按完整决策表判定走规定操作，解释条款含义走规则解释，重建有争议的申请时间线走重证据综合，制定新条款走设计。
-
-**受约束模型构建**要求按已定规格制作或修改可编辑模型，并验证关联元素在变化后仍满足要求。例如修改参数化装配或搭建情景联动工作簿。若编辑或运行步骤及检查已完全给定，走规定操作。主要工作在于选择工具或组织文件时，走端到端工具。验收取决于软件行为时走代码集成，取决于数值有效性时走科学计算。
-
-有相近任务证据时，使用下表组合。证据不足时，分别从通用规则解释或端到端工具的组合起步。下方评测只支持与各自任务可比的选型。
-
-| 任务 | Economy | Balance | Quality | Extra Quality |
+| 工作 | Economy | Balance | Quality | Extra Quality |
 | --- | --- | --- | --- | --- |
-| 个案规则适用 | Sol/High | Sol/Max | Sol/Max | Astra/High |
-| 受约束模型构建 | Terra/Medium | Sol/Xhigh | Sol/Max | Astra/Xhigh |
+| 规则与事实相互制约，争点覆盖和记录准确均须验收 | Sol/H | Sol/Max | Sol/Max | Astra/H |
+| 修改输入后仍保持依赖关系的可编辑模型 | Terra/M | Sol/H | Sol/X | Astra/X |
+| 迭代参数化几何并在原生工具中复验约束 | Terra/M | Sol/X | Sol/Max | Astra/X |
 
-**法律案例。** Harvey 的 Sol/Max 全项通过分数为 **11.1%／$1.92**，Sol/High 为 **5.8%／$1.03**。每个已检查任务的实质性记录错误从 High 的 **0.025 次**升至 Max 的 **0.050 次**。Balance 重视覆盖度时用 Max。优先避免与案情记录相悖的实质性错误，且后续能核对关键争点的覆盖时，用 High。Economy 从 High 开始。Quality 可在额外覆盖与更少记录错误值得付费时选 Astra/High。Extra Quality 默认 Astra/High，得分 **13.3%／$3.86**。Astra/Max 达 **15.0%／$6.35**，实质性记录错误为 **0.058 次**，高于 Astra/High 的 **0.033 次**。交付时核对相关法源和决定结论的事实。 [法律分档数据](benchmarks/task-tradeoffs-6.2.csv)
+**资格裁定。** 过渡条款会改变适用要求，案卷里的日期会决定条款是否适用。核验日期和权威条款，并检查决定是否覆盖全部实质争点。Harvey LAB-AA 中，Sol/H 与 Sol/Max 的全通过率为 5.83% 和 11.11%，每题 1.03 和 1.92 美元。实质记录错误从每个已检查任务 0.025 起升至 0.050 起。Astra/Max 得分 17.50%，每题 14.24 美元，实质记录错误为 0.125 起。该面板缺 6.3 Astra/H。Vals HLAB 的独立设置中，Sol/Max 得分 12.08%，每题 2.25 美元，Astra/H 对应 7.50% 和 4.56 美元。两种口径的得分、费用和覆盖不同，继续按实际案件核对覆盖和事实保真。[Harvey LAB-AA](https://artificialanalysis.ai/evaluations/harvey-lab-aa) · [Vals HLAB](https://www.vals.ai/benchmarks/hlab) · [观测表](benchmarks/v0.8.0/observations.csv)
 
-**CAD 建模案例。** 同场 BenchCAD 中，Sol/High、Xhigh、Max 分数为 **64.0、70.4、73.1**，每例 **$0.75、$1.00、$1.60**。Balance 默认花 **$0.25** 多拿 **6.4 分**。局部迭代修改可以在下游工作前用原生工具验证且有省费需求时，选 High。Quality 为下一段 **2.7 分**付费。Extra Quality 默认 Astra/Xhigh，得分 **77.6／$3.36**。若修正几何会牵连后续装配，用户优先追求质量且预算允许，可选 **82.5／$5.43** 的 Astra/Max。Economy 沿用工具任务的 Terra/Medium 起点。BenchCAD 缺少 Terra 的匹配结果。实际验收以可编辑模型中的几何和约束为准。 [BenchCAD 分档数据](benchmarks/task-tradeoffs-6.2.csv)
+**CAD 装配。** 按既定尺寸和约束修改一族零件时，重新打开模型，改变一个驱动尺寸，检查相关零件是否正确联动。BenchCAD 2.1 Core 上，Sol/H、X、Max 的得分为 64.0、70.4、73.1，每题分别为 0.75、1.00、1.60 美元。Balance 对迭代几何用 Sol/X，局部修改能立即在原生应用检错时可用 Sol/H。选型数据缺本代 Astra 和 Terra 的同场成绩。[BenchCAD 2.1](https://benchcad.com/blog/benchcad-2-1) · [观测表](benchmarks/v0.8.0/observations.csv)
+
+预算已给定时，在对口评测中比较预算内各组合的质量。质量要求可量化时，比较达到要求的组合费用。再检查失败后果，把有实测依据的复核、延误和返工纳入总成本。[选型方法](benchmarks/README.zh-CN.md#选型方法)用相对得分和执行费用提出常见任务的默认组合。

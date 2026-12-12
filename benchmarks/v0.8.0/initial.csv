@@ -1,0 +1,253 @@
+﻿tier,id,task,primary,n,initial,status,margin,linear,by_panel,scope
+balance,01,交付物待定,,0,—,no fit,,—,Intelligence=Sol/M,无已知任务构成
+balance,02,固定执行,,0,—,no fit,,—,Auto=Sol/M,未测完全给定的步骤
+balance,03,逐项读写,,0,—,no fit,,—,,机械抽取与核对
+balance,06,按完整规则整理,,0,—,no fit,,—,,逐字段映射
+balance,07,按条件收集,,0,—,no fit,,—,Research=Astra/H / Astra/M,没有固定条件查全实测
+balance,09,证据与解释,,0,—,no fit,,—,Knowledge=Sol/M | GDP=Terra/M,不把知识与文档的混合比例设成常数
+balance,10,来源评估,Research,6,Astra/H / Astra/M,tie,-0.0,Astra/H / Astra/M,Research=Astra/H / Astra/M | Knowledge=Sol/M,法律检索只能近似，不直接测来源清单
+balance,11,事实与经过,,0,—,no fit,,—,GDP=Terra/M | QA0=Terra/Max,不混合材料与代码
+balance,11,事实与经过,,0,—,no fit,,—,GDP=Terra/M | QA1=Terra/Max,不混合材料与代码
+balance,12,材料综合,GDP LCR,15,—,cycle,,Luna/X,GDP=Terra/M | LCR=Luna/X | MLCR=Luna/X,给定材料的问答，答案完整度不等于摘要质量
+balance,13,单路追因,QA0,9,Terra/Max,conditional,0.4847033928877433,Terra/Max,QA0=Terra/Max | Coding=Astra/H,仓库问答没有区分路径数量和纯日志
+balance,13,单路追因,QA1,9,Terra/Max,conditional,0.4911389407214733,Terra/Max,QA1=Terra/Max | Coding=Astra/H,仓库问答没有区分路径数量和纯日志
+balance,14,事实或路径重建,MLCR,8,Luna/X,conditional,0.04481150668560496,Luna/X,MLCR=Luna/X | GDP=Terra/M | QA0=Terra/Max,记录重建要求准确与完整，代码交互另看原生问答
+balance,14,事实或路径重建,MLCR,8,Luna/X,conditional,0.04481150668560496,Luna/X,MLCR=Luna/X | GDP=Terra/M | QA1=Terra/Max,记录重建要求准确与完整，代码交互另看原生问答
+balance,18,对照已定参照,SAGE,1,—,insufficient,,—,SAGE=— | Rubric=Sol/M,既定准则审阅仅覆盖特定学科
+balance,21,证据判断,,0,—,no fit,,—,Analysis=Sol/M | Knowledge=Sol/M,不假定固定数量与定性比重
+balance,22,数量核对,Analyst,4,Sol/H,conditional,0.6775461637807312,Sol/H,Analyst=Sol/H | FinanceIndex=Sol/M,多表多次全对，需核对判分与费用分母
+balance,26,判断主张,Knowledge Analysis,15,Sol/M,conditional,0.13342449853887375,Sol/M,Knowledge=Sol/M | Analysis=Sol/M | MMMU=Terra/H | Vials=Sol/Max / Terra/Max,事实克制与分析质量只覆盖部分能力
+balance,27,解释或适用规则,,0,—,no fit,,—,Legal=Sol/M,行业权重不能代表通用规则
+balance,28,解释范围,Research Tax,6,Astra/M,conditional,0.8849594910664385,Astra/M,Research=Astra/H / Astra/M | Tax=Astra/M / Astra/X | Legal=Sol/M,两项均属特定行业，未分离规则解释
+balance,29,适用到具体事项,Tax,6,Astra/M / Astra/X,tie,-0.0,Astra/M / Astra/X,Tax=Astra/M / Astra/X | Harvey=Sol/Max | HLAB=Sol/Max,具体规则应用，完整案卷另验
+balance,31,独立求解,HLE Crit,15,Sol/M,conditional,0.0818338954410846,Sol/M,HLE=Sol/M | Crit=Terra/M | Finance=Astra/M | Math=— | CritHard=Terra/M,只验答案，分别核对工具与学科
+balance,37,成品或状态,,0,—,no fit,,—,Briefcase=Sol/M | GDPval=Luna/X,没有固定工具和成品混合比例
+balance,38,文字表达,Presentation,15,Sol/X,conditional,0.013982445999264514,Sol/Max,Presentation=Sol/X | GDP=Terra/M,办公呈现与文档问答均未测同文保真改写
+balance,39,软件功能,FC0,9,Sol/Max,conditional,0.052342602648111636,Sol/X,FC0=Sol/Max | Stirrup=Sol/M | Patch=Sol/H,原生仓库修改
+balance,39,软件功能,FC1,9,Sol/Max,conditional,0.032478662376198564,Astra/H,FC1=Sol/Max | Stirrup=Sol/M | Patch=Sol/H,原生仓库修改
+balance,40,组件交付,FC0,9,Sol/Max,conditional,0.052342602648111636,Sol/X,FC0=Sol/Max | SciCode=Terra/X | Patch=Sol/H,未单列局部变更，通用开发分不能覆盖简单组件
+balance,40,组件交付,FC1,9,Sol/Max,conditional,0.032478662376198564,Astra/H,FC1=Sol/Max | SciCode=Terra/X | Patch=Sol/H,未单列局部变更，通用开发分不能覆盖简单组件
+balance,44,跨组件集成,FC0,9,Sol/Max,conditional,0.052342602648111636,Sol/X,FC0=Sol/Max | Migration=Sol/Max | Vibe=Astra/X,按完整改动质量验收，未单列联调
+balance,44,跨组件集成,FC1,9,Sol/Max,conditional,0.032478662376198564,Astra/H,FC1=Sol/Max | Migration=Sol/Max | Vibe=Astra/X,按完整改动质量验收，未单列联调
+balance,47,实际操作与恢复,Auto Life,15,—,cycle,,Sol/H,Auto=Sol/M | Life=Sol/H | Ops=Sol/X | Calendar=Terra/M | Terminal0=Astra/M,跨环境对照只作参考，严格终态和探索条件分开核验
+balance,47,实际操作与恢复,Auto Life,15,—,cycle,,Sol/H,Auto=Sol/M | Life=Sol/H | Ops=Sol/X | Calendar=Terra/M | Terminal1=Astra/M,跨环境对照只作参考，严格终态和探索条件分开核验
+balance,52,保留可调依赖关系的模型,EMB CAD,9,—,incomparable,,—,EMB=Astra/M | CAD=Sol/H | Rubric=Sol/M,工作簿和几何分别复核，不以办公综合榜推定依赖保持
+balance,57,科学计算,Science,15,Sol/M,conditional,0.03648519427200292,Sol/H,Science=Sol/M | SciCode=Terra/X | ScienceVals=Astra/Max / Sol/Max,按既定方法计算和复验，附带误差条件另查
+balance,60,方案与论证,,0,—,no fit,,—,Analysis=Sol/M | Physics=Sol/H,没有通用原创评测
+balance,61,规则或方法,,0,—,no fit,,—,Mystery=Astra/Max / Sol/Max,没有共同验收指标
+balance,62,规则与契约,,0,—,no fit,,—,Harvey=Sol/Max,适用规则不能证明创制能力
+balance,63,研究方法,Mystery Physics,6,—,incomparable,,—,Mystery=Astra/Max / Sol/Max | Physics=Sol/H | Science=Sol/M,设计实验与假设，多阶段研究仅部分匹配
+balance,64,论证,,0,—,no fit,,—,Autoform=Astra/Max / Sol/Max | Physics=Sol/H,未知是在验纸面论证还是形式化
+balance,65,逐步论证,Physics,5,Sol/H,conditional,0.3221982814332649,Sol/H,Physics=Sol/H | Math=—,科研综合交付不等于逐步证明
+balance,66,形式化论证,Autoform,2,Astra/Max / Sol/Max,tie,-0.0,Astra/Max / Sol/Max,Autoform=Astra/Max / Sol/Max | Lean=—,只有指定证明器和高强度的观测
+balance,68,视觉与交互方案,,0,—,no fit,,—,Presentation=Sol/X | Vibe=Astra/X,信息层次与状态过渡不混算
+balance,69,静态表达,Presentation,15,Sol/X,conditional,0.013982445999264514,Sol/Max,Presentation=Sol/X | Briefcase=Sol/M,办公成品呈现是间接证据
+balance,70,交互方案,Vibe,6,Astra/X,conditional,0.0004992240886553256,Sol/Max,Vibe=Astra/X | Presentation=Sol/X | Scene=—,功能得分未测方案本身
+balance,05,仅凭图像读值,MMMU,11,Terra/H,conditional,0.03732179045818462,Terra/H,MMMU=Terra/H | Vials=Sol/Max / Terra/Max,综合视觉无法隔离读值
+balance,14c,靠仓库解释交互路径,QA0,9,Terra/Max,conditional,0.4847033928877433,Terra/Max,QA0=Terra/Max | Coding=Astra/H,独立子集未披露
+balance,14c,靠仓库解释交互路径,QA1,9,Terra/Max,conditional,0.4911389407214733,Terra/Max,QA1=Terra/Max | Coding=Astra/H,独立子集未披露
+balance,30,争点覆盖与记录忠实共同验收,Harvey,5,Sol/Max,conditional,0.49235843670791457,Sol/Max,Harvey=Sol/Max | HLAB=Sol/Max | Legal=Sol/M,同类题两种口径分别看，不重复投票
+balance,33,研究数学只验答案,Math,1,—,insufficient,,—,Math=— | HLE=Sol/M,检查题集和离线工具
+balance,35,工具物理只验答案,Crit,15,Terra/M,conditional,0.05738113517990723,Terra/M,Crit=Terra/M | CritHard=Terra/M,困难子集不是独立重复
+balance,36,估值只验答案,Finance,6,Astra/M,conditional,0.344979360078823,Astra/M,Finance=Astra/M | Analyst=Sol/H,既定假设
+balance,44m,跨语言等价迁移,Migration,6,Sol/Max,conditional,0.31990123269476006,Sol/Max,Migration=Sol/Max | FC0=Sol/Max,仅限等价性且有实测时长
+balance,44m,跨语言等价迁移,Migration,6,Sol/Max,conditional,0.31990123269476006,Sol/Max,Migration=Sol/Max | FC1=Sol/Max,仅限等价性且有实测时长
+balance,48,已定流程与权限约束,Auto,15,Sol/M,conditional,0.04186158596777573,Sol/M,Auto=Sol/M | Ops=Sol/X | Calendar=Terra/M,严格通过含违规
+balance,51,据反馈寻找路径,Life,4,Sol/H,conditional,0.2449597567742475,Sol/H,Life=Sol/H | Ops=Sol/X,交互探索
+balance,56,恢复失效环境并复跑,Terminal0,9,Astra/M,conditional,0.2605407014143189,Astra/M,Terminal0=Astra/M | TerminalOther=Terra/H | TerminalVals=Astra/H | SRE=— | TerminalOfficial=Astra/H,原生终端题覆盖恢复，未单列
+balance,56,恢复失效环境并复跑,Terminal1,9,Astra/M,conditional,0.31007606281660816,Astra/M,Terminal1=Astra/M | TerminalOther=Terra/H | TerminalVals=Astra/H | SRE=— | TerminalOfficial=Astra/H,原生终端题覆盖恢复，未单列
+balance,53,公式依赖复验,EMB,6,Astra/M,conditional,0.09002510723026214,Astra/M,EMB=Astra/M | Rubric=Sol/M,工作簿正确性不能完全证明扰动后仍正确
+balance,55,迭代几何约束,CAD,4,Sol/H,conditional,0.14159097841813584,Sol/X,CAD=Sol/H | Engineering=Sol/M,原生几何
+balance,58,数值误差控制结论,Science,15,Sol/M,conditional,0.03648519427200292,Sol/H,Science=Sol/M | SciCode=Terra/X,未单列稳定性
+balance,39u,按样稿交可用前端,Vibe,6,Astra/X,conditional,0.0004992240886553256,Sol/Max,Vibe=Astra/X | FC0=Sol/Max,实际功能主导，核对视觉和功能两项
+balance,39u,按样稿交可用前端,Vibe,6,Astra/X,conditional,0.0004992240886553256,Sol/Max,Vibe=Astra/X | FC1=Sol/Max,实际功能主导，核对视觉和功能两项
+balance,71,可运行三维体验,Arena,2,Sol/Max / Terra/Max,tie,-0.0,Sol/Max / Terra/Max,Arena=Sol/Max / Terra/Max | Scene=— | Vibe=Astra/X,场景保真与可操作性，未测主观设计方案
+economy,01,交付物待定,,0,—,no fit,,—,Intelligence=Sol/M,无已知任务构成
+economy,02,固定执行,,0,—,no fit,,—,Auto=Terra/M,未测完全给定的步骤
+economy,03,逐项读写,,0,—,no fit,,—,,机械抽取与核对
+economy,06,按完整规则整理,,0,—,no fit,,—,,逐字段映射
+economy,07,按条件收集,,0,—,no fit,,—,Research=Astra/M,没有固定条件查全实测
+economy,09,证据与解释,,0,—,no fit,,—,Knowledge=Terra/M | GDP=Terra/M,不把知识与文档的混合比例设成常数
+economy,10,来源评估,Research,6,Astra/M,conditional,1.0,Astra/M,Research=Astra/M | Knowledge=Terra/M,法律检索只能近似，不直接测来源清单
+economy,11,事实与经过,,0,—,no fit,,—,GDP=Terra/M | QA0=Terra/Max,不混合材料与代码
+economy,11,事实与经过,,0,—,no fit,,—,GDP=Terra/M | QA1=Terra/Max,不混合材料与代码
+economy,12,材料综合,GDP LCR,15,Luna/X,conditional,0.12140306809779292,Luna/X,GDP=Terra/M | LCR=Luna/X | MLCR=Luna/X,给定材料的问答，答案完整度不等于摘要质量
+economy,13,单路追因,QA0,9,Terra/Max,conditional,0.4138512302199345,Terra/Max,QA0=Terra/Max | Coding=Sol/X,仓库问答没有区分路径数量和纯日志
+economy,13,单路追因,QA1,9,Terra/Max,conditional,0.42672232588739467,Terra/Max,QA1=Terra/Max | Coding=Sol/X,仓库问答没有区分路径数量和纯日志
+economy,14,事实或路径重建,MLCR,8,Luna/X,conditional,0.10621444464273144,Luna/X,MLCR=Luna/X | GDP=Terra/M | QA0=Terra/Max,记录重建要求准确与完整，代码交互另看原生问答
+economy,14,事实或路径重建,MLCR,8,Luna/X,conditional,0.10621444464273144,Luna/X,MLCR=Luna/X | GDP=Terra/M | QA1=Terra/Max,记录重建要求准确与完整，代码交互另看原生问答
+economy,18,对照已定参照,SAGE,1,—,insufficient,,—,SAGE=— | Rubric=Sol/M,既定准则审阅仅覆盖特定学科
+economy,21,证据判断,,0,—,no fit,,—,Analysis=Sol/M | Knowledge=Terra/M,不假定固定数量与定性比重
+economy,22,数量核对,Analyst,4,Sol/H,conditional,0.4662034386725733,Sol/M,Analyst=Sol/H | FinanceIndex=Terra/M,多表多次全对，需核对判分与费用分母
+economy,26,判断主张,Knowledge Analysis,15,Sol/M,conditional,0.1449305337017219,Luna/M,Knowledge=Terra/M | Analysis=Sol/M | MMMU=Terra/M | Vials=Terra/Max,事实克制与分析质量只覆盖部分能力
+economy,27,解释或适用规则,,0,—,no fit,,—,Legal=Terra/M,行业权重不能代表通用规则
+economy,28,解释范围,Research Tax,6,Astra/M,conditional,2.0139115842090782,Astra/M,Research=Astra/M | Tax=Astra/M | Legal=Terra/M,两项均属特定行业，未分离规则解释
+economy,29,适用到具体事项,Tax,6,Astra/M,conditional,1.0,Astra/M,Tax=Astra/M | Harvey=Sol/Max | HLAB=Sol/Max,具体规则应用，完整案卷另验
+economy,31,独立求解,HLE Crit,15,Sol/M,conditional,0.007309560271502147,Luna/M,HLE=Sol/M | Crit=Terra/M | Finance=Astra/M | Math=— | CritHard=Terra/M,只验答案，分别核对工具与学科
+economy,37,成品或状态,,0,—,no fit,,—,Briefcase=Sol/M | GDPval=Luna/X,没有固定工具和成品混合比例
+economy,38,文字表达,Presentation,15,Sol/M,conditional,0.03209081177713424,Luna/M,Presentation=Sol/M | GDP=Terra/M,办公呈现与文档问答均未测同文保真改写
+economy,39,软件功能,FC0,9,Sol/X,conditional,0.010238005644337578,Sol/X,FC0=Sol/X | Stirrup=Terra/M | Patch=Sol/H,原生仓库修改
+economy,39,软件功能,FC1,9,Sol/X,conditional,0.049965886188163666,Sol/X,FC1=Sol/X | Stirrup=Terra/M | Patch=Sol/H,原生仓库修改
+economy,40,组件交付,FC0,9,Sol/X,conditional,0.010238005644337578,Sol/X,FC0=Sol/X | SciCode=Luna/X | Patch=Sol/H,未单列局部变更，通用开发分不能覆盖简单组件
+economy,40,组件交付,FC1,9,Sol/X,conditional,0.049965886188163666,Sol/X,FC1=Sol/X | SciCode=Luna/X | Patch=Sol/H,未单列局部变更，通用开发分不能覆盖简单组件
+economy,44,跨组件集成,FC0,9,Sol/X,conditional,0.010238005644337578,Sol/X,FC0=Sol/X | Migration=Sol/Max | Vibe=Sol/Max,按完整改动质量验收，未单列联调
+economy,44,跨组件集成,FC1,9,Sol/X,conditional,0.049965886188163666,Sol/X,FC1=Sol/X | Migration=Sol/Max | Vibe=Sol/Max,按完整改动质量验收，未单列联调
+economy,47,实际操作与恢复,Auto Life,15,Terra/M,conditional,0.05919530921485028,Luna/H,Auto=Terra/M | Life=Sol/H | Ops=Sol/H | Calendar=Luna/M | Terminal0=Astra/M,跨环境对照只作参考，严格终态和探索条件分开核验
+economy,47,实际操作与恢复,Auto Life,15,Terra/M,conditional,0.05919530921485028,Luna/H,Auto=Terra/M | Life=Sol/H | Ops=Sol/H | Calendar=Luna/M | Terminal1=Astra/M,跨环境对照只作参考，严格终态和探索条件分开核验
+economy,52,保留可调依赖关系的模型,EMB CAD,9,—,incomparable,,—,EMB=Astra/M | CAD=Sol/H | Rubric=Sol/M,工作簿和几何分别复核，不以办公综合榜推定依赖保持
+economy,57,科学计算,Science,15,Sol/M,conditional,0.11349567837677477,Luna/M,Science=Sol/M | SciCode=Luna/X | ScienceVals=Sol/Max,按既定方法计算和复验，附带误差条件另查
+economy,60,方案与论证,,0,—,no fit,,—,Analysis=Sol/M | Physics=Sol/H,没有通用原创评测
+economy,61,规则或方法,,0,—,no fit,,—,Mystery=Sol/Max,没有共同验收指标
+economy,62,规则与契约,,0,—,no fit,,—,Harvey=Sol/Max,适用规则不能证明创制能力
+economy,63,研究方法,Mystery Physics,6,—,incomparable,,—,Mystery=Sol/Max | Physics=Sol/H | Science=Sol/M,设计实验与假设，多阶段研究仅部分匹配
+economy,64,论证,,0,—,no fit,,—,Autoform=Sol/Max | Physics=Sol/H,未知是在验纸面论证还是形式化
+economy,65,逐步论证,Physics,5,Sol/H,conditional,0.36791238836265294,Sol/M,Physics=Sol/H | Math=—,科研综合交付不等于逐步证明
+economy,66,形式化论证,Autoform,2,Sol/Max,conditional,1.0,Sol/Max,Autoform=Sol/Max | Lean=—,只有指定证明器和高强度的观测
+economy,68,视觉与交互方案,,0,—,no fit,,—,Presentation=Sol/M | Vibe=Sol/Max,信息层次与状态过渡不混算
+economy,69,静态表达,Presentation,15,Sol/M,conditional,0.03209081177713424,Luna/M,Presentation=Sol/M | Briefcase=Sol/M,办公成品呈现是间接证据
+economy,70,交互方案,Vibe,6,Sol/Max,conditional,0.23582942232020893,Sol/Max,Vibe=Sol/Max | Presentation=Sol/M | Scene=—,功能得分未测方案本身
+economy,05,仅凭图像读值,MMMU,11,Terra/M,conditional,0.021055851975884,Luna/M,MMMU=Terra/M | Vials=Terra/Max,综合视觉无法隔离读值
+economy,14c,靠仓库解释交互路径,QA0,9,Terra/Max,conditional,0.4138512302199345,Terra/Max,QA0=Terra/Max | Coding=Sol/X,独立子集未披露
+economy,14c,靠仓库解释交互路径,QA1,9,Terra/Max,conditional,0.42672232588739467,Terra/Max,QA1=Terra/Max | Coding=Sol/X,独立子集未披露
+economy,30,争点覆盖与记录忠实共同验收,Harvey,5,Sol/Max,conditional,0.41582798452694036,Sol/M,Harvey=Sol/Max | HLAB=Sol/Max | Legal=Terra/M,同类题两种口径分别看，不重复投票
+economy,33,研究数学只验答案,Math,1,—,insufficient,,—,Math=— | HLE=Sol/M,检查题集和离线工具
+economy,35,工具物理只验答案,Crit,15,Terra/M,conditional,0.14264521008699432,Luna/X,Crit=Terra/M | CritHard=Terra/M,困难子集不是独立重复
+economy,36,估值只验答案,Finance,6,Astra/M,conditional,0.44131202430040306,Sol/Max,Finance=Astra/M | Analyst=Sol/H,既定假设
+economy,44m,跨语言等价迁移,Migration,6,Sol/Max,conditional,0.4451537319338816,Sol/Max,Migration=Sol/Max | FC0=Sol/X,仅限等价性且有实测时长
+economy,44m,跨语言等价迁移,Migration,6,Sol/Max,conditional,0.4451537319338816,Sol/Max,Migration=Sol/Max | FC1=Sol/X,仅限等价性且有实测时长
+economy,48,已定流程与权限约束,Auto,15,Terra/M,conditional,0.05919530921485028,Luna/H,Auto=Terra/M | Ops=Sol/H | Calendar=Luna/M,严格通过含违规
+economy,51,据反馈寻找路径,Life,4,Sol/H,conditional,0.5314009950299765,Sol/M,Life=Sol/H | Ops=Sol/H,交互探索
+economy,56,恢复失效环境并复跑,Terminal0,9,Astra/M,conditional,0.2786324232368028,Astra/M,Terminal0=Astra/M | TerminalOther=Terra/M | TerminalVals=Astra/H | SRE=— | TerminalOfficial=Astra/H,原生终端题覆盖恢复，未单列
+economy,56,恢复失效环境并复跑,Terminal1,9,Astra/M,conditional,0.3777031460413814,Astra/M,Terminal1=Astra/M | TerminalOther=Terra/M | TerminalVals=Astra/H | SRE=— | TerminalOfficial=Astra/H,原生终端题覆盖恢复，未单列
+economy,53,公式依赖复验,EMB,6,Astra/M,conditional,0.2920872982575613,Astra/M,EMB=Astra/M | Rubric=Sol/M,工作簿正确性不能完全证明扰动后仍正确
+economy,55,迭代几何约束,CAD,4,Sol/H,conditional,0.29955368319266573,Sol/M,CAD=Sol/H | Engineering=Sol/M,原生几何
+economy,58,数值误差控制结论,Science,15,Sol/M,conditional,0.11349567837677477,Luna/M,Science=Sol/M | SciCode=Luna/X,未单列稳定性
+economy,39u,按样稿交可用前端,Vibe,6,Sol/Max,conditional,0.23582942232020893,Sol/Max,Vibe=Sol/Max | FC0=Sol/X,实际功能主导，核对视觉和功能两项
+economy,39u,按样稿交可用前端,Vibe,6,Sol/Max,conditional,0.23582942232020893,Sol/Max,Vibe=Sol/Max | FC1=Sol/X,实际功能主导，核对视觉和功能两项
+economy,71,可运行三维体验,Arena,2,Terra/Max,conditional,1.0,Terra/Max,Arena=Terra/Max | Scene=— | Vibe=Sol/Max,场景保真与可操作性，未测主观设计方案
+quality,01,交付物待定,,0,—,no fit,,—,Intelligence=Sol/M,无已知任务构成
+quality,02,固定执行,,0,—,no fit,,—,Auto=Sol/M,未测完全给定的步骤
+quality,03,逐项读写,,0,—,no fit,,—,,机械抽取与核对
+quality,06,按完整规则整理,,0,—,no fit,,—,,逐字段映射
+quality,07,按条件收集,,0,—,no fit,,—,Research=Astra/H,没有固定条件查全实测
+quality,09,证据与解释,,0,—,no fit,,—,Knowledge=Sol/M | GDP=Terra/M,不把知识与文档的混合比例设成常数
+quality,10,来源评估,Research,6,Astra/H,conditional,0.5,Astra/H,Research=Astra/H | Knowledge=Sol/M,法律检索只能近似，不直接测来源清单
+quality,11,事实与经过,,0,—,no fit,,—,GDP=Terra/M | QA0=Terra/Max,不混合材料与代码
+quality,11,事实与经过,,0,—,no fit,,—,GDP=Terra/M | QA1=Terra/Max,不混合材料与代码
+quality,12,材料综合,GDP LCR,15,Terra/H,conditional,0.023293102727952333,—,GDP=Terra/M | LCR=Luna/X | MLCR=Sol/H,给定材料的问答，答案完整度不等于摘要质量
+quality,13,单路追因,QA0,9,Terra/Max,conditional,0.3970577478815597,Terra/Max,QA0=Terra/Max | Coding=Astra/H,仓库问答没有区分路径数量和纯日志
+quality,13,单路追因,QA1,9,Terra/Max,conditional,0.39272963008044853,Terra/Max,QA1=Terra/Max | Coding=Astra/H,仓库问答没有区分路径数量和纯日志
+quality,14,事实或路径重建,MLCR,8,Sol/H,conditional,0.0003309755559895433,Sol/Max,MLCR=Sol/H | GDP=Terra/M | QA0=Terra/Max,记录重建要求准确与完整，代码交互另看原生问答
+quality,14,事实或路径重建,MLCR,8,Sol/H,conditional,0.0003309755559895433,Sol/Max,MLCR=Sol/H | GDP=Terra/M | QA1=Terra/Max,记录重建要求准确与完整，代码交互另看原生问答
+quality,18,对照已定参照,SAGE,1,—,insufficient,,—,SAGE=— | Rubric=Sol/X,既定准则审阅仅覆盖特定学科
+quality,21,证据判断,,0,—,no fit,,—,Analysis=Sol/M | Knowledge=Sol/M,不假定固定数量与定性比重
+quality,22,数量核对,Analyst,4,Sol/H,conditional,0.28321752633481,Sol/X,Analyst=Sol/H | FinanceIndex=Sol/H,多表多次全对，需核对判分与费用分母
+quality,26,判断主张,Knowledge Analysis,15,Sol/M,conditional,0.056890870362987976,Sol/M,Knowledge=Sol/M | Analysis=Sol/M | MMMU=Terra/H | Vials=Sol/Max,事实克制与分析质量只覆盖部分能力
+quality,27,解释或适用规则,,0,—,no fit,,—,Legal=Sol/H,行业权重不能代表通用规则
+quality,28,解释范围,Research Tax,6,Astra/M,conditional,0.012552760072337743,Astra/X,Research=Astra/H | Tax=Astra/X | Legal=Sol/H,两项均属特定行业，未分离规则解释
+quality,29,适用到具体事项,Tax,6,Astra/X,conditional,0.5,Astra/X,Tax=Astra/X | Harvey=Sol/Max | HLAB=Sol/Max,具体规则应用，完整案卷另验
+quality,31,独立求解,HLE Crit,15,Sol/M,conditional,0.02085675681747208,Astra/H,HLE=Sol/H | Crit=Terra/M | Finance=Astra/M | Math=— | CritHard=Sol/M,只验答案，分别核对工具与学科
+quality,37,成品或状态,,0,—,no fit,,—,Briefcase=Sol/X | GDPval=Luna/X,没有固定工具和成品混合比例
+quality,38,文字表达,Presentation,15,Sol/X,conditional,0.010704171233309301,Sol/Max,Presentation=Sol/X | GDP=Terra/M,办公呈现与文档问答均未测同文保真改写
+quality,39,软件功能,FC0,9,Astra/H,conditional,0.001391079493226366,Astra/H,FC0=Astra/H | Stirrup=Sol/M | Patch=Sol/H,原生仓库修改
+quality,39,软件功能,FC1,9,Astra/H,conditional,0.02547837230133268,Astra/H,FC1=Astra/H | Stirrup=Sol/M | Patch=Sol/H,原生仓库修改
+quality,40,组件交付,FC0,9,Astra/H,conditional,0.001391079493226366,Astra/H,FC0=Astra/H | SciCode=Terra/X | Patch=Sol/H,未单列局部变更，通用开发分不能覆盖简单组件
+quality,40,组件交付,FC1,9,Astra/H,conditional,0.02547837230133268,Astra/H,FC1=Astra/H | SciCode=Terra/X | Patch=Sol/H,未单列局部变更，通用开发分不能覆盖简单组件
+quality,44,跨组件集成,FC0,9,Astra/H,conditional,0.001391079493226366,Astra/H,FC0=Astra/H | Migration=Sol/Max | Vibe=Astra/X,按完整改动质量验收，未单列联调
+quality,44,跨组件集成,FC1,9,Astra/H,conditional,0.02547837230133268,Astra/H,FC1=Astra/H | Migration=Sol/Max | Vibe=Astra/X,按完整改动质量验收，未单列联调
+quality,47,实际操作与恢复,Auto Life,15,Sol/H,conditional,0.05786483784316049,Astra/Max,Auto=Sol/M | Life=Sol/H | Ops=Sol/X | Calendar=Terra/M | Terminal0=Astra/M,跨环境对照只作参考，严格终态和探索条件分开核验
+quality,47,实际操作与恢复,Auto Life,15,Sol/H,conditional,0.05786483784316049,Astra/Max,Auto=Sol/M | Life=Sol/H | Ops=Sol/X | Calendar=Terra/M | Terminal1=Astra/M,跨环境对照只作参考，严格终态和探索条件分开核验
+quality,52,保留可调依赖关系的模型,EMB CAD,9,—,incomparable,,—,EMB=Astra/H | CAD=Sol/H | Rubric=Sol/X,工作簿和几何分别复核，不以办公综合榜推定依赖保持
+quality,57,科学计算,Science,15,Sol/H,conditional,0.0020200477803830053,Astra/H,Science=Sol/H | SciCode=Terra/X | ScienceVals=Astra/Max,按既定方法计算和复验，附带误差条件另查
+quality,60,方案与论证,,0,—,no fit,,—,Analysis=Sol/M | Physics=Sol/H,没有通用原创评测
+quality,61,规则或方法,,0,—,no fit,,—,Mystery=Astra/Max,没有共同验收指标
+quality,62,规则与契约,,0,—,no fit,,—,Harvey=Sol/Max,适用规则不能证明创制能力
+quality,63,研究方法,Mystery Physics,6,—,incomparable,,—,Mystery=Astra/Max | Physics=Sol/H | Science=Sol/H,设计实验与假设，多阶段研究仅部分匹配
+quality,64,论证,,0,—,no fit,,—,Autoform=Astra/Max | Physics=Sol/H,未知是在验纸面论证还是形式化
+quality,65,逐步论证,Physics,5,Sol/H,conditional,0.06554954801323243,Sol/Max,Physics=Sol/H | Math=—,科研综合交付不等于逐步证明
+quality,66,形式化论证,Autoform,2,Astra/Max,conditional,0.5,Astra/Max,Autoform=Astra/Max | Lean=—,只有指定证明器和高强度的观测
+quality,68,视觉与交互方案,,0,—,no fit,,—,Presentation=Sol/X | Vibe=Astra/X,信息层次与状态过渡不混算
+quality,69,静态表达,Presentation,15,Sol/X,conditional,0.010704171233309301,Sol/Max,Presentation=Sol/X | Briefcase=Sol/X,办公成品呈现是间接证据
+quality,70,交互方案,Vibe,6,Astra/X,conditional,0.11866354729308748,Astra/Max,Vibe=Astra/X | Presentation=Sol/X | Scene=—,功能得分未测方案本身
+quality,05,仅凭图像读值,MMMU,11,Terra/H,conditional,0.03964707052056926,Astra/X,MMMU=Terra/H | Vials=Sol/Max,综合视觉无法隔离读值
+quality,14c,靠仓库解释交互路径,QA0,9,Terra/Max,conditional,0.3970577478815597,Terra/Max,QA0=Terra/Max | Coding=Astra/H,独立子集未披露
+quality,14c,靠仓库解释交互路径,QA1,9,Terra/Max,conditional,0.39272963008044853,Terra/Max,QA1=Terra/Max | Coding=Astra/H,独立子集未披露
+quality,30,争点覆盖与记录忠实共同验收,Harvey,5,Sol/Max,conditional,0.18418340514069204,Astra/Max,Harvey=Sol/Max | HLAB=Sol/Max | Legal=Sol/H,同类题两种口径分别看，不重复投票
+quality,33,研究数学只验答案,Math,1,—,insufficient,,—,Math=— | HLE=Sol/H,检查题集和离线工具
+quality,35,工具物理只验答案,Crit,15,Terra/M,conditional,0.013800678303125813,Sol/M,Crit=Terra/M | CritHard=Sol/M,困难子集不是独立重复
+quality,36,估值只验答案,Finance,6,Astra/M,conditional,0.1593573915296198,Astra/X,Finance=Astra/M | Analyst=Sol/H,既定假设
+quality,44m,跨语言等价迁移,Migration,6,Sol/Max,conditional,0.2221040697580494,Sol/Max,Migration=Sol/Max | FC0=Astra/H,仅限等价性且有实测时长
+quality,44m,跨语言等价迁移,Migration,6,Sol/Max,conditional,0.2221040697580494,Sol/Max,Migration=Sol/Max | FC1=Astra/H,仅限等价性且有实测时长
+quality,48,已定流程与权限约束,Auto,15,Sol/M,conditional,0.03087803690537344,Astra/Max,Auto=Sol/M | Ops=Sol/X | Calendar=Terra/M,严格通过含违规
+quality,51,据反馈寻找路径,Life,4,Sol/H,conditional,0.10173913764638304,Sol/X,Life=Sol/H | Ops=Sol/X,交互探索
+quality,56,恢复失效环境并复跑,Terminal0,9,Astra/M,conditional,0.25149484050307686,Astra/M,Terminal0=Astra/M | TerminalOther=Sol/H | TerminalVals=Astra/H | SRE=— | TerminalOfficial=Astra/H,原生终端题覆盖恢复，未单列
+quality,56,恢复失效环境并复跑,Terminal1,9,Astra/M,conditional,0.2762625212042215,Astra/M,Terminal1=Astra/M | TerminalOther=Sol/H | TerminalVals=Astra/H | SRE=— | TerminalOfficial=Astra/H,原生终端题覆盖恢复，未单列
+quality,53,公式依赖复验,EMB,6,Astra/H,conditional,0.011005988283387419,Astra/X,EMB=Astra/H | Rubric=Sol/X,工作簿正确性不能完全证明扰动后仍正确
+quality,55,迭代几何约束,CAD,4,Sol/H,conditional,0.03368893561781,Sol/X,CAD=Sol/H | Engineering=Sol/M,原生几何
+quality,58,数值误差控制结论,Science,15,Sol/H,conditional,0.0020200477803830053,Astra/H,Science=Sol/H | SciCode=Terra/X,未单列稳定性
+quality,39u,按样稿交可用前端,Vibe,6,Astra/X,conditional,0.11866354729308748,Astra/Max,Vibe=Astra/X | FC0=Astra/H,实际功能主导，核对视觉和功能两项
+quality,39u,按样稿交可用前端,Vibe,6,Astra/X,conditional,0.11866354729308748,Astra/Max,Vibe=Astra/X | FC1=Astra/H,实际功能主导，核对视觉和功能两项
+quality,71,可运行三维体验,Arena,2,Sol/Max,conditional,0.5,Sol/Max,Arena=Sol/Max | Scene=— | Vibe=Astra/X,场景保真与可操作性，未测主观设计方案
+extra-quality,01,交付物待定,,0,—,no fit,,—,Intelligence=Sol/H,无已知任务构成
+extra-quality,02,固定执行,,0,—,no fit,,—,Auto=Sol/M,未测完全给定的步骤
+extra-quality,03,逐项读写,,0,—,no fit,,—,,机械抽取与核对
+extra-quality,06,按完整规则整理,,0,—,no fit,,—,,逐字段映射
+extra-quality,07,按条件收集,,0,—,no fit,,—,Research=Astra/H,没有固定条件查全实测
+extra-quality,09,证据与解释,,0,—,no fit,,—,Knowledge=Sol/M | GDP=Terra/M,不把知识与文档的混合比例设成常数
+extra-quality,10,来源评估,Research,6,Astra/H,conditional,0.6526987891505747,Astra/H,Research=Astra/H | Knowledge=Sol/M,法律检索只能近似，不直接测来源清单
+extra-quality,11,事实与经过,,0,—,no fit,,—,GDP=Terra/M | QA0=Terra/Max,不混合材料与代码
+extra-quality,11,事实与经过,,0,—,no fit,,—,GDP=Terra/M | QA1=Terra/Max,不混合材料与代码
+extra-quality,12,材料综合,GDP LCR,15,Terra/H,conditional,0.0062614265841633154,Astra/X,GDP=Terra/M | LCR=Terra/H | MLCR=Sol/X,给定材料的问答，答案完整度不等于摘要质量
+extra-quality,13,单路追因,QA0,9,Terra/Max,conditional,0.17383751591608784,Astra/Max,QA0=Terra/Max | Coding=Astra/H,仓库问答没有区分路径数量和纯日志
+extra-quality,13,单路追因,QA1,9,Terra/Max,conditional,0.17167345701553227,Astra/Max,QA1=Terra/Max | Coding=Astra/H,仓库问答没有区分路径数量和纯日志
+extra-quality,14,事实或路径重建,MLCR,8,Sol/X,conditional,0.008485031253146896,Sol/Max,MLCR=Sol/X | GDP=Terra/M | QA0=Terra/Max,记录重建要求准确与完整，代码交互另看原生问答
+extra-quality,14,事实或路径重建,MLCR,8,Sol/X,conditional,0.008485031253146896,Sol/Max,MLCR=Sol/X | GDP=Terra/M | QA1=Terra/Max,记录重建要求准确与完整，代码交互另看原生问答
+extra-quality,18,对照已定参照,SAGE,1,—,insufficient,,—,SAGE=— | Rubric=Astra/H,既定准则审阅仅覆盖特定学科
+extra-quality,21,证据判断,,0,—,no fit,,—,Analysis=Sol/X | Knowledge=Sol/M,不假定固定数量与定性比重
+extra-quality,22,数量核对,Analyst,4,Sol/H,conditional,0.08605320761184945,Sol/X,Analyst=Sol/H | FinanceIndex=Sol/H,多表多次全对，需核对判分与费用分母
+extra-quality,26,判断主张,Knowledge Analysis,15,Sol/M,conditional,0.01862405627504511,Astra/X,Knowledge=Sol/M | Analysis=Sol/X | MMMU=Astra/H | Vials=Sol/Max,事实克制与分析质量只覆盖部分能力
+extra-quality,27,解释或适用规则,,0,—,no fit,,—,Legal=Sol/X,行业权重不能代表通用规则
+extra-quality,28,解释范围,Research Tax,6,Astra/X,conditional,0.42365060542471267,Astra/X,Research=Astra/H | Tax=Astra/X | Legal=Sol/X,两项均属特定行业，未分离规则解释
+extra-quality,29,适用到具体事项,Tax,6,Astra/X,conditional,0.6878799180339803,Astra/X,Tax=Astra/X | Harvey=Astra/Max | HLAB=Sol/Max,具体规则应用，完整案卷另验
+extra-quality,31,独立求解,HLE Crit,15,Sol/H,conditional,0.008621730090315471,Astra/Max,HLE=Sol/H | Crit=Sol/M | Finance=Astra/X | Math=— | CritHard=Sol/M,只验答案，分别核对工具与学科
+extra-quality,37,成品或状态,,0,—,no fit,,—,Briefcase=Sol/Max | GDPval=Sol/Max,没有固定工具和成品混合比例
+extra-quality,38,文字表达,Presentation,15,Sol/Max,conditional,0.010961462406794353,Astra/Max,Presentation=Sol/Max | GDP=Terra/M,办公呈现与文档问答均未测同文保真改写
+extra-quality,39,软件功能,FC0,9,Astra/H,conditional,0.06440022461888978,Astra/H,FC0=Astra/H | Stirrup=Sol/M | Patch=Sol/H,原生仓库修改
+extra-quality,39,软件功能,FC1,9,Astra/H,conditional,0.07644387102294292,Astra/H,FC1=Astra/H | Stirrup=Sol/M | Patch=Sol/H,原生仓库修改
+extra-quality,40,组件交付,FC0,9,Astra/H,conditional,0.06440022461888978,Astra/H,FC0=Astra/H | SciCode=Terra/Max | Patch=Sol/H,未单列局部变更，通用开发分不能覆盖简单组件
+extra-quality,40,组件交付,FC1,9,Astra/H,conditional,0.07644387102294292,Astra/H,FC1=Astra/H | SciCode=Terra/Max | Patch=Sol/H,未单列局部变更，通用开发分不能覆盖简单组件
+extra-quality,44,跨组件集成,FC0,9,Astra/H,conditional,0.06440022461888978,Astra/H,FC0=Astra/H | Migration=Sol/Max | Vibe=Astra/X,按完整改动质量验收，未单列联调
+extra-quality,44,跨组件集成,FC1,9,Astra/H,conditional,0.07644387102294292,Astra/H,FC1=Astra/H | Migration=Sol/Max | Vibe=Astra/X,按完整改动质量验收，未单列联调
+extra-quality,47,实际操作与恢复,Auto Life,15,Sol/H,conditional,0.01762221211080532,Astra/Max,Auto=Sol/M | Life=Sol/H | Ops=Sol/X | Calendar=Sol/M | Terminal0=Astra/M,跨环境对照只作参考，严格终态和探索条件分开核验
+extra-quality,47,实际操作与恢复,Auto Life,15,Sol/H,conditional,0.01762221211080532,Astra/Max,Auto=Sol/M | Life=Sol/H | Ops=Sol/X | Calendar=Sol/M | Terminal1=Astra/M,跨环境对照只作参考，严格终态和探索条件分开核验
+extra-quality,52,保留可调依赖关系的模型,EMB CAD,9,—,incomparable,,—,EMB=Astra/H | CAD=Sol/X | Rubric=Astra/H,工作簿和几何分别复核，不以办公综合榜推定依赖保持
+extra-quality,57,科学计算,Science,15,Sol/H,conditional,0.004880594220077569,Astra/H,Science=Sol/H | SciCode=Terra/Max | ScienceVals=Astra/Max,按既定方法计算和复验，附带误差条件另查
+extra-quality,60,方案与论证,,0,—,no fit,,—,Analysis=Sol/X | Physics=Sol/Max,没有通用原创评测
+extra-quality,61,规则或方法,,0,—,no fit,,—,Mystery=Astra/Max,没有共同验收指标
+extra-quality,62,规则与契约,,0,—,no fit,,—,Harvey=Astra/Max,适用规则不能证明创制能力
+extra-quality,63,研究方法,Mystery Physics,6,—,incomparable,,—,Mystery=Astra/Max | Physics=Sol/Max | Science=Sol/H,设计实验与假设，多阶段研究仅部分匹配
+extra-quality,64,论证,,0,—,no fit,,—,Autoform=Astra/Max | Physics=Sol/Max,未知是在验纸面论证还是形式化
+extra-quality,65,逐步论证,Physics,5,Sol/Max,conditional,0.15534183487206804,Sol/Max,Physics=Sol/Max | Math=—,科研综合交付不等于逐步证明
+extra-quality,66,形式化论证,Autoform,2,Astra/Max,conditional,0.75,Astra/Max,Autoform=Astra/Max | Lean=—,只有指定证明器和高强度的观测
+extra-quality,68,视觉与交互方案,,0,—,no fit,,—,Presentation=Sol/Max | Vibe=Astra/X,信息层次与状态过渡不混算
+extra-quality,69,静态表达,Presentation,15,Sol/Max,conditional,0.010961462406794353,Astra/Max,Presentation=Sol/Max | Briefcase=Sol/Max,办公成品呈现是间接证据
+extra-quality,70,交互方案,Vibe,6,Astra/X,conditional,0.08233258510698527,Astra/Max,Vibe=Astra/X | Presentation=Sol/Max | Scene=—,功能得分未测方案本身
+extra-quality,05,仅凭图像读值,MMMU,11,Astra/H,conditional,0.011485018728667057,Astra/Max,MMMU=Astra/H | Vials=Sol/Max,综合视觉无法隔离读值
+extra-quality,14c,靠仓库解释交互路径,QA0,9,Terra/Max,conditional,0.17383751591608784,Astra/Max,QA0=Terra/Max | Coding=Astra/H,独立子集未披露
+extra-quality,14c,靠仓库解释交互路径,QA1,9,Terra/Max,conditional,0.17167345701553227,Astra/Max,QA1=Terra/Max | Coding=Astra/H,独立子集未披露
+extra-quality,30,争点覆盖与记录忠实共同验收,Harvey,5,Astra/Max,conditional,0.03852558138027129,Astra/Max,Harvey=Astra/Max | HLAB=Sol/Max | Legal=Sol/X,同类题两种口径分别看，不重复投票
+extra-quality,33,研究数学只验答案,Math,1,—,insufficient,,—,Math=— | HLE=Sol/H,检查题集和离线工具
+extra-quality,35,工具物理只验答案,Crit,15,Sol/M,conditional,0.007234620744609552,Astra/H,Crit=Sol/M | CritHard=Sol/M,困难子集不是独立重复
+extra-quality,36,估值只验答案,Finance,6,Astra/X,conditional,0.02488561804675854,Astra/X,Finance=Astra/X | Analyst=Sol/H,既定假设
+extra-quality,44m,跨语言等价迁移,Migration,6,Sol/Max,conditional,0.17320548828969404,Astra/Max,Migration=Sol/Max | FC0=Astra/H,仅限等价性且有实测时长
+extra-quality,44m,跨语言等价迁移,Migration,6,Sol/Max,conditional,0.17320548828969404,Astra/Max,Migration=Sol/Max | FC1=Astra/H,仅限等价性且有实测时长
+extra-quality,48,已定流程与权限约束,Auto,15,Sol/M,conditional,0.02090970818041471,Astra/Max,Auto=Sol/M | Ops=Sol/X | Calendar=Sol/M,严格通过含违规
+extra-quality,51,据反馈寻找路径,Life,4,Sol/H,conditional,0.030128828082450793,Sol/Max,Life=Sol/H | Ops=Sol/X,交互探索
+extra-quality,56,恢复失效环境并复跑,Terminal0,9,Astra/M,conditional,0.1912357628758101,Astra/H,Terminal0=Astra/M | TerminalOther=Sol/H | TerminalVals=Astra/H | SRE=— | TerminalOfficial=Astra/H,原生终端题覆盖恢复，未单列
+extra-quality,56,恢复失效环境并复跑,Terminal1,9,Astra/M,conditional,0.1816129469881241,Astra/H,Terminal1=Astra/M | TerminalOther=Sol/H | TerminalVals=Astra/H | SRE=— | TerminalOfficial=Astra/H,原生终端题覆盖恢复，未单列
+extra-quality,53,公式依赖复验,EMB,6,Astra/H,conditional,0.03966439227453333,Astra/Max,EMB=Astra/H | Rubric=Astra/H,工作簿正确性不能完全证明扰动后仍正确
+extra-quality,55,迭代几何约束,CAD,4,Sol/X,conditional,0.020262085782352918,Sol/Max,CAD=Sol/X | Engineering=Sol/X,原生几何
+extra-quality,58,数值误差控制结论,Science,15,Sol/H,conditional,0.004880594220077569,Astra/H,Science=Sol/H | SciCode=Terra/Max,未单列稳定性
+extra-quality,39u,按样稿交可用前端,Vibe,6,Astra/X,conditional,0.08233258510698527,Astra/Max,Vibe=Astra/X | FC0=Astra/H,实际功能主导，核对视觉和功能两项
+extra-quality,39u,按样稿交可用前端,Vibe,6,Astra/X,conditional,0.08233258510698527,Astra/Max,Vibe=Astra/X | FC1=Astra/H,实际功能主导，核对视觉和功能两项
+extra-quality,71,可运行三维体验,Arena,2,Sol/Max,conditional,0.75,Sol/Max,Arena=Sol/Max | Scene=— | Vibe=Astra/X,场景保真与可操作性，未测主观设计方案

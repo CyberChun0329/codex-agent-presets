@@ -1,0 +1,209 @@
+﻿id,tier,scope,legacy,prior,proposal,reviewed,change,reason
+01,balance,交付物待定,01,gpt-6.2-sol/M,—,gpt-6.2-sol/M,same,缺少任务构成，保留各档不明分支回退。
+01,economy,交付物待定,01,gpt-6.2-sol/M,—,gpt-6.2-sol/M,same,缺少任务构成，保留各档不明分支回退。
+01,quality,交付物待定,01,gpt-6.2-sol/H,—,gpt-6.2-sol/H,same,缺少任务构成，保留各档不明分支回退。
+01,extra-quality,交付物待定,01,gpt-6.2-astra/H,—,gpt-6.3-astra/H,generation,缺少任务构成，保留各档不明分支回退。
+02,balance,固定执行,02,gpt-6.1-terra/M,—,gpt-6.1-terra/M,same,照做即可，通用工具评测包含自主探索。
+02,economy,固定执行,02,gpt-6.1-terra/M,—,gpt-6.1-terra/M,same,照做即可，通用工具评测包含自主探索。
+02,quality,固定执行,02,gpt-6.1-terra/H,—,gpt-6.1-terra/H,same,照做即可，通用工具评测包含自主探索。
+02,extra-quality,固定执行,02,gpt-6.1-terra/H,—,gpt-6.1-terra/H,same,照做即可，通用工具评测包含自主探索。
+03,balance,逐项读写,04,gpt-6-luna/H,—,gpt-6-luna/H,same,明确的文本与数据按字面操作，纯图像另验。Luna 在小而明确的任务上有官方依据。
+03,economy,逐项读写,04,gpt-6-luna/M,—,gpt-6-luna/M,same,明确的文本与数据按字面操作，纯图像另验。Luna 在小而明确的任务上有官方依据。
+03,quality,逐项读写,04,gpt-6-luna/H,—,gpt-6-luna/H,same,明确的文本与数据按字面操作，纯图像另验。Luna 在小而明确的任务上有官方依据。
+03,extra-quality,逐项读写,04,gpt-6-luna/H,—,gpt-6-luna/H,same,明确的文本与数据按字面操作，纯图像另验。Luna 在小而明确的任务上有官方依据。
+06,balance,按完整规则整理,06,gpt-6-luna/H,—,gpt-6-luna/H,same,跨字段核对高于单值复制要求，Economy 继续保留这一区别。
+06,economy,按完整规则整理,06,gpt-6-luna/H,—,gpt-6-luna/H,same,跨字段核对高于单值复制要求，Economy 继续保留这一区别。
+06,quality,按完整规则整理,06,gpt-6-luna/H,—,gpt-6-luna/H,same,跨字段核对高于单值复制要求，Economy 继续保留这一区别。
+06,extra-quality,按完整规则整理,06,gpt-6-luna/H,—,gpt-6-luna/H,same,跨字段核对高于单值复制要求，Economy 继续保留这一区别。
+07,balance,按条件收集,07,gpt-6.1-terra/M,—,gpt-6.1-terra/M,same,只按明确条件找齐，不能拿研究性检索作升档理由。
+07,economy,按条件收集,07,gpt-6.1-terra/M,—,gpt-6.1-terra/M,same,只按明确条件找齐，不能拿研究性检索作升档理由。
+07,quality,按条件收集,07,gpt-6.1-terra/H,—,gpt-6.1-terra/H,same,只按明确条件找齐，不能拿研究性检索作升档理由。
+07,extra-quality,按条件收集,07,gpt-6.1-terra/H,—,gpt-6.1-terra/H,same,只按明确条件找齐，不能拿研究性检索作升档理由。
+09,balance,证据与解释,09,gpt-6.2-sol/M,—,gpt-6.2-sol/M,same,不按行业指数重排通用证据工作。
+09,economy,证据与解释,09,gpt-6.2-sol/M,—,gpt-6.2-sol/M,same,不按行业指数重排通用证据工作。
+09,quality,证据与解释,09,gpt-6.2-sol/H,—,gpt-6.2-sol/H,same,不按行业指数重排通用证据工作。
+09,extra-quality,证据与解释,09,gpt-6.2-astra/H,—,gpt-6.3-astra/H,generation,不按行业指数重排通用证据工作。
+10,balance,来源评估,10,gpt-6.2-sol/M,Astra/H / Astra/M,gpt-6.2-sol/M,same,法律研究没有单测来源清单质量。
+10,economy,来源评估,10,gpt-6.2-sol/M,Astra/M,gpt-6.2-sol/M,same,法律研究没有单测来源清单质量。
+10,quality,来源评估,10,gpt-6.2-sol/H,Astra/H,gpt-6.2-sol/H,same,法律研究没有单测来源清单质量。
+10,extra-quality,来源评估,10,gpt-6.2-astra/H,Astra/H,gpt-6.3-astra/H,generation,法律研究没有单测来源清单质量。
+11,balance,事实与经过,11,gpt-6.2-sol/M,—,gpt-6.2-sol/M,same,事实综合与执行路径各有验收，缺乏统一实测。
+11,economy,事实与经过,11,gpt-6.2-sol/M,—,gpt-6.2-sol/M,same,事实综合与执行路径各有验收，缺乏统一实测。
+11,quality,事实与经过,11,gpt-6.2-sol/H,—,gpt-6.2-sol/H,same,事实综合与执行路径各有验收，缺乏统一实测。
+11,extra-quality,事实与经过,11,gpt-6.2-astra/H,—,gpt-6.3-astra/H,generation,事实综合与执行路径各有验收，缺乏统一实测。
+12,balance,材料综合,12,gpt-6.2-sol/M,—,gpt-6.2-sol/M,same,GDP 的 Terra/M 28.4% 接近 Sol/M 29.2% 且便宜，但 LCR 缺本代 Sol，Balance 循环。没有同范围摘要复核，沿用。
+12,economy,材料综合,12,gpt-6.1-terra/M,Luna/X,gpt-6.1-terra/M,same,GDP 的 Terra/M 28.4% 接近 Sol/M 29.2% 且便宜，但 LCR 缺本代 Sol，Balance 循环。没有同范围摘要复核，沿用。
+12,quality,材料综合,12,gpt-6.2-sol/M,Terra/H,gpt-6.2-sol/M,same,GDP 的 Terra/M 28.4% 接近 Sol/M 29.2% 且便宜，但 LCR 缺本代 Sol，Balance 循环。没有同范围摘要复核，沿用。
+12,extra-quality,材料综合,12,gpt-6.2-sol/M,Terra/H,gpt-6.2-sol/M,same,GDP 的 Terra/M 28.4% 接近 Sol/M 29.2% 且便宜，但 LCR 缺本代 Sol，Balance 循环。没有同范围摘要复核，沿用。
+13,balance,单路追因,13,gpt-6.1-terra/H,Terra/Max,gpt-6.1-terra/H,same,AA 仓库问答缺 Terra/H，未把 Max 结果套给单路日志和简单追踪。
+13,economy,单路追因,13,gpt-6.1-terra/H,Terra/Max,gpt-6.1-terra/H,same,AA 仓库问答缺 Terra/H，未把 Max 结果套给单路日志和简单追踪。
+13,quality,单路追因,13,gpt-6.1-terra/H,Terra/Max,gpt-6.1-terra/H,same,AA 仓库问答缺 Terra/H，未把 Max 结果套给单路日志和简单追踪。
+13,extra-quality,单路追因,13,gpt-6.1-terra/H,Terra/Max,gpt-6.1-terra/H,same,AA 仓库问答缺 Terra/H，未把 Max 结果套给单路日志和简单追踪。
+14,balance,事实或路径重建,14,gpt-6.2-sol/X,Luna/X,gpt-6.2-sol/X,same,重建要查缺与引证。MLCR 的 Luna/X 联合通过 20.56%，Terra/Max 30.56%，Sol/X 35.00%。Astra/Max 的 39.44% 仅为前代假设。沿用一般重建。
+14,economy,事实或路径重建,14,gpt-6.1-terra/Max,Luna/X,gpt-6.1-terra/Max,same,重建要查缺与引证。MLCR 的 Luna/X 联合通过 20.56%，Terra/Max 30.56%，Sol/X 35.00%。Astra/Max 的 39.44% 仅为前代假设。沿用一般重建。
+14,quality,事实或路径重建,14,gpt-6.2-sol/Max,Sol/H,gpt-6.2-sol/Max,same,重建要查缺与引证。MLCR 的 Luna/X 联合通过 20.56%，Terra/Max 30.56%，Sol/X 35.00%。Astra/Max 的 39.44% 仅为前代假设。沿用一般重建。
+14,extra-quality,事实或路径重建,14,gpt-6.2-astra/Max,Sol/X,gpt-6.3-astra/Max,generation,重建要查缺与引证。MLCR 的 Luna/X 联合通过 20.56%，Terra/Max 30.56%，Sol/X 35.00%。Astra/Max 的 39.44% 仅为前代假设。沿用一般重建。
+18,balance,对照已定参照,18,gpt-6.1-terra/H,—,gpt-6.1-terra/H,same,只有一个可派的 SAGE 实测选项。机械比对先归固定执行。
+18,economy,对照已定参照,18,gpt-6.1-terra/H,—,gpt-6.1-terra/H,same,只有一个可派的 SAGE 实测选项。机械比对先归固定执行。
+18,quality,对照已定参照,18,gpt-6.1-terra/H,—,gpt-6.1-terra/H,same,只有一个可派的 SAGE 实测选项。机械比对先归固定执行。
+18,extra-quality,对照已定参照,18,gpt-6.1-terra/H,—,gpt-6.1-terra/H,same,只有一个可派的 SAGE 实测选项。机械比对先归固定执行。
+21,balance,证据判断,21,gpt-6.2-sol/M,—,gpt-6.2-sol/M,same,不同结论的关键检查不同，无统一实测。
+21,economy,证据判断,21,gpt-6.2-sol/M,—,gpt-6.2-sol/M,same,不同结论的关键检查不同，无统一实测。
+21,quality,证据判断,21,gpt-6.2-sol/H,—,gpt-6.2-sol/H,same,不同结论的关键检查不同，无统一实测。
+21,extra-quality,证据判断,21,gpt-6.2-astra/H,—,gpt-6.3-astra/H,generation,不同结论的关键检查不同，无统一实测。
+22,balance,数量核对,22,gpt-6.2-sol/M,Sol/H,gpt-6.2-sol/M,same,Analyst 仅有 Sol 各档的价格，五次全对与单次成本分母不同。不能把单一模型族的最优推至全部数量核对。
+22,economy,数量核对,22,gpt-6.2-sol/M,Sol/H,gpt-6.2-sol/M,same,Analyst 仅有 Sol 各档的价格，五次全对与单次成本分母不同。不能把单一模型族的最优推至全部数量核对。
+22,quality,数量核对,22,gpt-6.2-sol/H,Sol/H,gpt-6.2-sol/H,same,Analyst 仅有 Sol 各档的价格，五次全对与单次成本分母不同。不能把单一模型族的最优推至全部数量核对。
+22,extra-quality,数量核对,22,gpt-6.2-astra/H,Sol/H,gpt-6.3-astra/H,generation,Analyst 仅有 Sol 各档的价格，五次全对与单次成本分母不同。不能把单一模型族的最优推至全部数量核对。
+26,balance,判断主张,26,gpt-6.2-sol/M,Sol/M,gpt-6.2-sol/M,same,知识和办公分析未单列反证覆盖。图像作为证据继续核对可见特征。
+26,economy,判断主张,26,gpt-6.2-sol/M,Sol/M,gpt-6.2-sol/M,same,知识和办公分析未单列反证覆盖。图像作为证据继续核对可见特征。
+26,quality,判断主张,26,gpt-6.2-sol/H,Sol/M,gpt-6.2-sol/H,same,知识和办公分析未单列反证覆盖。图像作为证据继续核对可见特征。
+26,extra-quality,判断主张,26,gpt-6.2-astra/H,Sol/M,gpt-6.3-astra/H,generation,知识和办公分析未单列反证覆盖。图像作为证据继续核对可见特征。
+27,balance,解释或适用规则,27,gpt-6.2-sol/M,—,gpt-6.2-sol/M,same,保留现有规则解释的上级回退，行业综合分不代表所有情形。
+27,economy,解释或适用规则,27,gpt-6.2-sol/M,—,gpt-6.2-sol/M,same,保留现有规则解释的上级回退，行业综合分不代表所有情形。
+27,quality,解释或适用规则,27,gpt-6.2-sol/H,—,gpt-6.2-sol/H,same,保留现有规则解释的上级回退，行业综合分不代表所有情形。
+27,extra-quality,解释或适用规则,27,gpt-6.2-astra/H,—,gpt-6.3-astra/H,generation,保留现有规则解释的上级回退，行业综合分不代表所有情形。
+28,balance,解释范围,28,gpt-6.2-sol/M,Astra/M,gpt-6.2-sol/M,same,研究与税务专题没有隔离一般规则含义。
+28,economy,解释范围,28,gpt-6.2-sol/M,Astra/M,gpt-6.2-sol/M,same,研究与税务专题没有隔离一般规则含义。
+28,quality,解释范围,28,gpt-6.2-sol/H,Astra/M,gpt-6.2-sol/H,same,研究与税务专题没有隔离一般规则含义。
+28,extra-quality,解释范围,28,gpt-6.2-astra/H,Astra/X,gpt-6.3-astra/H,generation,研究与税务专题没有隔离一般规则含义。
+29,balance,适用到具体事项,29,gpt-6.2-sol/M,Astra/M / Astra/X,gpt-6.2-sol/M,same,普通适用不强制整卷重审，不按税务题全局升档。
+29,economy,适用到具体事项,29,gpt-6.2-sol/M,Astra/M,gpt-6.2-sol/M,same,普通适用不强制整卷重审，不按税务题全局升档。
+29,quality,适用到具体事项,29,gpt-6.2-sol/H,Astra/X,gpt-6.2-sol/H,same,普通适用不强制整卷重审，不按税务题全局升档。
+29,extra-quality,适用到具体事项,29,gpt-6.2-astra/H,Astra/X,gpt-6.3-astra/H,generation,普通适用不强制整卷重审，不按税务题全局升档。
+31,balance,独立求解,31,gpt-6.2-sol/M,Sol/M,gpt-6.2-sol/M,same,HLE 与物理题的取舍不同。HLE 的 Sol/M、Astra/H、Astra/Max 分别为 50.7%、66.0%、73.9%。保留对准确性的档位偏好。
+31,economy,独立求解,31,gpt-6.2-sol/M,Sol/M,gpt-6.2-sol/M,same,HLE 与物理题的取舍不同。HLE 的 Sol/M、Astra/H、Astra/Max 分别为 50.7%、66.0%、73.9%。保留对准确性的档位偏好。
+31,quality,独立求解,31,gpt-6.2-astra/H,Sol/M,gpt-6.3-astra/H,generation,HLE 与物理题的取舍不同。HLE 的 Sol/M、Astra/H、Astra/Max 分别为 50.7%、66.0%、73.9%。保留对准确性的档位偏好。
+31,extra-quality,独立求解,31,gpt-6.2-astra/Max,Sol/H,gpt-6.3-astra/Max,generation,HLE 与物理题的取舍不同。HLE 的 Sol/M、Astra/H、Astra/Max 分别为 50.7%、66.0%、73.9%。保留对准确性的档位偏好。
+37,balance,成品或状态,37,gpt-6.2-sol/H,—,gpt-6.2-sol/H,same,其他成品按用途验收，办公交付榜不替代工具和实际操作。
+37,economy,成品或状态,37,gpt-6.1-terra/M,—,gpt-6.1-terra/M,same,其他成品按用途验收，办公交付榜不替代工具和实际操作。
+37,quality,成品或状态,37,gpt-6.2-sol/X,—,gpt-6.2-sol/X,same,其他成品按用途验收，办公交付榜不替代工具和实际操作。
+37,extra-quality,成品或状态,37,gpt-6.2-astra/X,—,gpt-6.3-astra/X,generation,其他成品按用途验收，办公交付榜不替代工具和实际操作。
+38,balance,文字表达,38,gpt-6.1-terra/H,Sol/X,gpt-6.1-terra/H,same,Terra 和 Sol 均获官方写作肯定。Briefcase 呈现偏好没有隔离同文改写、事实保真与语气，缺少充分改选依据。
+38,economy,文字表达,38,gpt-6.1-terra/H,Sol/M,gpt-6.1-terra/H,same,Terra 和 Sol 均获官方写作肯定。Briefcase 呈现偏好没有隔离同文改写、事实保真与语气，缺少充分改选依据。
+38,quality,文字表达,38,gpt-6.1-terra/H,Sol/X,gpt-6.1-terra/H,same,Terra 和 Sol 均获官方写作肯定。Briefcase 呈现偏好没有隔离同文改写、事实保真与语气，缺少充分改选依据。
+38,extra-quality,文字表达,38,gpt-6.1-terra/H,Sol/Max,gpt-6.1-terra/H,same,Terra 和 Sol 均获官方写作肯定。Briefcase 呈现偏好没有隔离同文改写、事实保真与语气，缺少充分改选依据。
+39,balance,软件功能,39,gpt-6.1-terra/H,Sol/Max,gpt-6.1-terra/H,same,仓库任务没有 Terra/M、H 的同环境测量，不能替通用开发升档。
+39,economy,软件功能,39,gpt-6.1-terra/M,Sol/X,gpt-6.1-terra/M,same,仓库任务没有 Terra/M、H 的同环境测量，不能替通用开发升档。
+39,quality,软件功能,39,gpt-6.1-terra/H,Astra/H,gpt-6.1-terra/H,same,仓库任务没有 Terra/M、H 的同环境测量，不能替通用开发升档。
+39,extra-quality,软件功能,39,gpt-6.1-terra/H,Astra/H,gpt-6.1-terra/H,same,仓库任务没有 Terra/M、H 的同环境测量，不能替通用开发升档。
+40,balance,组件交付,40,gpt-6.1-terra/H,Sol/Max,gpt-6.1-terra/H,same,组件以本地契约和回归验收。原生 FC 未按改动边界分组。
+40,economy,组件交付,40,gpt-6.1-terra/M,Sol/X,gpt-6.1-terra/M,same,组件以本地契约和回归验收。原生 FC 未按改动边界分组。
+40,quality,组件交付,40,gpt-6.1-terra/H,Astra/H,gpt-6.1-terra/H,same,组件以本地契约和回归验收。原生 FC 未按改动边界分组。
+40,extra-quality,组件交付,40,gpt-6.1-terra/H,Astra/H,gpt-6.1-terra/H,same,组件以本地契约和回归验收。原生 FC 未按改动边界分组。
+44,balance,跨组件集成,44,gpt-6.2-sol/M,Sol/Max,gpt-6.2-sol/M,same,整条软件链路要真实跑通。原生中 6.3 H 对 6.2 X 高 0.354 分且两端均便宜，Stirrup 反低约 4 分。只比较同代 6.3 H 与 X，两个环境中 H 均得分更高且便宜。Balance 的 Max 与 Quality 的 H 对高价端点敏感，未隔离联调，不普遍升档。
+44,economy,跨组件集成,44,gpt-6.1-terra/H,Sol/X,gpt-6.1-terra/H,same,整条软件链路要真实跑通。原生中 6.3 H 对 6.2 X 高 0.354 分且两端均便宜，Stirrup 反低约 4 分。只比较同代 6.3 H 与 X，两个环境中 H 均得分更高且便宜。Balance 的 Max 与 Quality 的 H 对高价端点敏感，未隔离联调，不普遍升档。
+44,quality,跨组件集成,44,gpt-6.2-sol/Max,Astra/H,gpt-6.2-sol/Max,same,整条软件链路要真实跑通。原生中 6.3 H 对 6.2 X 高 0.354 分且两端均便宜，Stirrup 反低约 4 分。只比较同代 6.3 H 与 X，两个环境中 H 均得分更高且便宜。Balance 的 Max 与 Quality 的 H 对高价端点敏感，未隔离联调，不普遍升档。
+44,extra-quality,跨组件集成,44,gpt-6.2-astra/X,Astra/H,gpt-6.3-astra/H,pair,整条软件链路要真实跑通。原生中 6.3 H 对 6.2 X 高 0.354 分且两端均便宜，Stirrup 反低约 4 分。只比较同代 6.3 H 与 X，两个环境中 H 均得分更高且便宜。Balance 的 Max 与 Quality 的 H 对高价端点敏感，未隔离联调，不普遍升档。
+47,balance,实际操作与恢复,47,gpt-6.2-sol/H,—,gpt-6.2-sol/H,same,Auto 与 Life 的混合只作诊断，不采纳统一排名。操作负责人不因探索路径变化而更换。
+47,economy,实际操作与恢复,47,gpt-6.1-terra/M,Terra/M,gpt-6.1-terra/M,same,Auto 与 Life 的混合只作诊断，不采纳统一排名。操作负责人不因探索路径变化而更换。
+47,quality,实际操作与恢复,47,gpt-6.2-sol/X,Sol/H,gpt-6.2-sol/X,same,Auto 与 Life 的混合只作诊断，不采纳统一排名。操作负责人不因探索路径变化而更换。
+47,extra-quality,实际操作与恢复,47,gpt-6.2-astra/X,Sol/H,gpt-6.3-astra/X,generation,Auto 与 Life 的混合只作诊断，不采纳统一排名。操作负责人不因探索路径变化而更换。
+52,balance,保留可调依赖关系的模型,52,gpt-6.2-sol/H,—,gpt-6.2-sol/H,same,EMB 和 CAD 对多数候选不可比。按保持依赖验收，不把单一办公或几何题推广到另一类。
+52,economy,保留可调依赖关系的模型,52,gpt-6.1-terra/M,—,gpt-6.1-terra/M,same,EMB 和 CAD 对多数候选不可比。按保持依赖验收，不把单一办公或几何题推广到另一类。
+52,quality,保留可调依赖关系的模型,52,gpt-6.2-sol/X,—,gpt-6.2-sol/X,same,EMB 和 CAD 对多数候选不可比。按保持依赖验收，不把单一办公或几何题推广到另一类。
+52,extra-quality,保留可调依赖关系的模型,52,gpt-6.2-astra/X,—,gpt-6.3-astra/X,generation,EMB 和 CAD 对多数候选不可比。按保持依赖验收，不把单一办公或几何题推广到另一类。
+57,balance,科学计算,57,gpt-6.2-sol/M,Sol/M,gpt-6.2-sol/M,same,既定方法下的可复算科学计算。Economy 以更高单次费用换 27.14 个百分点通过率，单位通过费用反降。Quality 保留 H，Extra 优先精度。仅小段函数有独立测试时仍可用原轻量例外。
+57,economy,科学计算,57,gpt-6.1-terra/H,Sol/M,gpt-6.2-sol/M,pair,既定方法下的可复算科学计算。Economy 以更高单次费用换 27.14 个百分点通过率，单位通过费用反降。Quality 保留 H，Extra 优先精度。仅小段函数有独立测试时仍可用原轻量例外。
+57,quality,科学计算,57,gpt-6.2-sol/H,Sol/H,gpt-6.2-sol/H,same,既定方法下的可复算科学计算。Economy 以更高单次费用换 27.14 个百分点通过率，单位通过费用反降。Quality 保留 H，Extra 优先精度。仅小段函数有独立测试时仍可用原轻量例外。
+57,extra-quality,科学计算,57,gpt-6.2-astra/X,Sol/H,gpt-6.3-astra/X,generation,既定方法下的可复算科学计算。Economy 以更高单次费用换 27.14 个百分点通过率，单位通过费用反降。Quality 保留 H，Extra 优先精度。仅小段函数有独立测试时仍可用原轻量例外。
+60,balance,方案与论证,60,gpt-6.2-sol/H,—,gpt-6.2-sol/H,same,评审新方案没有统一可比榜。
+60,economy,方案与论证,60,gpt-6.2-sol/H,—,gpt-6.2-sol/H,same,评审新方案没有统一可比榜。
+60,quality,方案与论证,60,gpt-6.2-astra/H,—,gpt-6.3-astra/H,generation,评审新方案没有统一可比榜。
+60,extra-quality,方案与论证,60,gpt-6.2-astra/H,—,gpt-6.3-astra/H,generation,评审新方案没有统一可比榜。
+61,balance,规则或方法,61,gpt-6.2-sol/H,—,gpt-6.2-sol/H,same,沿用规则与方法的共同回退。
+61,economy,规则或方法,61,gpt-6.2-sol/H,—,gpt-6.2-sol/H,same,沿用规则与方法的共同回退。
+61,quality,规则或方法,61,gpt-6.2-astra/H,—,gpt-6.3-astra/H,generation,沿用规则与方法的共同回退。
+61,extra-quality,规则或方法,61,gpt-6.2-astra/H,—,gpt-6.3-astra/H,generation,沿用规则与方法的共同回退。
+62,balance,规则与契约,62,gpt-6.2-sol/H,—,gpt-6.2-sol/H,same,裁定得分不能度量规则制定的完备性。
+62,economy,规则与契约,62,gpt-6.2-sol/H,—,gpt-6.2-sol/H,same,裁定得分不能度量规则制定的完备性。
+62,quality,规则与契约,62,gpt-6.2-astra/H,—,gpt-6.3-astra/H,generation,裁定得分不能度量规则制定的完备性。
+62,extra-quality,规则与契约,62,gpt-6.2-astra/H,—,gpt-6.3-astra/H,generation,裁定得分不能度量规则制定的完备性。
+63,balance,研究方法,63,gpt-6.2-sol/X,—,gpt-6.2-sol/X,same,仅假设、方法和观测需共同设计时使用。Mystery 与 Physics 的组合缺直接共同对照。
+63,economy,研究方法,63,gpt-6.2-sol/X,—,gpt-6.2-sol/X,same,仅假设、方法和观测需共同设计时使用。Mystery 与 Physics 的组合缺直接共同对照。
+63,quality,研究方法,63,gpt-6.2-astra/X,—,gpt-6.3-astra/X,generation,仅假设、方法和观测需共同设计时使用。Mystery 与 Physics 的组合缺直接共同对照。
+63,extra-quality,研究方法,63,gpt-6.2-astra/Max,—,gpt-6.3-astra/Max,generation,仅假设、方法和观测需共同设计时使用。Mystery 与 Physics 的组合缺直接共同对照。
+64,balance,论证,64,gpt-6.2-sol/Max,—,gpt-6.2-sol/Max,same,证明和反例按论证正确性验收，短答不可替代。
+64,economy,论证,64,gpt-6.2-sol/X,—,gpt-6.2-sol/X,same,证明和反例按论证正确性验收，短答不可替代。
+64,quality,论证,64,gpt-6.2-astra/Max,—,gpt-6.3-astra/Max,generation,证明和反例按论证正确性验收，短答不可替代。
+64,extra-quality,论证,64,gpt-6.2-astra/Max,—,gpt-6.3-astra/Max,generation,证明和反例按论证正确性验收，短答不可替代。
+65,balance,逐步论证,65,gpt-6.2-sol/Max,Sol/H,gpt-6.2-sol/Max,same,科研整套工作未单独给出逐步推导的分数。
+65,economy,逐步论证,65,gpt-6.2-sol/X,Sol/H,gpt-6.2-sol/X,same,科研整套工作未单独给出逐步推导的分数。
+65,quality,逐步论证,65,gpt-6.2-astra/Max,Sol/H,gpt-6.3-astra/Max,generation,科研整套工作未单独给出逐步推导的分数。
+65,extra-quality,逐步论证,65,gpt-6.2-astra/Max,Sol/Max,gpt-6.3-astra/Max,generation,科研整套工作未单独给出逐步推导的分数。
+66,balance,形式化论证,66,gpt-6.2-sol/Max,Astra/Max / Sol/Max,gpt-6.2-sol/Max,same,Autoform 只有两组 Max，Balance 打平。Astra/Max 91.07% 高于 Sol/Max 85.71%，支持保留两档质量优先的 Max，未测低强度保持未决。
+66,economy,形式化论证,66,gpt-6.2-sol/X,Sol/Max,gpt-6.2-sol/X,same,Autoform 只有两组 Max，Balance 打平。Astra/Max 91.07% 高于 Sol/Max 85.71%，支持保留两档质量优先的 Max，未测低强度保持未决。
+66,quality,形式化论证,66,gpt-6.2-astra/Max,Astra/Max,gpt-6.3-astra/Max,generation,Autoform 只有两组 Max，Balance 打平。Astra/Max 91.07% 高于 Sol/Max 85.71%，支持保留两档质量优先的 Max，未测低强度保持未决。
+66,extra-quality,形式化论证,66,gpt-6.2-astra/Max,Astra/Max,gpt-6.3-astra/Max,generation,Autoform 只有两组 Max，Balance 打平。Astra/Max 91.07% 高于 Sol/Max 85.71%，支持保留两档质量优先的 Max，未测低强度保持未决。
+68,balance,视觉与交互方案,68,gpt-6.2-sol/H,—,gpt-6.2-sol/H,same,审查方案本身，网站运行偏好不替代设计方案评审。
+68,economy,视觉与交互方案,68,gpt-6.2-sol/H,—,gpt-6.2-sol/H,same,审查方案本身，网站运行偏好不替代设计方案评审。
+68,quality,视觉与交互方案,68,gpt-6.2-astra/H,—,gpt-6.3-astra/H,generation,审查方案本身，网站运行偏好不替代设计方案评审。
+68,extra-quality,视觉与交互方案,68,gpt-6.2-astra/H,—,gpt-6.3-astra/H,generation,审查方案本身，网站运行偏好不替代设计方案评审。
+69,balance,静态表达,69,gpt-6.2-sol/H,Sol/X,gpt-6.2-sol/H,same,呈现分未隔离读者对图意的理解。
+69,economy,静态表达,69,gpt-6.2-sol/H,Sol/M,gpt-6.2-sol/H,same,呈现分未隔离读者对图意的理解。
+69,quality,静态表达,69,gpt-6.2-astra/H,Sol/X,gpt-6.3-astra/H,generation,呈现分未隔离读者对图意的理解。
+69,extra-quality,静态表达,69,gpt-6.2-astra/H,Sol/Max,gpt-6.3-astra/H,generation,呈现分未隔离读者对图意的理解。
+70,balance,交互方案,70,gpt-6.2-sol/H,Astra/X,gpt-6.2-sol/H,same,原型按状态和过渡评审。Vibe 没有测仅供评审的设计。
+70,economy,交互方案,70,gpt-6.2-sol/H,Sol/Max,gpt-6.2-sol/H,same,原型按状态和过渡评审。Vibe 没有测仅供评审的设计。
+70,quality,交互方案,70,gpt-6.2-sol/X,Astra/X,gpt-6.2-sol/X,same,原型按状态和过渡评审。Vibe 没有测仅供评审的设计。
+70,extra-quality,交互方案,70,gpt-6.2-astra/H,Astra/X,gpt-6.3-astra/H,generation,原型按状态和过渡评审。Vibe 没有测仅供评审的设计。
+05,balance,仅凭图像读值,05,gpt-6.1-terra/H,Terra/H,gpt-6.1-terra/H,same,画面独有信息需视觉读值。官方建议与视觉评测均支持保留 Terra，不由综合推理榜决定单纯读值。
+05,economy,仅凭图像读值,05,gpt-6.1-terra/M,Terra/M,gpt-6.1-terra/M,same,画面独有信息需视觉读值。官方建议与视觉评测均支持保留 Terra，不由综合推理榜决定单纯读值。
+05,quality,仅凭图像读值,05,gpt-6.1-terra/H,Terra/H,gpt-6.1-terra/H,same,画面独有信息需视觉读值。官方建议与视觉评测均支持保留 Terra，不由综合推理榜决定单纯读值。
+05,extra-quality,仅凭图像读值,05,gpt-6.1-terra/H,Astra/H,gpt-6.1-terra/H,same,画面独有信息需视觉读值。官方建议与视觉评测均支持保留 Terra，不由综合推理榜决定单纯读值。
+14c,balance,靠仓库解释交互路径,14,gpt-6.2-sol/X,Terra/Max,gpt-6.2-sol/X,same,仅凭仓库即可解释的相互作用路径，验收靠代码证据。AA 原生问答中 Terra/Max 优于 Sol/Max，Quality 两种缓存及去端点均选中。Balance 去端点会转回更低价 Sol/X。跨系统运行记录仍按 14。
+14c,economy,靠仓库解释交互路径,14,gpt-6.1-terra/Max,Terra/Max,gpt-6.1-terra/Max,same,仅凭仓库即可解释的相互作用路径，验收靠代码证据。AA 原生问答中 Terra/Max 优于 Sol/Max，Quality 两种缓存及去端点均选中。Balance 去端点会转回更低价 Sol/X。跨系统运行记录仍按 14。
+14c,quality,靠仓库解释交互路径,14,gpt-6.2-sol/Max,Terra/Max,gpt-6.1-terra/Max,pair,仅凭仓库即可解释的相互作用路径，验收靠代码证据。AA 原生问答中 Terra/Max 优于 Sol/Max，Quality 两种缓存及去端点均选中。Balance 去端点会转回更低价 Sol/X。跨系统运行记录仍按 14。
+14c,extra-quality,靠仓库解释交互路径,14,gpt-6.2-astra/Max,Terra/Max,gpt-6.3-astra/Max,generation,仅凭仓库即可解释的相互作用路径，验收靠代码证据。AA 原生问答中 Terra/Max 优于 Sol/Max，Quality 两种缓存及去端点均选中。Balance 去端点会转回更低价 Sol/X。跨系统运行记录仍按 14。
+30,balance,争点覆盖与记录忠实共同验收,30,gpt-6.2-sol/Max,Sol/Max,gpt-6.2-sol/Max,same,仅当多条规则、例外与记录相互制约，且覆盖和事实都决定验收。两套 LAB 对最高档分歧，AA 的 6.3 H 缺测，Max 对 Sol/Max 的记录错误风险较高。不把全通过率当成唯一标准。
+30,economy,争点覆盖与记录忠实共同验收,30,gpt-6.2-sol/H,Sol/Max,gpt-6.2-sol/H,same,仅当多条规则、例外与记录相互制约，且覆盖和事实都决定验收。两套 LAB 对最高档分歧，AA 的 6.3 H 缺测，Max 对 Sol/Max 的记录错误风险较高。不把全通过率当成唯一标准。
+30,quality,争点覆盖与记录忠实共同验收,30,gpt-6.2-sol/Max,Sol/Max,gpt-6.2-sol/Max,same,仅当多条规则、例外与记录相互制约，且覆盖和事实都决定验收。两套 LAB 对最高档分歧，AA 的 6.3 H 缺测，Max 对 Sol/Max 的记录错误风险较高。不把全通过率当成唯一标准。
+30,extra-quality,争点覆盖与记录忠实共同验收,30,gpt-6.2-astra/H,Astra/Max,gpt-6.3-astra/H,generation,仅当多条规则、例外与记录相互制约，且覆盖和事实都决定验收。两套 LAB 对最高档分歧，AA 的 6.3 H 缺测，Max 对 Sol/Max 的记录错误风险较高。不把全通过率当成唯一标准。
+33,balance,研究数学只验答案,33,gpt-6.2-sol/M,—,gpt-6.2-sol/M,same,原本即需 Max，且离线数学工具与题集可比并只验答案，保留原例外。
+33,economy,研究数学只验答案,33,gpt-6.2-sol/M,—,gpt-6.2-sol/M,same,原本即需 Max，且离线数学工具与题集可比并只验答案，保留原例外。
+33,quality,研究数学只验答案,33,gpt-6.2-astra/H,—,gpt-6.3-astra/H,generation,原本即需 Max，且离线数学工具与题集可比并只验答案，保留原例外。
+33,extra-quality,研究数学只验答案,33,gpt-6.2-sol/Max,—,gpt-6.2-sol/Max,same,原本即需 Max，且离线数学工具与题集可比并只验答案，保留原例外。
+35,balance,工具物理只验答案,35,gpt-6.2-sol/M,Terra/M,gpt-6.2-sol/M,same,只验答案的研究物理。最高档 H 到 Max 仅多 0.86 个百分点，费用从 0.311 到 0.857 美元。
+35,economy,工具物理只验答案,35,gpt-6.2-sol/M,Terra/M,gpt-6.2-sol/M,same,只验答案的研究物理。最高档 H 到 Max 仅多 0.86 个百分点，费用从 0.311 到 0.857 美元。
+35,quality,工具物理只验答案,35,gpt-6.2-astra/H,Terra/M,gpt-6.3-astra/H,generation,只验答案的研究物理。最高档 H 到 Max 仅多 0.86 个百分点，费用从 0.311 到 0.857 美元。
+35,extra-quality,工具物理只验答案,35,gpt-6.2-astra/H,Sol/M,gpt-6.3-astra/H,generation,只验答案的研究物理。最高档 H 到 Max 仅多 0.86 个百分点，费用从 0.311 到 0.857 美元。
+36,balance,估值只验答案,36,gpt-6.2-sol/M,Astra/M,gpt-6.2-sol/M,same,金融分析整题没有隔离仅验估值数字的情形。
+36,economy,估值只验答案,36,gpt-6.2-sol/M,Astra/M,gpt-6.2-sol/M,same,金融分析整题没有隔离仅验估值数字的情形。
+36,quality,估值只验答案,36,gpt-6.2-astra/H,Astra/M,gpt-6.3-astra/H,generation,金融分析整题没有隔离仅验估值数字的情形。
+36,extra-quality,估值只验答案,36,gpt-6.2-astra/Max,Astra/X,gpt-6.3-astra/Max,generation,金融分析整题没有隔离仅验估值数字的情形。
+44m,balance,跨语言等价迁移,44,gpt-6.2-sol/M,Sol/Max,gpt-6.2-sol/M,same,仅跨语言迁移且以行为等价验收、工期可容纳较慢执行。Extra 的 Sol/Max 相对新集成默认 6.3 Astra/H 多用 35.3 分钟，得分高 4.73 分，费用低 39.3%。旧 6.2 Astra/X 缺同场数据。其他档位的原组合缺同场对照或已相同。
+44m,economy,跨语言等价迁移,44,gpt-6.1-terra/H,Sol/Max,gpt-6.1-terra/H,same,仅跨语言迁移且以行为等价验收、工期可容纳较慢执行。Extra 的 Sol/Max 相对新集成默认 6.3 Astra/H 多用 35.3 分钟，得分高 4.73 分，费用低 39.3%。旧 6.2 Astra/X 缺同场数据。其他档位的原组合缺同场对照或已相同。
+44m,quality,跨语言等价迁移,44,gpt-6.2-sol/Max,Sol/Max,gpt-6.2-sol/Max,same,仅跨语言迁移且以行为等价验收、工期可容纳较慢执行。Extra 的 Sol/Max 相对新集成默认 6.3 Astra/H 多用 35.3 分钟，得分高 4.73 分，费用低 39.3%。旧 6.2 Astra/X 缺同场数据。其他档位的原组合缺同场对照或已相同。
+44m,extra-quality,跨语言等价迁移,44,gpt-6.2-astra/X,Sol/Max,gpt-6.2-sol/Max,pair,仅跨语言迁移且以行为等价验收、工期可容纳较慢执行。Extra 的 Sol/Max 相对新集成默认 6.3 Astra/H 多用 35.3 分钟，得分高 4.73 分，费用低 39.3%。旧 6.2 Astra/X 缺同场数据。其他档位的原组合缺同场对照或已相同。
+48,balance,已定流程与权限约束,48,gpt-6.2-sol/M,Sol/M,gpt-6.2-sol/M,same,给定流程且受权限和顺序约束。Quality 保留 Sol/H，M 的严格成功略高且更便宜，但违规事件更多，另一项终态结果反向。
+48,economy,已定流程与权限约束,48,gpt-6.1-terra/M,Terra/M,gpt-6.1-terra/M,same,给定流程且受权限和顺序约束。Quality 保留 Sol/H，M 的严格成功略高且更便宜，但违规事件更多，另一项终态结果反向。
+48,quality,已定流程与权限约束,48,gpt-6.2-sol/H,Sol/M,gpt-6.2-sol/H,same,给定流程且受权限和顺序约束。Quality 保留 Sol/H，M 的严格成功略高且更便宜，但违规事件更多，另一项终态结果反向。
+48,extra-quality,已定流程与权限约束,48,gpt-6.2-astra/Max,Sol/M,gpt-6.3-astra/Max,generation,给定流程且受权限和顺序约束。Quality 保留 Sol/H，M 的严格成功略高且更便宜，但违规事件更多，另一项终态结果反向。
+51,balance,据反馈寻找路径,51,gpt-6.2-sol/H,Sol/H,gpt-6.2-sol/H,same,探索时只看 Life 不足以推翻没有对应观测的其他模型，继续一般操作分工。
+51,economy,据反馈寻找路径,51,gpt-6.1-terra/M,Sol/H,gpt-6.1-terra/M,same,探索时只看 Life 不足以推翻没有对应观测的其他模型，继续一般操作分工。
+51,quality,据反馈寻找路径,51,gpt-6.2-sol/X,Sol/H,gpt-6.2-sol/X,same,探索时只看 Life 不足以推翻没有对应观测的其他模型，继续一般操作分工。
+51,extra-quality,据反馈寻找路径,51,gpt-6.2-astra/X,Sol/H,gpt-6.3-astra/X,generation,探索时只看 Life 不足以推翻没有对应观测的其他模型，继续一般操作分工。
+56,balance,恢复失效环境并复跑,56,gpt-6.2-sol/H,Astra/M,gpt-6.3-astra/M,pair,仅终端主导的环境恢复并复跑。原生终端题未单列恢复子集。Balance 与 Quality 的 6.3 Astra/M 比 Sol/H 高 9.60 个百分点且估价低。Extra 的 H 最高，外部和官方终端实测也支持 H。Economy 的 Terra/H 没有同环境实测。
+56,economy,恢复失效环境并复跑,56,gpt-6.1-terra/H,Astra/M,gpt-6.1-terra/H,same,仅终端主导的环境恢复并复跑。原生终端题未单列恢复子集。Balance 与 Quality 的 6.3 Astra/M 比 Sol/H 高 9.60 个百分点且估价低。Extra 的 H 最高，外部和官方终端实测也支持 H。Economy 的 Terra/H 没有同环境实测。
+56,quality,恢复失效环境并复跑,56,gpt-6.2-sol/H,Astra/M,gpt-6.3-astra/M,pair,仅终端主导的环境恢复并复跑。原生终端题未单列恢复子集。Balance 与 Quality 的 6.3 Astra/M 比 Sol/H 高 9.60 个百分点且估价低。Extra 的 H 最高，外部和官方终端实测也支持 H。Economy 的 Terra/H 没有同环境实测。
+56,extra-quality,恢复失效环境并复跑,56,gpt-6.2-astra/X,Astra/M,gpt-6.3-astra/H,pair,仅终端主导的环境恢复并复跑。原生终端题未单列恢复子集。Balance 与 Quality 的 6.3 Astra/M 比 Sol/H 高 9.60 个百分点且估价低。Extra 的 H 最高，外部和官方终端实测也支持 H。Economy 的 Terra/H 没有同环境实测。
+53,balance,公式依赖复验,53,gpt-6.2-sol/H,Astra/M,gpt-6.2-sol/H,same,工作簿测评未充分检查任意输入变化后的依赖链，不普遍切换。
+53,economy,公式依赖复验,53,gpt-6.1-terra/M,Astra/M,gpt-6.1-terra/M,same,工作簿测评未充分检查任意输入变化后的依赖链，不普遍切换。
+53,quality,公式依赖复验,53,gpt-6.2-sol/X,Astra/H,gpt-6.2-sol/X,same,工作簿测评未充分检查任意输入变化后的依赖链，不普遍切换。
+53,extra-quality,公式依赖复验,53,gpt-6.2-astra/X,Astra/H,gpt-6.3-astra/X,generation,工作簿测评未充分检查任意输入变化后的依赖链，不普遍切换。
+55,balance,迭代几何约束,55,gpt-6.2-sol/X,Sol/H,gpt-6.2-sol/X,same,几何迭代且在原生应用复验。只有 Sol 档间价格可比，Astra 为前代保底。
+55,economy,迭代几何约束,55,gpt-6.1-terra/M,Sol/H,gpt-6.1-terra/M,same,几何迭代且在原生应用复验。只有 Sol 档间价格可比，Astra 为前代保底。
+55,quality,迭代几何约束,55,gpt-6.2-sol/Max,Sol/H,gpt-6.2-sol/Max,same,几何迭代且在原生应用复验。只有 Sol 档间价格可比，Astra 为前代保底。
+55,extra-quality,迭代几何约束,55,gpt-6.2-astra/X,Sol/X,gpt-6.3-astra/X,generation,几何迭代且在原生应用复验。只有 Sol 档间价格可比，Astra 为前代保底。
+58,balance,数值误差控制结论,58,gpt-6.2-sol/H,Sol/M,gpt-6.2-sol/H,same,没有单独的稳定性得分。沿用 57 的选择，Balance 仍在误差或稳定性决定验收时用 Sol/H。
+58,economy,数值误差控制结论,58,gpt-6.1-terra/H,Sol/M,gpt-6.2-sol/M,pair,没有单独的稳定性得分。沿用 57 的选择，Balance 仍在误差或稳定性决定验收时用 Sol/H。
+58,quality,数值误差控制结论,58,gpt-6.2-sol/H,Sol/H,gpt-6.2-sol/H,same,没有单独的稳定性得分。沿用 57 的选择，Balance 仍在误差或稳定性决定验收时用 Sol/H。
+58,extra-quality,数值误差控制结论,58,gpt-6.2-astra/X,Sol/H,gpt-6.3-astra/X,generation,没有单独的稳定性得分。沿用 57 的选择，Balance 仍在误差或稳定性决定验收时用 Sol/H。
+39u,balance,按样稿交可用前端,39,gpt-6.1-terra/H,Astra/X,gpt-6.1-terra/H,same,按给定样稿做功能。官网建议 Astra/M，Vibe 同族 M 高于 H 且更快，但缺 Terra 常用强度同题数据，不能推断一般界面功能应全部升级。
+39u,economy,按样稿交可用前端,39,gpt-6.1-terra/M,Sol/Max,gpt-6.1-terra/M,same,按给定样稿做功能。官网建议 Astra/M，Vibe 同族 M 高于 H 且更快，但缺 Terra 常用强度同题数据，不能推断一般界面功能应全部升级。
+39u,quality,按样稿交可用前端,39,gpt-6.1-terra/H,Astra/X,gpt-6.1-terra/H,same,按给定样稿做功能。官网建议 Astra/M，Vibe 同族 M 高于 H 且更快，但缺 Terra 常用强度同题数据，不能推断一般界面功能应全部升级。
+39u,extra-quality,按样稿交可用前端,39,gpt-6.1-terra/H,Astra/X,gpt-6.1-terra/H,same,按给定样稿做功能。官网建议 Astra/M，Vibe 同族 M 高于 H 且更快，但缺 Terra 常用强度同题数据，不能推断一般界面功能应全部升级。
+71,balance,可运行三维体验,71,gpt-6.2-sol/Max,Sol/Max / Terra/Max,gpt-6.2-sol/Max,same,已交付可运行场景且整体三维体验决定验收，保留原组合。AA-3D 缺本代 Astra 的匹配分项，网站偏好并非单场景保真。
+71,economy,可运行三维体验,71,gpt-6.2-sol/Max,Terra/Max,gpt-6.2-sol/Max,same,已交付可运行场景且整体三维体验决定验收，保留原组合。AA-3D 缺本代 Astra 的匹配分项，网站偏好并非单场景保真。
+71,quality,可运行三维体验,71,gpt-6.2-sol/Max,Sol/Max,gpt-6.2-sol/Max,same,已交付可运行场景且整体三维体验决定验收，保留原组合。AA-3D 缺本代 Astra 的匹配分项，网站偏好并非单场景保真。
+71,extra-quality,可运行三维体验,71,gpt-6.2-sol/Max,Sol/Max,gpt-6.2-sol/Max,same,已交付可运行场景且整体三维体验决定验收，保留原组合。AA-3D 缺本代 Astra 的匹配分项，网站偏好并非单场景保真。

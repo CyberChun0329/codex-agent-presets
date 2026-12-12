@@ -1,0 +1,1491 @@
+{
+  "pool": [
+    "Luna/M",
+    "Luna/H",
+    "Luna/X",
+    "Terra/M",
+    "Terra/H",
+    "Terra/X",
+    "Terra/Max",
+    "Sol/M",
+    "Sol/H",
+    "Sol/X",
+    "Sol/Max",
+    "Astra/M",
+    "Astra/H",
+    "Astra/X",
+    "Astra/Max"
+  ],
+  "charts": [
+    {
+      "key": "Coding",
+      "group": 0,
+      "title": "AA Coding Agent Index 2.1",
+      "note": [
+        "Codex · 综合分。均时只计代理运行时间。",
+        "Codex · Index points. Time covers agent execution only."
+      ],
+      "route": null,
+      "unit": "pt",
+      "source": "https://artificialanalysis.ai/agents/coding-agents/codex",
+      "scenarios": false,
+      "values": [
+        {
+          "pair": "Terra/Max",
+          "score": 48.6481600955794,
+          "cost": 1.5308471982459535,
+          "minutes": 28.092153923333335
+        },
+        {
+          "pair": "Sol/M",
+          "score": 45.3516511893125,
+          "cost": 0.5717863807280066,
+          "minutes": 8.432284263333333
+        },
+        {
+          "pair": "Sol/H",
+          "score": 47.455238405561,
+          "cost": 0.7638440246776945,
+          "minutes": 10.589595048333333
+        },
+        {
+          "pair": "Sol/X",
+          "score": 49.7854108287173,
+          "cost": 0.8980194131553201,
+          "minutes": 12.597077825000001
+        },
+        {
+          "pair": "Sol/Max",
+          "score": 48.6171442923862,
+          "cost": 1.2157296114476108,
+          "minutes": 17.522941318333334
+        },
+        {
+          "pair": "Astra/M",
+          "score": 49.9572059302704,
+          "cost": 1.0543284135146012,
+          "minutes": 8.061565566666667
+        },
+        {
+          "pair": "Astra/H",
+          "score": 53.578635005973695,
+          "cost": 2.1484115453991723,
+          "minutes": 10.516844955
+        },
+        {
+          "pair": "Astra/X",
+          "score": 53.616106495058105,
+          "cost": 3.3477724256660575,
+          "minutes": 14.36988544
+        },
+        {
+          "pair": "Astra/Max",
+          "score": 55.2875931356577,
+          "cost": 6.19719049464992,
+          "minutes": 22.671544175
+        }
+      ]
+    },
+    {
+      "key": "FC",
+      "group": 0,
+      "title": "FrontierCode-AA 2.0",
+      "note": [
+        "Codex · 仓库改动评分，未单测跨组件联调。",
+        "Codex · Repository changes. No separate integration test."
+      ],
+      "route": "44",
+      "unit": "%",
+      "source": "https://artificialanalysis.ai/agents/coding-agents/codex",
+      "scenarios": true,
+      "values": [
+        {
+          "pair": "Terra/Max",
+          "score": 41.4071717171717,
+          "cost0": 17.64310135,
+          "cost1": 1.231290251
+        },
+        {
+          "pair": "Sol/M",
+          "score": 36.2911868686869,
+          "cost0": 4.717985162,
+          "cost1": 0.3580388389
+        },
+        {
+          "pair": "Sol/H",
+          "score": 38.2927272727273,
+          "cost0": 6.43914303,
+          "cost1": 0.5034153321
+        },
+        {
+          "pair": "Sol/X",
+          "score": 40.4363888888889,
+          "cost0": 7.562384298,
+          "cost1": 0.6207601063
+        },
+        {
+          "pair": "Sol/Max",
+          "score": 41.5340656565656,
+          "cost0": 10.91365113,
+          "cost1": 0.9301256538
+        },
+        {
+          "pair": "Astra/M",
+          "score": 39.966111111111104,
+          "cost0": 10.24841822,
+          "cost1": 0.7703632798
+        },
+        {
+          "pair": "Astra/H",
+          "score": 43.833005050504994,
+          "cost0": 23.95007374,
+          "cost1": 1.694376573
+        },
+        {
+          "pair": "Astra/X",
+          "score": 42.772398989899,
+          "cost0": 38.66447161,
+          "cost1": 2.715917316
+        },
+        {
+          "pair": "Astra/Max",
+          "score": 44.5936363636364,
+          "cost0": 75.4077924,
+          "cost1": 5.418426782
+        }
+      ]
+    },
+    {
+      "key": "Terminal",
+      "group": 0,
+      "title": "Terminal-Bench 4.1",
+      "note": [
+        "Codex · 首次通过率，包含环境恢复以外的任务。",
+        "Codex · Pass@1 across terminal tasks, including more than recovery."
+      ],
+      "route": "56",
+      "unit": "%",
+      "source": "https://artificialanalysis.ai/agents/coding-agents/codex",
+      "scenarios": true,
+      "values": [
+        {
+          "pair": "Terra/Max",
+          "score": 50.5050505050505,
+          "cost0": 19.02166292,
+          "cost1": 1.502666125
+        },
+        {
+          "pair": "Sol/M",
+          "score": 49.494949494949495,
+          "cost0": 6.090214778,
+          "cost1": 0.4868746101
+        },
+        {
+          "pair": "Sol/H",
+          "score": 53.5353535353535,
+          "cost0": 7.530019828,
+          "cost1": 0.6363478702
+        },
+        {
+          "pair": "Sol/X",
+          "score": 57.5757575757576,
+          "cost0": 7.441849283,
+          "cost1": 0.6995111157
+        },
+        {
+          "pair": "Sol/Max",
+          "score": 58.0808080808081,
+          "cost0": 9.470347242,
+          "cost1": 0.9614308369
+        },
+        {
+          "pair": "Astra/M",
+          "score": 63.13131313131311,
+          "cost0": 7.104249778,
+          "cost1": 0.6271984485
+        },
+        {
+          "pair": "Astra/H",
+          "score": 67.1717171717172,
+          "cost0": 15.80606889,
+          "cost1": 1.319057323
+        },
+        {
+          "pair": "Astra/X",
+          "score": 65.6565656565656,
+          "cost0": 24.57828578,
+          "cost1": 2.049434855
+        },
+        {
+          "pair": "Astra/Max",
+          "score": 66.1616161616162,
+          "cost0": 46.39130303,
+          "cost1": 3.877266909
+        }
+      ]
+    },
+    {
+      "key": "QA",
+      "group": 0,
+      "title": "SWE-Atlas-QnA-AA",
+      "note": [
+        "Codex · 仓库问答首次通过率，未单列多路径问题。",
+        "Codex · Repository Q&A pass@1. No separate multi-path subset."
+      ],
+      "route": "14c",
+      "unit": "%",
+      "source": "https://artificialanalysis.ai/agents/coding-agents/codex",
+      "scenarios": true,
+      "values": [
+        {
+          "pair": "Terra/Max",
+          "score": 54.0322580645161,
+          "cost0": 7.323418833,
+          "cost1": 0.5782154874
+        },
+        {
+          "pair": "Sol/M",
+          "score": 50.2688172043011,
+          "cost0": 3.222994514,
+          "cost1": 0.2498066587
+        },
+        {
+          "pair": "Sol/H",
+          "score": 50.537634408602194,
+          "cost0": 4.277350705,
+          "cost1": 0.3431958112
+        },
+        {
+          "pair": "Sol/X",
+          "score": 51.3440860215054,
+          "cost0": 5.195982486,
+          "cost1": 0.4368831995
+        },
+        {
+          "pair": "Sol/Max",
+          "score": 46.2365591397849,
+          "cost0": 6.115483257,
+          "cost1": 0.5852345986
+        },
+        {
+          "pair": "Astra/M",
+          "score": 46.7741935483871,
+          "cost0": 4.795650601,
+          "cost1": 0.437237071
+        },
+        {
+          "pair": "Astra/H",
+          "score": 49.7311827956989,
+          "cost0": 11.73901311,
+          "cost1": 0.9086226284
+        },
+        {
+          "pair": "Astra/X",
+          "score": 52.419354838709694,
+          "cost0": 22.36261284,
+          "cost1": 1.632455087
+        },
+        {
+          "pair": "Astra/Max",
+          "score": 55.1075268817204,
+          "cost0": 39.57002765,
+          "cost1": 2.943126087
+        }
+      ]
+    },
+    {
+      "key": "Migration",
+      "group": 0,
+      "title": "Vals · Code Migration 1.1",
+      "note": [
+        "Pi · Vals Index 的 60 题子集。等价迁移需要同时考虑工期。",
+        "Pi · 60-task Vals Index subset. Check the time budget for equivalent migrations."
+      ],
+      "route": "44m",
+      "unit": "%",
+      "source": "https://www.vals.ai/benchmarks/vals_index",
+      "scenarios": false,
+      "values": [
+        {
+          "pair": "Terra/Max",
+          "score": 72.185,
+          "cost": 6.021213,
+          "minutes": 74.39643333333333
+        },
+        {
+          "pair": "Sol/Max",
+          "score": 85.345,
+          "cost": 9.761639,
+          "minutes": 86.75231666666667
+        },
+        {
+          "pair": "Astra/M",
+          "score": 74.503,
+          "cost": 12.768557,
+          "minutes": 48.971133333333334
+        },
+        {
+          "pair": "Astra/H",
+          "score": 80.615,
+          "cost": 16.07406,
+          "minutes": 51.448366666666665
+        },
+        {
+          "pair": "Astra/X",
+          "score": 82.13,
+          "cost": 19.918067,
+          "minutes": 55.976350000000004
+        },
+        {
+          "pair": "Astra/Max",
+          "score": 89.602,
+          "cost": 71.515209,
+          "minutes": 109.2442
+        }
+      ]
+    },
+    {
+      "key": "Vibe",
+      "group": 0,
+      "title": "Vals · Vibe Code 1.1.1",
+      "note": [
+        "OpenHands · 从零构建应用，功能得分只能间接反映设计质量。",
+        "OpenHands · Greenfield app functionality gives indirect evidence for design."
+      ],
+      "route": "70",
+      "unit": "%",
+      "source": "https://www.vals.ai/benchmarks/vibe-code-v1-1-1",
+      "scenarios": false,
+      "values": [
+        {
+          "pair": "Terra/Max",
+          "score": 75.52,
+          "cost": 5.996953,
+          "minutes": 37.50003
+        },
+        {
+          "pair": "Sol/Max",
+          "score": 79.483,
+          "cost": 3.228244,
+          "minutes": 47.844969999999996
+        },
+        {
+          "pair": "Astra/M",
+          "score": 75.338,
+          "cost": 2.24654,
+          "minutes": 11.70902
+        },
+        {
+          "pair": "Astra/H",
+          "score": 74.081,
+          "cost": 4.556986,
+          "minutes": 20.272479999999998
+        },
+        {
+          "pair": "Astra/X",
+          "score": 82.092,
+          "cost": 6.237086,
+          "minutes": 28.20918
+        },
+        {
+          "pair": "Astra/Max",
+          "score": 85.217,
+          "cost": 16.006979,
+          "minutes": 62.75172
+        }
+      ]
+    },
+    {
+      "key": "Auto",
+      "group": 1,
+      "title": "AutomationBench-AA",
+      "note": [
+        "657 项模拟操作。严格成功率与违规事件总数分开看。",
+        "657 simulated workflows. Strict success and total violation events are separate metrics."
+      ],
+      "route": "48",
+      "unit": "%",
+      "source": "https://artificialanalysis.ai/evaluations/automationbench-aa",
+      "scenarios": false,
+      "values": [
+        {
+          "pair": "Luna/M",
+          "score": 10.197869101978691,
+          "cost": 0.01657116888405385,
+          "events": 782
+        },
+        {
+          "pair": "Luna/H",
+          "score": 14.61187214611872,
+          "cost": 0.020749699267145254,
+          "events": 641
+        },
+        {
+          "pair": "Luna/X",
+          "score": 14.916286149162861,
+          "cost": 0.023298294600704986,
+          "events": 624
+        },
+        {
+          "pair": "Terra/M",
+          "score": 31.05022831050228,
+          "cost": 0.095672051788299,
+          "events": 432
+        },
+        {
+          "pair": "Terra/H",
+          "score": 30.59360730593607,
+          "cost": 0.10816495593633714,
+          "events": 446
+        },
+        {
+          "pair": "Terra/X",
+          "score": 32.87671232876712,
+          "cost": 0.12758763996683659,
+          "events": 445
+        },
+        {
+          "pair": "Terra/Max",
+          "score": 33.02891933028919,
+          "cost": 0.18528505343384066,
+          "events": 396
+        },
+        {
+          "pair": "Sol/M",
+          "score": 41.400304414003045,
+          "cost": 0.17997779781243728,
+          "events": 261
+        },
+        {
+          "pair": "Sol/H",
+          "score": 40.48706240487062,
+          "cost": 0.2091046258718835,
+          "events": 237
+        },
+        {
+          "pair": "Sol/X",
+          "score": 40.791476407914764,
+          "cost": 0.23728898860246972,
+          "events": 240
+        },
+        {
+          "pair": "Sol/Max",
+          "score": 40.63926940639269,
+          "cost": 0.27067527266975455,
+          "events": 240
+        },
+        {
+          "pair": "Astra/M",
+          "score": 43.987823439878234,
+          "cost": 0.6002054116265302,
+          "events": 224
+        },
+        {
+          "pair": "Astra/H",
+          "score": 47.64079147640791,
+          "cost": 0.7547732818710864,
+          "events": 204
+        },
+        {
+          "pair": "Astra/X",
+          "score": 49.467275494672755,
+          "cost": 0.9228612950749491,
+          "events": 209
+        },
+        {
+          "pair": "Astra/Max",
+          "score": 50.83713850837138,
+          "cost": 1.2241413333951485,
+          "events": 199
+        }
+      ]
+    },
+    {
+      "key": "Briefcase",
+      "group": 1,
+      "title": "AA-Briefcase 1.1",
+      "note": [
+        "Stirrup · 91 项办公成品的综合 Elo。",
+        "Stirrup · Overall Elo for 91 office deliverables."
+      ],
+      "route": null,
+      "unit": "Elo",
+      "source": "https://artificialanalysis.ai/evaluations/aa-briefcase",
+      "scenarios": false,
+      "values": [
+        {
+          "pair": "Luna/M",
+          "score": 1096.25,
+          "cost": 0.03312303543894964
+        },
+        {
+          "pair": "Luna/H",
+          "score": 1182.97,
+          "cost": 0.06220832086165862
+        },
+        {
+          "pair": "Luna/X",
+          "score": 1233.04,
+          "cost": 0.08249954686550107
+        },
+        {
+          "pair": "Terra/M",
+          "score": 1191.23,
+          "cost": 0.18372845655950434
+        },
+        {
+          "pair": "Terra/H",
+          "score": 1264.39,
+          "cost": 0.2755634102049543
+        },
+        {
+          "pair": "Terra/X",
+          "score": 1331.91,
+          "cost": 0.4058535648421719
+        },
+        {
+          "pair": "Terra/Max",
+          "score": 1397.25,
+          "cost": 0.8077762402973093
+        },
+        {
+          "pair": "Sol/M",
+          "score": 1495.09,
+          "cost": 0.5247631033795994
+        },
+        {
+          "pair": "Sol/H",
+          "score": 1537.3,
+          "cost": 0.7930632606358786
+        },
+        {
+          "pair": "Sol/X",
+          "score": 1572.04,
+          "cost": 1.008191832237692
+        },
+        {
+          "pair": "Sol/Max",
+          "score": 1610.61,
+          "cost": 1.565543569896423
+        },
+        {
+          "pair": "Astra/M",
+          "score": 1488.99,
+          "cost": 1.5059285235890496
+        },
+        {
+          "pair": "Astra/H",
+          "score": 1646.0,
+          "cost": 3.9144751124496713
+        },
+        {
+          "pair": "Astra/X",
+          "score": 1690.92,
+          "cost": 5.876611699066258
+        },
+        {
+          "pair": "Astra/Max",
+          "score": 1755.0,
+          "cost": 14.426026568426222
+        }
+      ]
+    },
+    {
+      "key": "EMB",
+      "group": 1,
+      "title": "Vals · EMB 1.1",
+      "note": [
+        "工作簿建模评分。修改输入后仍需检查公式联动。",
+        "Workbook modeling. Check recalculation after changing inputs."
+      ],
+      "route": "52",
+      "unit": "%",
+      "source": "https://www.vals.ai/benchmarks/emb-v1-1",
+      "scenarios": false,
+      "values": [
+        {
+          "pair": "Astra/H",
+          "score": 77.114,
+          "cost": 1.799768,
+          "minutes": 8.43245
+        },
+        {
+          "pair": "Astra/M",
+          "score": 76.247,
+          "cost": 1.044745,
+          "minutes": 4.242933333333333
+        },
+        {
+          "pair": "Astra/Max",
+          "score": 78.235,
+          "cost": 5.033673,
+          "minutes": 26.959266666666668
+        },
+        {
+          "pair": "Astra/X",
+          "score": 77.864,
+          "cost": 3.188799,
+          "minutes": 13.62215
+        },
+        {
+          "pair": "Sol/Max",
+          "score": 74.294,
+          "cost": 0.840823,
+          "minutes": 14.784616666666667
+        },
+        {
+          "pair": "Terra/Max",
+          "score": 73.33,
+          "cost": 0.559258,
+          "minutes": 12.614816666666666
+        }
+      ]
+    },
+    {
+      "key": "MMMU",
+      "group": 1,
+      "title": "MMMU-Pro",
+      "note": [
+        "多模态推理首次通过率。图中读值仅是其中一种能力。",
+        "Multimodal reasoning pass@1. Reading values is only part of the task."
+      ],
+      "route": "05",
+      "unit": "%",
+      "source": "https://artificialanalysis.ai/evaluations/mmmu-pro",
+      "scenarios": false,
+      "values": [
+        {
+          "pair": "Luna/M",
+          "score": 77.8612716763006,
+          "cost": 0.00037759693641618494
+        },
+        {
+          "pair": "Luna/H",
+          "score": 77.514450867052,
+          "cost": 0.0005838197687861272
+        },
+        {
+          "pair": "Luna/X",
+          "score": 79.7109826589595,
+          "cost": 0.0008239449132947977
+        },
+        {
+          "pair": "Terra/M",
+          "score": 82.7745664739884,
+          "cost": 0.0016448768786127168
+        },
+        {
+          "pair": "Terra/H",
+          "score": 83.8150289017341,
+          "cost": 0.0024015329479768785
+        },
+        {
+          "pair": "Terra/X",
+          "score": 83.8150289017341,
+          "cost": 0.004480645664739884
+        },
+        {
+          "pair": "Terra/Max",
+          "score": 84.6820809248555,
+          "cost": 0.014714610982658959
+        },
+        {
+          "pair": "Astra/M",
+          "score": 85.72254335260119,
+          "cost": 0.011101350289017342
+        },
+        {
+          "pair": "Astra/H",
+          "score": 87.1676300578035,
+          "cost": 0.013520332947976879
+        },
+        {
+          "pair": "Astra/X",
+          "score": 87.7456647398844,
+          "cost": 0.01748213641618497
+        },
+        {
+          "pair": "Astra/Max",
+          "score": 88.49710982658961,
+          "cost": 0.03911214797687861
+        }
+      ]
+    },
+    {
+      "key": "Science",
+      "group": 2,
+      "title": "Terminal-Bench-Science 0.1",
+      "note": [
+        "mini-swe-agent · 科学计算首次通过率。",
+        "mini-swe-agent · Scientific computation pass@1."
+      ],
+      "route": "57",
+      "unit": "%",
+      "source": "https://artificialanalysis.ai/evaluations/terminal-bench-science",
+      "scenarios": false,
+      "values": [
+        {
+          "pair": "Luna/M",
+          "score": 1.42857142857143,
+          "cost": 0.14474355924279256
+        },
+        {
+          "pair": "Luna/H",
+          "score": 2.85714285714286,
+          "cost": 0.2954554477421711
+        },
+        {
+          "pair": "Luna/X",
+          "score": 5.23809523809524,
+          "cost": 0.48956844299492475
+        },
+        {
+          "pair": "Terra/M",
+          "score": 24.7619047619048,
+          "cost": 0.3783359665846979
+        },
+        {
+          "pair": "Terra/H",
+          "score": 33.3333333333333,
+          "cost": 0.6151487093281068
+        },
+        {
+          "pair": "Terra/X",
+          "score": 41.9047619047619,
+          "cost": 1.040012694284339
+        },
+        {
+          "pair": "Terra/Max",
+          "score": 57.619047619047606,
+          "cost": 2.8695334432059747
+        },
+        {
+          "pair": "Sol/M",
+          "score": 60.476190476190496,
+          "cost": 1.0300012942650167
+        },
+        {
+          "pair": "Sol/H",
+          "score": 67.6190476190476,
+          "cost": 1.4782674241226306
+        },
+        {
+          "pair": "Sol/X",
+          "score": 66.6666666666667,
+          "cost": 1.4876585212598836
+        },
+        {
+          "pair": "Sol/Max",
+          "score": 67.6190476190476,
+          "cost": 2.4532817648364063
+        },
+        {
+          "pair": "Astra/M",
+          "score": 73.3333333333333,
+          "cost": 2.398247627500384
+        },
+        {
+          "pair": "Astra/H",
+          "score": 78.0952380952381,
+          "cost": 3.863027557505072
+        },
+        {
+          "pair": "Astra/X",
+          "score": 79.047619047619,
+          "cost": 5.165593463489372
+        },
+        {
+          "pair": "Astra/Max",
+          "score": 82.85714285714289,
+          "cost": 12.826119921688177
+        }
+      ]
+    },
+    {
+      "key": "Crit",
+      "group": 2,
+      "title": "CritPt v2",
+      "note": [
+        "研究物理首次通过率，只验最终答案。",
+        "Research physics pass@1. Only the final answer is graded."
+      ],
+      "route": "35",
+      "unit": "%",
+      "source": "https://artificialanalysis.ai/evaluations/critpt-v2",
+      "scenarios": false,
+      "values": [
+        {
+          "pair": "Luna/M",
+          "score": 47.142857142857096,
+          "cost": 0.00518586029537853
+        },
+        {
+          "pair": "Luna/H",
+          "score": 53.4285714285714,
+          "cost": 0.008427312124045613
+        },
+        {
+          "pair": "Luna/X",
+          "score": 59.142857142857096,
+          "cost": 0.011108869344302144
+        },
+        {
+          "pair": "Terra/M",
+          "score": 74.5714285714286,
+          "cost": 0.03457739412894485
+        },
+        {
+          "pair": "Terra/H",
+          "score": 76.8571428571429,
+          "cost": 0.05792549476319764
+        },
+        {
+          "pair": "Terra/X",
+          "score": 77.1428571428571,
+          "cost": 0.09789127307905889
+        },
+        {
+          "pair": "Terra/Max",
+          "score": 81.42857142857139,
+          "cost": 0.20813318355268673
+        },
+        {
+          "pair": "Sol/M",
+          "score": 78.2857142857143,
+          "cost": 0.06611695603904738
+        },
+        {
+          "pair": "Sol/H",
+          "score": 77.71428571428571,
+          "cost": 0.11043056525839896
+        },
+        {
+          "pair": "Sol/X",
+          "score": 78.2857142857143,
+          "cost": 0.15280705932442518
+        },
+        {
+          "pair": "Sol/Max",
+          "score": 78.5714285714286,
+          "cost": 0.24086103047780694
+        },
+        {
+          "pair": "Astra/M",
+          "score": 79.71428571428571,
+          "cost": 0.15878769819673125
+        },
+        {
+          "pair": "Astra/H",
+          "score": 83.1428571428571,
+          "cost": 0.31081151229382525
+        },
+        {
+          "pair": "Astra/X",
+          "score": 83.4285714285714,
+          "cost": 0.4622250752498417
+        },
+        {
+          "pair": "Astra/Max",
+          "score": 84.0,
+          "cost": 0.8567832473276977
+        }
+      ]
+    },
+    {
+      "key": "Harvey",
+      "group": 2,
+      "title": "Harvey LAB-AA 1.1",
+      "note": [
+        "同时检查争点覆盖和记录准确性的全通过率。",
+        "All-pass rate with a material record-error check."
+      ],
+      "route": "30",
+      "unit": "%",
+      "source": "https://artificialanalysis.ai/evaluations/harvey-lab-aa",
+      "scenarios": false,
+      "values": [
+        {
+          "pair": "Sol/M",
+          "score": 5.0,
+          "cost": 0.7134679025076991
+        },
+        {
+          "pair": "Sol/H",
+          "score": 5.833333333333333,
+          "cost": 1.0301585606637933
+        },
+        {
+          "pair": "Sol/X",
+          "score": 6.111111111111111,
+          "cost": 1.2253130314630631
+        },
+        {
+          "pair": "Sol/Max",
+          "score": 11.11111111111111,
+          "cost": 1.9184484550167669
+        },
+        {
+          "pair": "Astra/Max",
+          "score": 17.5,
+          "cost": 14.241103427950389
+        }
+      ]
+    },
+    {
+      "key": "HLAB",
+      "group": 2,
+      "title": "Vals · HLAB 1.1",
+      "note": [
+        "Vals 的独立法律任务评分，和 AA 分开比较。",
+        "Separate Vals legal evaluation. Compare only within this run."
+      ],
+      "route": "30",
+      "unit": "%",
+      "source": "https://www.vals.ai/benchmarks/hlab",
+      "scenarios": false,
+      "values": [
+        {
+          "pair": "Terra/Max",
+          "score": 1.667,
+          "cost": 1.477673,
+          "minutes": 13.69175
+        },
+        {
+          "pair": "Sol/Max",
+          "score": 12.083,
+          "cost": 2.246196,
+          "minutes": 26.9926
+        },
+        {
+          "pair": "Astra/M",
+          "score": 5.0,
+          "cost": 2.748151,
+          "minutes": 11.43175
+        },
+        {
+          "pair": "Astra/H",
+          "score": 7.5,
+          "cost": 4.560633,
+          "minutes": 17.06452
+        },
+        {
+          "pair": "Astra/X",
+          "score": 8.75,
+          "cost": 5.638505,
+          "minutes": 22.11183
+        },
+        {
+          "pair": "Astra/Max",
+          "score": 17.083,
+          "cost": 14.493591,
+          "minutes": 48.000750000000004
+        }
+      ]
+    },
+    {
+      "key": "Strategy",
+      "group": 3,
+      "title": "Strategy & Operations",
+      "note": [
+        "战略与运营",
+        "Strategy & operations"
+      ],
+      "route": null,
+      "unit": "pt",
+      "source": "https://artificialanalysis.ai/indexes/strategy-and-ops",
+      "scenarios": false,
+      "values": [
+        {
+          "pair": "Astra/H",
+          "score": 61.7201540223898,
+          "cost": 1.5137032071897818
+        },
+        {
+          "pair": "Astra/M",
+          "score": 58.0406961953704,
+          "cost": 0.7332397479460004
+        },
+        {
+          "pair": "Astra/Max",
+          "score": 63.4156621911528,
+          "cost": 4.898356142016167
+        },
+        {
+          "pair": "Astra/X",
+          "score": 62.5703916487554,
+          "cost": 2.1704638517961095
+        },
+        {
+          "pair": "Luna/H",
+          "score": 37.7884911868679,
+          "cost": 0.027506481051998426
+        },
+        {
+          "pair": "Luna/M",
+          "score": 33.7579007952605,
+          "cost": 0.017177027066103738
+        },
+        {
+          "pair": "Luna/X",
+          "score": 39.3931007927836,
+          "cost": 0.034679464694897064
+        },
+        {
+          "pair": "Sol/H",
+          "score": 57.9550818366234,
+          "cost": 0.3301477364459228
+        },
+        {
+          "pair": "Sol/M",
+          "score": 56.3279187875219,
+          "cost": 0.23777944344823285
+        },
+        {
+          "pair": "Sol/Max",
+          "score": 59.4019797848511,
+          "cost": 0.6000701576033409
+        },
+        {
+          "pair": "Sol/X",
+          "score": 57.8705130482227,
+          "cost": 0.40936551388217185
+        },
+        {
+          "pair": "Terra/H",
+          "score": 47.4487526644231,
+          "cost": 0.12997079713920429
+        },
+        {
+          "pair": "Terra/M",
+          "score": 45.4493471931894,
+          "cost": 0.09742600559375594
+        },
+        {
+          "pair": "Terra/Max",
+          "score": 50.0150723234021,
+          "cost": 0.33169603169103706
+        },
+        {
+          "pair": "Terra/X",
+          "score": 48.6588482534288,
+          "cost": 0.17790833044104437
+        }
+      ]
+    },
+    {
+      "key": "Engineering",
+      "group": 3,
+      "title": "Engineering",
+      "note": [
+        "工程",
+        "Engineering"
+      ],
+      "route": null,
+      "unit": "pt",
+      "source": "https://artificialanalysis.ai/indexes/engineering",
+      "scenarios": false,
+      "values": [
+        {
+          "pair": "Astra/H",
+          "score": 64.8616052489178,
+          "cost": 1.412093222674644
+        },
+        {
+          "pair": "Astra/M",
+          "score": 59.6693795454545,
+          "cost": 0.6785533414805217
+        },
+        {
+          "pair": "Astra/Max",
+          "score": 68.2962351190476,
+          "cost": 4.721168610003574
+        },
+        {
+          "pair": "Astra/X",
+          "score": 65.8301183441558,
+          "cost": 2.0299762853335688
+        },
+        {
+          "pair": "Luna/H",
+          "score": 27.2949658008658,
+          "cost": 0.05754159845785282
+        },
+        {
+          "pair": "Luna/M",
+          "score": 24.9270749458874,
+          "cost": 0.030529725273224548
+        },
+        {
+          "pair": "Luna/X",
+          "score": 28.9893617965368,
+          "cost": 0.09266394914911746
+        },
+        {
+          "pair": "Sol/H",
+          "score": 58.6676577922078,
+          "cost": 0.39882234768095587
+        },
+        {
+          "pair": "Sol/M",
+          "score": 56.0195319264069,
+          "cost": 0.2797573512240263
+        },
+        {
+          "pair": "Sol/Max",
+          "score": 61.164913474026,
+          "cost": 0.7515057008537384
+        },
+        {
+          "pair": "Sol/X",
+          "score": 59.8421556818182,
+          "cost": 0.4708804608048927
+        },
+        {
+          "pair": "Terra/H",
+          "score": 46.5004481060606,
+          "cost": 0.17649657692222245
+        },
+        {
+          "pair": "Terra/M",
+          "score": 42.5741491883117,
+          "cost": 0.11170580612805435
+        },
+        {
+          "pair": "Terra/Max",
+          "score": 54.7933615800866,
+          "cost": 0.6835641948252393
+        },
+        {
+          "pair": "Terra/X",
+          "score": 49.4166886904762,
+          "cost": 0.27931641388175393
+        }
+      ]
+    },
+    {
+      "key": "FinanceIndex",
+      "group": 3,
+      "title": "Finance & Accounting",
+      "note": [
+        "金融与会计",
+        "Finance & accounting"
+      ],
+      "route": null,
+      "unit": "pt",
+      "source": "https://artificialanalysis.ai/indexes/finance-and-accounting",
+      "scenarios": false,
+      "values": [
+        {
+          "pair": "Astra/H",
+          "score": 59.6034194909802,
+          "cost": 1.3437713592553433
+        },
+        {
+          "pair": "Astra/M",
+          "score": 54.8024962518168,
+          "cost": 0.5903472289060346
+        },
+        {
+          "pair": "Astra/Max",
+          "score": 60.7402726520747,
+          "cost": 4.700443428534047
+        },
+        {
+          "pair": "Astra/X",
+          "score": 60.2099826818809,
+          "cost": 1.9773880105607051
+        },
+        {
+          "pair": "Luna/H",
+          "score": 29.2597336990213,
+          "cost": 0.022920180113545442
+        },
+        {
+          "pair": "Luna/M",
+          "score": 26.28493125715,
+          "cost": 0.013328942306756943
+        },
+        {
+          "pair": "Luna/X",
+          "score": 30.5505719071355,
+          "cost": 0.029872995599720814
+        },
+        {
+          "pair": "Sol/H",
+          "score": 54.8045133818589,
+          "cost": 0.2848617339446186
+        },
+        {
+          "pair": "Sol/M",
+          "score": 51.5655753831382,
+          "cost": 0.19580530846179023
+        },
+        {
+          "pair": "Sol/Max",
+          "score": 57.2061223535043,
+          "cost": 0.5600170954025689
+        },
+        {
+          "pair": "Sol/X",
+          "score": 55.4500514500154,
+          "cost": 0.3634138156982211
+        },
+        {
+          "pair": "Terra/H",
+          "score": 44.2078975186639,
+          "cost": 0.10596318485512
+        },
+        {
+          "pair": "Terra/M",
+          "score": 42.4945442070845,
+          "cost": 0.07501454976334786
+        },
+        {
+          "pair": "Terra/Max",
+          "score": 48.9942076168811,
+          "cost": 0.3116017009992435
+        },
+        {
+          "pair": "Terra/X",
+          "score": 47.6360436870371,
+          "cost": 0.15299121098266855
+        }
+      ]
+    },
+    {
+      "key": "Economics",
+      "group": 3,
+      "title": "Economics",
+      "note": [
+        "经济学",
+        "Economics"
+      ],
+      "route": null,
+      "unit": "pt",
+      "source": "https://artificialanalysis.ai/indexes/economics",
+      "scenarios": false,
+      "values": [
+        {
+          "pair": "Astra/H",
+          "score": 59.39,
+          "cost": 1.4187868225349014
+        },
+        {
+          "pair": "Astra/M",
+          "score": 54.0115166666667,
+          "cost": 0.6741059578767149
+        },
+        {
+          "pair": "Astra/Max",
+          "score": 62.1141666666667,
+          "cost": 4.776458989327867
+        },
+        {
+          "pair": "Astra/X",
+          "score": 60.8188,
+          "cost": 2.048331612519877
+        },
+        {
+          "pair": "Luna/H",
+          "score": 29.0440333333333,
+          "cost": 0.023969534533497587
+        },
+        {
+          "pair": "Luna/M",
+          "score": 26.6959166666667,
+          "cost": 0.014471714531684892
+        },
+        {
+          "pair": "Luna/X",
+          "score": 31.1937333333333,
+          "cost": 0.031093640009650314
+        },
+        {
+          "pair": "Sol/H",
+          "score": 54.6573166666667,
+          "cost": 0.30162297889076356
+        },
+        {
+          "pair": "Sol/M",
+          "score": 51.0954166666667,
+          "cost": 0.2129119132138798
+        },
+        {
+          "pair": "Sol/Max",
+          "score": 57.3505666666667,
+          "cost": 0.5821942606689269
+        },
+        {
+          "pair": "Sol/X",
+          "score": 55.4372166666667,
+          "cost": 0.38119020437130746
+        },
+        {
+          "pair": "Terra/H",
+          "score": 43.11615,
+          "cost": 0.11379383656148628
+        },
+        {
+          "pair": "Terra/M",
+          "score": 40.7578,
+          "cost": 0.0828522377178513
+        },
+        {
+          "pair": "Terra/Max",
+          "score": 48.4951333333333,
+          "cost": 0.3269900344891928
+        },
+        {
+          "pair": "Terra/X",
+          "score": 45.9988,
+          "cost": 0.16179494795265156
+        }
+      ]
+    },
+    {
+      "key": "Legal",
+      "group": 3,
+      "title": "Legal",
+      "note": [
+        "法律",
+        "Legal"
+      ],
+      "route": null,
+      "unit": "pt",
+      "source": "https://artificialanalysis.ai/indexes/legal",
+      "scenarios": false,
+      "values": [
+        {
+          "pair": "Astra/H",
+          "score": 56.8610646219692,
+          "cost": 1.1814571470059723
+        },
+        {
+          "pair": "Astra/M",
+          "score": 53.2669282315397,
+          "cost": 0.555199868278589
+        },
+        {
+          "pair": "Astra/Max",
+          "score": 58.0936156879609,
+          "cost": 4.008561087576314
+        },
+        {
+          "pair": "Astra/X",
+          "score": 57.7851216771688,
+          "cost": 1.711842912320312
+        },
+        {
+          "pair": "Luna/H",
+          "score": 26.6625113851463,
+          "cost": 0.020210519698771915
+        },
+        {
+          "pair": "Luna/M",
+          "score": 24.4588768232253,
+          "cost": 0.012194114248940104
+        },
+        {
+          "pair": "Luna/X",
+          "score": 28.3820559830065,
+          "cost": 0.02613699967641052
+        },
+        {
+          "pair": "Sol/H",
+          "score": 51.4427525828778,
+          "cost": 0.25214134615256384
+        },
+        {
+          "pair": "Sol/M",
+          "score": 48.8375306901849,
+          "cost": 0.17739641893552174
+        },
+        {
+          "pair": "Sol/Max",
+          "score": 55.0250544074692,
+          "cost": 0.4906679943075935
+        },
+        {
+          "pair": "Sol/X",
+          "score": 52.7854515121916,
+          "cost": 0.3200654901895465
+        },
+        {
+          "pair": "Terra/H",
+          "score": 42.4995079663352,
+          "cost": 0.09548275729805542
+        },
+        {
+          "pair": "Terra/M",
+          "score": 40.4989394605543,
+          "cost": 0.06946112942929103
+        },
+        {
+          "pair": "Terra/Max",
+          "score": 46.3841187912948,
+          "cost": 0.27583336479601933
+        },
+        {
+          "pair": "Terra/X",
+          "score": 43.7645095195222,
+          "cost": 0.13583186815888482
+        }
+      ]
+    },
+    {
+      "key": "Healthcare",
+      "group": 3,
+      "title": "Healthcare & Medical",
+      "note": [
+        "医疗健康",
+        "Healthcare & medical"
+      ],
+      "route": null,
+      "unit": "pt",
+      "source": "https://artificialanalysis.ai/indexes/healthcare-and-medical",
+      "scenarios": false,
+      "values": [
+        {
+          "pair": "Luna/H",
+          "score": 29.2476999706794,
+          "cost": 0.019891333827153107
+        },
+        {
+          "pair": "Luna/M",
+          "score": 27.4040799646255,
+          "cost": 0.01170781985567882
+        },
+        {
+          "pair": "Luna/X",
+          "score": 30.4893770348528,
+          "cost": 0.025745818501481013
+        },
+        {
+          "pair": "Sol/H",
+          "score": 51.2202794274198,
+          "cost": 0.2488123803730855
+        },
+        {
+          "pair": "Sol/M",
+          "score": 48.0420828112955,
+          "cost": 0.17322245985009876
+        },
+        {
+          "pair": "Sol/Max",
+          "score": 53.2867243277634,
+          "cost": 0.48165155920790226
+        },
+        {
+          "pair": "Sol/X",
+          "score": 52.1402662728141,
+          "cost": 0.3155878236831268
+        },
+        {
+          "pair": "Terra/Max",
+          "score": 44.7227955763038,
+          "cost": 0.26886038727273676
+        }
+      ]
+    }
+  ]
+}

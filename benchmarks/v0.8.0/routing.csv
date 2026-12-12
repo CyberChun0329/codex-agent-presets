@@ -1,0 +1,51 @@
+id,parent,conditional,task_en,task_zh,acceptance_en,acceptance_zh,economy,balance,quality,extra-quality
+01,,False,Assignment,任务入口,Route the deliverable by its acceptance test. Stop at the current branch when uncertain.,按子任务交付物和验收条件选择。信息不足时停在现在的分支。,Sol/M,Sol/M,Sol/H,Astra/H
+02,01,False,Prescribed work,固定执行,Follow a fixed procedure with fixed checks. Route live state changes to operations.,做法和检查均已确定，核对即可交付。若真实状态或权限决定结果，走操作。,Terra/M,Terra/M,Terra/H,Terra/H
+03,02,False,Literal operations,逐项读写,"Read, copy, count or replace exact values.",逐字读取、复制、计数或替换原值。,Luna/M,Luna/H,Luna/H,Luna/H
+05,03,True,Image-only values,图像读值,"Check labels, positions or relationships only visible in an image. Interpretation belongs with evidence.",仅在图中可辨认的标签、位置和关系。解释含义属于证据判断。,Terra/M,Terra/H,Terra/H,Terra/H
+06,02,False,Field mapping,按规则整理,"Map or merge under complete field rules, checking omissions and duplicates.",按完整字段规则映射或合并，检查遗漏和重复。,Luna/H,Luna/H,Luna/H,Luna/H
+07,02,False,Bounded search,按条件收集,Find sources within a fixed scope using explicit selection criteria.,在指定范围按给定条件找齐资料。,Terra/M,Terra/M,Terra/H,Terra/H
+09,01,False,Evidence & explanation,证据与解释,Answer an existing question and report evidence gaps or conflicts.,回答现有问题，报告证据缺口和冲突。,Sol/M,Sol/M,Sol/H,Astra/H
+10,09,False,Source coverage,来源评估,"Judge authority, coverage and conflicting sources.",交付足以覆盖问题的可靠来源。,Sol/M,Sol/M,Sol/H,Astra/H
+11,09,False,Facts & causes,事实与经过,Explain what happened or how an existing behavior arises.,说明发生了什么，或者现有行为如何产生。,Sol/M,Sol/M,Sol/H,Astra/H
+12,11,False,Document synthesis,材料综合,Combine facts directly stated in the supplied materials.,只整合材料已明说的事实。,Terra/M,Sol/M,Sol/M,Sol/M
+13,11,False,Single-path trace,单路追因,Explain the result through one verifiable causal or execution path.,一条可复查的执行或因果路径足以解释结果。,Terra/H,Terra/H,Terra/H,Terra/H
+14,11,False,Reconstruction,事实或路径重建,Resolve conflicting records or interacting paths. Check evidence and completeness.,消解记录冲突，重建缺失的联系，逐项核实依据。,Terra/Max,Sol/X,Sol/Max,Astra/Max
+14c,14,True,Repository-only Q&A,只读仓库问答,Explain interacting paths using repository evidence alone. Stay at reconstruction if live records are needed.,多条路径相互影响，且仅凭仓库即可作答。需要现场证据则回到重建。,Terra/Max,Sol/X,Terra/Max,Astra/Max
+18,09,False,Reference review,对照已定参照,Judge how a result differs from an accepted reference. Purely mechanical comparisons use fixed steps.,要判断成品是否符合参照。机械比对走固定执行。,Terra/H,Terra/H,Terra/H,Terra/H
+21,09,False,Evidence assessment,证据判断,Assess what the evidence supports.,判断证据能支持哪些结论。,Sol/M,Sol/M,Sol/H,Astra/H
+22,21,False,Reconciliation,数量核对,"Reconcile units, definitions, periods and exceptions with a reproducible calculation.",说明单位、口径、期间、例外和复算方法。,Sol/M,Sol/M,Sol/H,Astra/H
+26,21,False,Claim assessment,判断主张,"Check support, counterevidence and scope. Distinguish observations from inferences.",检查支持、反证与适用范围，区分观察和推断。,Sol/M,Sol/M,Sol/H,Astra/H
+27,09,False,Established rules,解释或适用规则,"Check existing provisions, exceptions and material facts.",核对现有条款、例外和决定性事实。,Sol/M,Sol/M,Sol/H,Astra/H
+28,27,False,Interpretation,解释范围,Explain a rule and its scope.,说明一般规则的含义与边界。,Sol/M,Sol/M,Sol/H,Astra/H
+29,27,False,Rule application,适用到具体事项,Apply rules and exceptions to relevant facts.,把决定性事实对应到规则及例外。,Sol/M,Sol/M,Sol/H,Astra/H
+30,29,True,Coverage & record fidelity,争点与记录双重验收,"Use when interacting facts, rules and exceptions require both comprehensive coverage and record fidelity.",仅当事实、规则与例外相互制约，且覆盖和事实准确均决定验收。,Sol/H,Sol/Max,Sol/Max,Astra/H
+31,09,False,Answer-only problems,独立求解,"Solve independently, graded only on the final answer. Proofs use the reasoning branch.",只按最终答案验收。若需要证明，走论证。,Sol/M,Sol/M,Astra/H,Astra/Max
+33,31,True,Offline research mathematics,离线研究数学,Comparable offline tools and final-answer grading. The top-tier exception requires a task that already warrants Max.,工具相当且只验答案。最高档仅在任务本身需要 Max 时切换。,Sol/M,Sol/M,Astra/H,Sol/Max
+35,31,True,Tool-assisted research physics,工具辅助研究物理,Comparable offline tools with only the final result graded.,可比离线工具，只验最终结果。,Sol/M,Sol/M,Astra/H,Astra/H
+37,01,False,Delivery & operations,成品与操作,Deliver a working result or the requested end state. Verify it in use.,交回可用成果或达到目标状态，按实际结果复验。,Terra/M,Sol/H,Sol/X,Astra/X
+38,37,False,Writing & editing,文字表达,Draft or revise settled claims. Preserve meaning and tone.,主张已定，改善措辞和结构，保留原意。,Terra/H,Terra/H,Terra/H,Terra/H
+39,37,False,Software behavior,软件功能,Implement and test real behavior. Review-only prototypes belong with design.,实现真实功能并验证运行。仅供评审的原型归设计。,Terra/M,Terra/H,Terra/H,Terra/H
+40,39,False,Component work,组件交付,"Test the contract, reproduce the defect or check preserved behavior.",按契约验证新功能、复现并修复故障、检查重构前后行为。,Terra/M,Terra/H,Terra/H,Terra/H
+44,39,False,Integration,跨组件集成,"One owner verifies the complete path, coordinates interface fixes and reruns it.",一名负责人验证整条实际路径，协调修复并复跑。,Terra/H,Sol/M,Sol/Max,Astra/H
+44m,44,True,Equivalent code migration,跨语言等价迁移,Only if equivalent behavior is required and time permits a longer run. Otherwise use integration.,仅在允许额外等待时使用。时间紧或未知则保留集成默认。,Terra/H,Sol/M,Sol/Max,Sol/Max
+71,39,True,Interactive 3D,交互三维体验,The browser scene or interaction is the deliverable. Check flows beyond the scene for full apps.,浏览器三维场景本身决定验收。整应用还要检查场景外流程。,Sol/Max,Sol/Max,Sol/Max,Sol/Max
+73,71,True,Single-scene fidelity,单场景保真,"One specific brief, with visual fidelity and interaction polish both graded.",有具体样稿，视觉还原和操作手感共同决定验收。,Sol/Max,Sol/Max,Astra/Max,Astra/Max
+47,37,False,Operation & recovery,实际操作与恢复,Explore as needed and read back the final state. Retain one owner through verification.,根据反馈探索路径并回读终态。同一负责人跟进到验收。,Terra/M,Sol/H,Sol/X,Astra/X
+48,47,True,Constrained workflows,状态与权限约束,Established steps with permissions or required state transitions.,已知步骤，权限或必经状态顺序决定成败。,Terra/M,Sol/M,Sol/H,Astra/Max
+56,47,True,Terminal recovery,终端环境恢复,"Restore a failed environment from the terminal, then rerun the failing check.",终端主导的失效环境恢复，修复后复跑原失败检查。,Terra/H,Astra/M,Astra/M,Astra/H
+56o,47,True,Other recovery,其他环境恢复,Restore a non-terminal environment and repeat the original check.,非终端主导，仍需恢复并复验。,Terra/H,Sol/H,Sol/H,Astra/X
+52,37,False,Editable models,可调依赖模型,"Reopen the native file, vary inputs and check formula or geometry dependencies.",改变输入后，复查原生文件中公式、几何或装配依赖。,Terra/M,Sol/H,Sol/X,Astra/X
+55,52,True,Parametric geometry,迭代几何约束,Iterate on parameters and validate native geometry constraints.,迭代修改参数化模型，在原生工具中检查约束。,Terra/M,Sol/X,Sol/Max,Astra/X
+57,37,False,Scientific computing,科学计算,Use a settled method and verify reproducibility and relevant uncertainty.,方法已定，保留可复算输入、方法、结果和不确定性。,Sol/M,Sol/M,Sol/H,Astra/X
+58,57,True,Error bounds & stability,误差与稳定性,Use only when error bounds or stability determine acceptance.,仅当误差界或稳定性决定验收。常规收敛检查留在上级。,Sol/M,Sol/H,Sol/H,Astra/X
+60,01,False,Design & reasoning,方案与论证,"Develop a new proposal, original design or argument for review.",提出需独立评审的新方案、设计或证明。,Sol/H,Sol/H,Astra/H,Astra/H
+61,60,False,Rules & methods,规则或方法,Define how a system should behave or how to gather evidence.,明确行为规范或如何获得证据。,Sol/H,Sol/H,Astra/H,Astra/H
+62,61,False,Rules & contracts,规则与契约,Exercise proposed contracts on typical cases and exceptions.,用目标案例检验边界与例外。,Sol/H,Sol/H,Astra/H,Astra/H
+63,61,False,Research design,研究方法,"Design hypotheses, methods and observables together.",共同设计假设、方法与观测量。,Sol/X,Sol/X,Astra/X,Astra/Max
+64,60,False,Proof & derivation,论证,"Verify the argument, derivation or counterexample.",验证完整推导、证明或反例。,Sol/X,Sol/Max,Astra/Max,Astra/Max
+65,64,False,Stepwise argument,逐步论证,Check each step against the assumptions and target claim.,逐步检查前提、推导和原命题。,Sol/X,Sol/Max,Astra/Max,Astra/Max
+66,64,False,Formal proof,形式化论证,Use the required proof checker and verify the original statement.,使用指定检查器，核对目标和假设未被改写。,Sol/X,Sol/Max,Astra/Max,Astra/Max
+68,60,False,Visual & interaction design,视觉与交互方案,"Design an original experience, including clickable review prototypes.",验收原创方案。可点击的评审原型仍属于设计。,Sol/H,Sol/H,Astra/H,Astra/H
+69,68,False,Visual communication,静态表达,Check hierarchy and comprehension for the audience.,指定受众能否读懂含义与层次。,Sol/H,Sol/H,Astra/H,Astra/H
+70,68,False,Interaction planning,交互方案,"Define states, actions and feedback. Running behavior belongs with software.",设计关键状态、操作和反馈。真实功能交给软件负责人。,Sol/H,Sol/H,Sol/X,Astra/H

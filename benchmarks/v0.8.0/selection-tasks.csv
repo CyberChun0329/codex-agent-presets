@@ -1,0 +1,53 @@
+id,parent,name,main,checks,scope
+01,,交付物待定,,Intelligence,无已知任务构成
+02,01,固定执行,,Auto,未测完全给定的步骤
+03,02,逐项读写,,,机械抽取与核对
+06,02,按完整规则整理,,,逐字段映射
+07,02,按条件收集,,Research,没有固定条件查全实测
+09,01,证据与解释,,Knowledge GDP,不把知识与文档的混合比例设成常数
+10,09,来源评估,Research,Knowledge,法律检索只能近似，不直接测来源清单
+11,09,事实与经过,,GDP QA,不混合材料与代码
+12,11,材料综合,GDP LCR,MLCR,给定材料的问答，答案完整度不等于摘要质量
+13,11,单路追因,QA,Coding,仓库问答没有区分路径数量和纯日志
+14,11,事实或路径重建,MLCR,GDP QA,记录重建要求准确与完整，代码交互另看原生问答
+18,09,对照已定参照,SAGE,Rubric,既定准则审阅仅覆盖特定学科
+21,09,证据判断,,Analysis Knowledge,不假定固定数量与定性比重
+22,21,数量核对,Analyst,FinanceIndex,多表多次全对，需核对判分与费用分母
+26,21,判断主张,Knowledge Analysis,MMMU Vials,事实克制与分析质量只覆盖部分能力
+27,09,解释或适用规则,,Legal,行业权重不能代表通用规则
+28,27,解释范围,Research Tax,Legal,两项均属特定行业，未分离规则解释
+29,27,适用到具体事项,Tax,Harvey HLAB,具体规则应用，完整案卷另验
+31,09,独立求解,HLE Crit,Finance Math CritHard,只验答案，分别核对工具与学科
+37,01,成品或状态,,Briefcase GDPval,没有固定工具和成品混合比例
+38,37,文字表达,Presentation,GDP,办公呈现与文档问答均未测同文保真改写
+39,37,软件功能,FC,Stirrup Patch,原生仓库修改
+40,39,组件交付,FC,SciCode Patch,未单列局部变更，通用开发分不能覆盖简单组件
+44,39,跨组件集成,FC,Migration Vibe,按完整改动质量验收，未单列联调
+47,37,实际操作与恢复,Auto Life,Ops Calendar Terminal,跨环境对照只作参考，严格终态和探索条件分开核验
+52,37,保留可调依赖关系的模型,EMB CAD,Rubric,工作簿和几何分别复核，不以办公综合榜推定依赖保持
+57,37,科学计算,Science,SciCode ScienceVals,按既定方法计算和复验，附带误差条件另查
+60,01,方案与论证,,Analysis Physics,没有通用原创评测
+61,60,规则或方法,,Mystery,没有共同验收指标
+62,61,规则与契约,,Harvey,适用规则不能证明创制能力
+63,61,研究方法,Mystery Physics,Science,设计实验与假设，多阶段研究仅部分匹配
+64,60,论证,,Autoform Physics,未知是在验纸面论证还是形式化
+65,64,逐步论证,Physics,Math,科研综合交付不等于逐步证明
+66,64,形式化论证,Autoform,Lean,只有指定证明器和高强度的观测
+68,60,视觉与交互方案,,Presentation Vibe,信息层次与状态过渡不混算
+69,68,静态表达,Presentation,Briefcase,办公成品呈现是间接证据
+70,68,交互方案,Vibe,Presentation Scene,功能得分未测方案本身
+05,03,仅凭图像读值,MMMU,Vials,综合视觉无法隔离读值
+14c,14,靠仓库解释交互路径,QA,Coding,独立子集未披露
+30,29,争点覆盖与记录忠实共同验收,Harvey,HLAB Legal,同类题两种口径分别看，不重复投票
+33,31,研究数学只验答案,Math,HLE,检查题集和离线工具
+35,31,工具物理只验答案,Crit,CritHard,困难子集不是独立重复
+36,31,估值只验答案,Finance,Analyst,既定假设
+44m,44,跨语言等价迁移,Migration,FC,仅限等价性且有实测时长
+48,47,已定流程与权限约束,Auto,Ops Calendar,严格通过含违规
+51,47,据反馈寻找路径,Life,Ops,交互探索
+56,47,恢复失效环境并复跑,Terminal,TerminalOther TerminalVals SRE TerminalOfficial,原生终端题覆盖恢复，未单列
+53,52,公式依赖复验,EMB,Rubric,工作簿正确性不能完全证明扰动后仍正确
+55,52,迭代几何约束,CAD,Engineering,原生几何
+58,57,数值误差控制结论,Science,SciCode,未单列稳定性
+39u,39,按样稿交可用前端,Vibe,FC,实际功能主导，核对视觉和功能两项
+71,39,可运行三维体验,Arena,Scene Vibe,场景保真与可操作性，未测主观设计方案
