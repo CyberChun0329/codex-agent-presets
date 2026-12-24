@@ -1,6 +1,6 @@
 # 评测数据与复算
 
-[English](README.md) · [0.8.0 选型依据](../EVIDENCE.zh-CN.md) · [行业指南](../INDUSTRY.zh-CN.md)
+[English](README.md) · [当前分工表](routing.csv) · [选型依据](../EVIDENCE.zh-CN.md) · [行业指南](../INDUSTRY.zh-CN.md)
 
 ## v0.8.0 数据表
 

@@ -2,7 +2,7 @@
 
 [English](EVIDENCE.md)
 
-0.8.0 为子代理提供 GPT-6 Luna、GPT-6.1 Terra、GPT-6.2 Sol 和 GPT-6.3 Astra，共 15 个模型与推理档位组合。M、H、X 分别为 Medium、High、Xhigh。[四档分工表](benchmarks/v0.8.0/routing.csv)列出各项任务和条件对应的默认组合，[评测数据指南](benchmarks/README.zh-CN.md)说明数据口径和离线复算方法。
+四档预设为子代理提供 GPT-6 Luna、GPT-6.1 Terra、GPT-6.2 Sol 和 GPT-6.3 Astra，共 15 个模型与推理档位组合。M、H、X 分别为 Medium、High、Xhigh。[四档分工表](benchmarks/routing.csv)列出各项任务和条件对应的默认组合，[评测数据指南](benchmarks/README.zh-CN.md)说明数据口径和离线复算方法。
 
 ## 如何选型
 
@@ -26,6 +26,7 @@ OpenAI 将 Luna 推荐给小型重复工作，也分别强调 Terra 的视觉和
 
 - **权限与状态。** 在 657 项 AutomationBench 模拟任务中，Sol/M 严格通过 272 项，每项 0.180 美元，Sol/H 通过 266 项，每项 0.209 美元。Sol/H 的违规事件共 237 起，Sol/M 为 261 起。Quality 在权限或状态顺序决定成败的既定流程中保留 Sol/H，验收时检查许可的顺序并回读终态。严格通过率已含违规判定，事件总数补充说明风险。[AutomationBench-AA](https://artificialanalysis.ai/evaluations/automationbench-aa) · [行业案例](INDUSTRY.zh-CN.md)
 - **只验最终答案的研究物理。** AA CritPt v2 允许离线运行代码，Astra/H 通过率 83.14%，每题约 0.31 美元，Astra/Max 对应 84.00% 和 0.86 美元。Quality 和 Extra Quality 在可比的只验答案任务中用 Astra/H。要求推导或证明时走论证分支，逐步复核。[CritPt v2](https://artificialanalysis.ai/evaluations/critpt-v2)
+- **证明与反例。** 只有关键步骤明确时才用 High。关键推理或构造尚未解决，或暂时无法判断时，保留证明分支的默认强度。[Autoform-Hard 的记录](benchmarks/v0.8.0/observations.csv)只比较了两款模型的 Max 档，无法判断沿用已知论证需要多高的推理强度。
 - **浏览器体验。** 原创交互方案要检查关键状态、操作与反馈。交付成品还要跑用户流程。浏览器三维体验本身决定软件验收时，四档均用 Sol/Max。已采集的 Arena 3D 结果中，Sol/Max 和 6.2 Astra/Max 的人类偏好分为 1869 和 1818。具体单场景同时验收保真度和操作手感时，Quality 和 Extra Quality 用 Astra/Max。AA-3D 的具体场景题偏向 6.2 Astra/Max，Elo 为 1318 对 1259，本代 Astra 的匹配场景数据仍缺。[Arena 3D](https://arena.ai/leaderboard/code/webdev/3d) · [AA-3D](https://artificialanalysis.ai/evaluations/aa-3d) · [历史前端数据](benchmarks/frontend.csv)
 
 ## 数字口径

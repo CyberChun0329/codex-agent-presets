@@ -1,5 +1,5 @@
 <!-- codex-delegation-presets:start -->
-<!-- Codex delegation preset: extra-quality; version: 0.8.0 -->
+<!-- Codex delegation preset: extra-quality; version: 0.8.1 -->
 
 # Codex Delegation Policy
 
@@ -72,7 +72,7 @@ Use this default for other usable results and verify them against their intended
 Use this default when the deliverable is a new proposal or argument. Keep local design choices with the owner of a working implementation when they are part of the same acceptance check.
 
 - Use the branch default to design rules, contracts or evaluation standards. Check intended cases, boundaries and exceptions. Use Astra/Max when assumptions, methods and observables must be designed together. Check that the proposed observations can test the hypotheses.
-- Use Astra/Max for a proof, derivation or counterexample. Check the premises and each step. Verify that counterexamples meet the original conditions. For formal work, require the specified checker to accept the exact target and verify that the original assumptions are preserved.
+- For proofs, derivations and counterexamples, use Astra/H only when the key steps are clear. Otherwise use Astra/Max, including when a key inference or construction is missing. Check each step against the original assumptions and claim. A counterexample must satisfy the assumptions and refute the claim. For formal work, require the specified checker to accept the exact target under the original assumptions. Running a fixed check alone is prescribed work.
 - Use Astra/H for visual design. Check that the intended audience can read the meaning and hierarchy of a static design. Use the same default for interaction design. Use Astra/X when several screens or flows must be designed and tested together. Check available actions, state changes and feedback together with the visual design. A clickable prototype for design review uses these checks. When the deliverable must implement working behavior, use the software route and keep the design requirements in its acceptance checks.
 
 <!-- codex-delegation-presets:end -->

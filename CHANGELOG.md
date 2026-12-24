@@ -1,5 +1,15 @@
 # Changelog / 版本记录
 
+## 0.8.1
+
+### English
+
+- Use lower reasoning effort for proofs, derivations and counterexamples when the key steps are known.
+
+### 简体中文
+
+- 证明、推导和反例的关键步骤已知时，降低推理强度。
+
 ## 0.8.0
 
 ### English

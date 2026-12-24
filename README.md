@@ -1,6 +1,6 @@
 # Codex Agent Presets
 
-**v0.8.0** · [简体中文](README.zh-CN.md) · [Install](#install) · [Open the console](#open-the-console) · [Update and undo](#update-and-undo) · [Changelog](CHANGELOG.md)
+**v0.8.1** · [简体中文](README.zh-CN.md) · [Install](#install) · [Open the console](#open-the-console) · [Update and undo](#update-and-undo) · [Changelog](CHANGELOG.md)
 
 Choose a primary model and delegate work in Codex with one plugin. Four presets use the same decision tree to select a subagent model and reasoning effort for each deliverable and its acceptance criteria. Set a default on this device or choose a preset for one project.
 
@@ -100,7 +100,7 @@ Luna, Terra, Sol and Astra refer to GPT-6 Luna, GPT-6.1 Terra, GPT-6.2 Sol and G
 
 ![Code migration scores, cost per task and average time](docs/images/benchmarks.en.png)
 
-[All routes](benchmarks/v0.8.0/routing.csv) · [Selection rationale](EVIDENCE.md) · [Industry benchmarks](INDUSTRY.md) · [Data and calculations](benchmarks/README.md)
+[All routes](benchmarks/routing.csv) · [Selection rationale](EVIDENCE.md) · [Industry benchmarks](INDUSTRY.md) · [Data and calculations](benchmarks/README.md)
 
 ## Update and undo
 

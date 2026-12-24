@@ -2,7 +2,7 @@
 
 [简体中文](EVIDENCE.zh-CN.md)
 
-Version 0.8.0 uses GPT-6 Luna, GPT-6.1 Terra, GPT-6.2 Sol and GPT-6.3 Astra for delegated work, with 15 model and effort combinations. M, H and X mean Medium, High and Xhigh. The [routing table](benchmarks/v0.8.0/routing.csv) gives the four preset defaults for each task and condition. The [benchmark guide](benchmarks/README.md) explains the data and offline replay.
+The four presets use GPT-6 Luna, GPT-6.1 Terra, GPT-6.2 Sol and GPT-6.3 Astra for delegated work, with 15 model and effort combinations. M, H and X mean Medium, High and Xhigh. The [routing table](benchmarks/routing.csv) gives the four preset defaults for each task and condition. The [benchmark guide](benchmarks/README.md) explains the data and offline replay.
 
 ## How a choice is made
 
@@ -26,6 +26,7 @@ The model guidance points to Luna for small, repeatable work, Terra for visual a
 
 - **Permission and state checks.** AutomationBench reports 272 strict successes out of 657 for Sol/M at $0.180 per task and 266 for Sol/H at $0.209. Sol/H has 237 violation events versus 261 for Sol/M. Quality keeps Sol/H for established workflows subject to permissions or state transitions. Check the permitted sequence and read back the final state. The violation count gives additional context to strict success, which already incorporates guardrails. [AutomationBench-AA](https://artificialanalysis.ai/evaluations/automationbench-aa) · [Industry examples](INDUSTRY.md)
 - **Answer-only research physics.** In AA CritPt v2, using offline code execution, Astra/H scores 83.14% at about $0.31 per problem and Astra/Max scores 84.00% at $0.86. Quality and Extra Quality use Astra/H for a comparable answer-only task. A requested derivation or proof uses the argument branch and checks each step. [CritPt v2](https://artificialanalysis.ai/evaluations/critpt-v2)
+- **Proofs and counterexamples.** Use High only when the key steps are clear. Otherwise keep the proof branch default, including when a key inference or construction is missing. The [Autoform-Hard observations](benchmarks/v0.8.0/observations.csv) compare two models at Max only. They do not establish how much effort a known argument needs.
 - **Browser experience.** An original interaction design is checked against its proposed states, actions and feedback. A working product also requires running the user flow. Where the browser 3D experience determines software acceptance, all four presets use Sol/Max. On the captured Arena 3D runs, Sol/Max leads 6.2 Astra/Max in human preference, 1869 to 1818. For a single scene accepted on fidelity to a specific brief and interaction polish, Quality and Extra Quality use Astra/Max. AA-3D's specific scene briefs favored 6.2 Astra/Max, 1318 to 1259 Elo. Matching 6.3 scene results remain unavailable. [Arena 3D](https://arena.ai/leaderboard/code/webdev/3d) · [AA-3D](https://artificialanalysis.ai/evaluations/aa-3d) · [Historical frontend data](benchmarks/frontend.csv)
 
 ## Reading the numbers

@@ -1,6 +1,6 @@
 # Codex Agent Presets
 
-**v0.8.0** · [English](README.md) · [安装](#安装) · [打开控制台](#打开控制台) · [更新和撤销](#更新和撤销) · [版本记录](CHANGELOG.md)
+**v0.8.1** · [English](README.md) · [安装](#安装) · [打开控制台](#打开控制台) · [更新和撤销](#更新和撤销) · [版本记录](CHANGELOG.md)
 
 用一个插件管理 Codex 的主模型和子代理分工。四档共用一棵决策树，按每项工作的交付物和验收条件选择模型与推理强度。可以给整台电脑设置默认档，也可以只为一个项目选档。
 
@@ -102,7 +102,7 @@ Luna、Terra、Sol、Astra 分别指 GPT-6、6.1、6.2、6.3 对应模型。M、
 
 ![代码迁移评测中的质量、费用和平均耗时](docs/images/benchmarks.zh-CN.png)
 
-[四档完整分工](benchmarks/v0.8.0/routing.csv) · [选型依据](EVIDENCE.zh-CN.md) · [行业评测](INDUSTRY.zh-CN.md) · [数据与复算](benchmarks/README.zh-CN.md)
+[四档完整分工](benchmarks/routing.csv) · [选型依据](EVIDENCE.zh-CN.md) · [行业评测](INDUSTRY.zh-CN.md) · [数据与复算](benchmarks/README.zh-CN.md)
 
 ## 更新和撤销
 
