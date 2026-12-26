@@ -1,5 +1,15 @@
 # Changelog / 版本记录
 
+## 0.9.0
+
+### English
+
+- Improve multi-round collaboration with direct communication, parallel fixes and follow-up checks.
+
+### 简体中文
+
+- 完善子代理多轮协作，明确直接沟通、并行修复和复验的分工。
+
 ## 0.8.1
 
 ### English

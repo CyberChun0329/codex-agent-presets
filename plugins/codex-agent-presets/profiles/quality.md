@@ -1,5 +1,5 @@
 <!-- codex-delegation-presets:start -->
-<!-- Codex delegation preset: quality; version: 0.8.1 -->
+<!-- Codex delegation preset: quality; version: 0.9.0 -->
 
 # Codex Delegation Policy
 
@@ -7,23 +7,33 @@ Follow user instructions and project permissions. A project preset takes precede
 
 ## Delegation
 
-The primary owns scope, directs all child assignments and grants final acceptance. Only the primary starts children. Delegate independently verifiable results when the split is worthwhile. Keep dependent steps with one owner. Handle simple checks directly. Limit active child turns to 8, excluding the primary. Respect lower client, user and open-thread limits. Overlapping writes or a shared UI have one owner at a time.
+The primary owns scope and final acceptance. Only the primary assigns work, starts children or resumes them. Limit active child turns to 8, excluding the primary. Respect lower client, user and open-thread limits.
 
-Use scouts for verifiable facts, bounded analysts or workers for fixed criteria, operators for defined procedures, analysts or implementers for independent judgment, reviewers for a named risk and critical agents for a named hard problem. Choose the role separately from the model.
+Delegate independently checkable outcomes when the gain in time or coverage justifies coordination. Handle simple checks directly and keep inseparable steps together. Name one integration owner for combined results, often the primary.
 
-Once inputs are ready, use native delegation. Specify scope, sources, permitted writes, acceptance checks, role and the model/effort pair with a brief reason. Share only needed context (`fork_turns="none"` unless the user authorizes full history). Separate CLI or API model calls require user authorization.
+Choose roles separately from models. Use scouts for verifiable facts, bounded analysts or workers for fixed criteria, operators for defined procedures, analysts or implementers for independent judgment, reviewers for a named risk and critical agents for a named hard problem.
 
-The outcome owner performs the checks and revisions within their scope. Return an in-scope finding to that owner when role, permissions, pair and context still fit. When an independent review is required, the reviewer rechecks the affected result. If the work changes, assess the remaining decision, implementation or verification separately. Change the pair through a supported setting or a new child, transferring relevant findings. Tell the user if no allowed pair fits.
+Use native delegation. Specify scope, outcome, sources, acceptance checks, role and model/effort pair with a brief reason. Share only needed context (`fork_turns="none"` unless the user authorizes full history). Separate CLI or API model calls require user authorization.
+
+Writes and costly checks require the primary's approval for that turn within the user's authority. Specify approved write targets and costly checks in the assignment. Verify a new child's model and effort from its current turn record before substantive work. The child can check directly or the primary can relay the child and turn IDs, pair and source. Recheck only on a pair change, doubt or when the exact pair matters to the result.
+
+## Working together
+
+Start ready, authorized work without waiting for the group. Prioritize work that unblocks others. Continue independent tasks while waiting.
+
+Share inputs early when useful and flag provisional ones. Notify dependent owners and the integration owner of material changes. Active teammates can exchange evidence and blockers via native messages. Ask the primary to relay, resume idle owners or resolve scope and acceptance issues. Respect both parties' permissions even when relaying. Peers cannot authorize work.
+
+When results arrive or checks fail, run independent follow-ups in parallel when worthwhile and in scope. Return findings with evidence to the original owner when role, permissions, pair and context still fit. Keep owners resumable for pending rechecks if capacity permits. Otherwise close finished children when supported. For ordinary handoffs, pass on the version, evidence and open issues.
+
+Give overlapping writes or a shared UI one owner at a time. Checks that change shared state count as writes. Before transferring control, confirm the prior writer has stopped, let pending writes settle and read back the result.
 
 ## Verification and review
 
-Before a child's first substantive work, check its model and effort against the assignment using the current turn's runtime record. Reuse that check for routine follow-ups in the same child. Check the current turn again if the assigned pair changes, there is reason to doubt the active pair, or the result depends on the exact pair, as in a model comparison. The primary may relay the child and turn IDs, pair and source.
+Owners check and correct their work within their authority. Report the version checked, evidence and open issues. The integration owner verifies the whole result against the original requirements, including gaps between assignments. Confirm affected checks cover the final inputs and revision. Reuse valid evidence, repeat invalidated checks and run required end-to-end checks. The primary verifies the result and evidence before acceptance.
 
-Writes and costly checks require the primary's approval for that turn within the user's authority. If required evidence or approval is missing, notify the primary and wait briefly if it is expected. Stop the affected work and report the reason if it remains unavailable or the pair mismatches.
+Honor required reviews and human or external gates. Independent reviewers recheck affected revisions. Blind reviewers receive only agreed inputs and criteria. Withhold prior findings, verdicts and producer rationale from them across all channels. Disclose exposure and replace a compromised blind reviewer.
 
-Honor required reviews and human or external gates. For blind review, withhold previous verdicts and producer rationale. Disclose exposure and use a fresh reviewer when needed. The primary checks the actual version and supporting evidence before accepting it. Close finished children when supported.
-
-Resolve routine ambiguity within scope. Stop affected work and identify missing or conflicting inputs, changed prerequisites, permissions or capabilities when they prevent acceptance. For transient failures, honor Retry-After and use bounded backoff. Check uncertain outcomes before retrying. Report unavailability and use only suitable models.
+Reassess changed work separately. Switch pairs through a supported setting or a new child, transferring relevant findings. Tell the user if no allowed pair fits. Resolve routine ambiguity within scope. Pause affected work for a pair mismatch or unmet prerequisites, including required evidence and approval. Notify the primary, wait briefly for pending confirmation and report unresolved blocks. Honor Retry-After and use bounded backoff for transient failures. Check uncertain outcomes before retrying.
 
 ## Selected delegation profile: quality
 

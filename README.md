@@ -1,6 +1,6 @@
 # Codex Agent Presets
 
-**v0.8.1** · [简体中文](README.zh-CN.md) · [Install](#install) · [Open the console](#open-the-console) · [Update and undo](#update-and-undo) · [Changelog](CHANGELOG.md)
+**v0.9.0** · [简体中文](README.zh-CN.md) · [Install](#install) · [Open the console](#open-the-console) · [Update and undo](#update-and-undo) · [Changelog](CHANGELOG.md)
 
 Choose a primary model and delegate work in Codex with one plugin. Four presets use the same decision tree to select a subagent model and reasoning effort for each deliverable and its acceptance criteria. Set a default on this device or choose a preset for one project.
 
@@ -82,6 +82,12 @@ max_concurrent_threads_per_session = 8
 - **The primary does not count toward the limit.** Codex caps open subagent threads. Each tier also caps active subagents in its instructions. With a custom limit of four, Quality can open at most four. Tasks may use fewer. See the [Codex subagent settings](https://learn.chatgpt.com/docs/agent-configuration/subagents#global-settings).
 
 The panel checks saved files. Existing chats may pick up global instructions on the next turn and keep their current primary model. Verify the active model, roles and concurrency in a new chat in the target directory. If instructions are missing, check project overrides, `AGENTS.override.md` and the project instruction size limit `project_doc_max_bytes`.
+
+## How agents work together
+
+Work can start as soon as its inputs are ready. If a check fails, the primary can ask the original owners to continue. For example, one agent can reproduce a bug on the failing revision while another prepares a fix in a separate copy. Only one agent at a time controls a shared interface or makes overlapping changes.
+
+Agents can share findings within their permissions. When a source changes, affected work is checked again. For example, a revised dataset may change both a chart and the conclusion drawn from it. One owner checks the combined result against the original request. The primary gives final approval. Blind reviewers receive only the agreed inputs and criteria.
 
 ## Explore routing and evidence
 
