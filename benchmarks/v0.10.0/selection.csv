@@ -1,0 +1,115 @@
+tier,id,panel,fit,signal,single,alternatives,decision,default
+balance,01,II,context,Sol/H,Sol/H,Luna/L | Sol/H | Sol/X,retain,Sol/M
+balance,02,Bulk,context,Luna/L,Luna/L,Luna/L,retain,Terra/M
+balance,03,Bulk,related,Luna/L,Luna/L,Luna/L,adopt,Luna/L
+balance,05,MMMU,context,Luna/L,Luna/L,Luna/L,retain,Terra/H
+balance,09,OI,context,Sol/L,Sol/L,Sol/L,retain,Sol/M
+balance,09p,Industry,review,Sol/H,Sol/H,Luna/L | Sol/H,adopt,Sol/H
+balance,12,GDP,related,Terra/M,Luna/X,Luna/X | Terra/M,adopt,Terra/M
+balance,13,QA-hot,context,Sol/M,Sol/M,Sol/M,retain,Terra/H
+balance,14,MLCR,review,Luna/Max,Luna/Max,Luna/Max,override,Sol/X
+balance,14c,QA,direct,Sol/M,Sol/M,Luna/Max | Sol/M,adopt,Sol/M
+balance,18,SAGE,context,Luna/Max,Luna/Max,Luna/Max,retain,Terra/H
+balance,30,Harvey,review,Sol/L,Sol/L,Sol/L,override,Sol/Max
+balance,31,HLE,context,Astra/H,Astra/H,Astra/H | Sol/H,retain,Sol/M
+balance,31h,HLE,related,Astra/H,Astra/H,Astra/H | Sol/H,adopt,Astra/H
+balance,33,Math,direct,Sol/Max,Sol/Max,Sol/Max,adopt,Sol/Max
+balance,35,Crit,direct,Terra/M,Terra/M,Sol/M | Terra/L | Terra/M,adopt,Terra/M
+balance,37,Life,context,Sol/H,Sol/H,Sol/H | Sol/X,retain,Sol/H
+balance,38,Rewrite,review,Sol/M,Sol/M,Sol/M,adopt,Sol/M
+balance,38e,Bulk,context,Luna/L,Luna/L,Luna/L,retain,Terra/H
+balance,38v,Tone,related,Astra/M,Astra/M,Astra/M,adopt,Astra/M
+balance,39,FC,context,Sol/X,Sol/X,Sol/M | Sol/X,retain,Terra/H
+balance,44,FC,review,Sol/X,Sol/X,Sol/M | Sol/X,adopt,Sol/X
+balance,44m,Migration,direct,Sol/Max,Sol/Max,Sol/Max,adopt,Sol/Max
+balance,71,Arena3D,related,Astra/Max,Astra/Max,Astra/Max,adopt,Astra/Max
+balance,73,3D,direct,Sol/Max,Sol/Max,Luna/Max | Sol/Max,adopt,Sol/Max
+balance,48,Auto,review,Astra/Max,Astra/Max,Astra/Max | Sol/X,override,Sol/X
+balance,56,Terminal,related,Astra/M,Astra/M,Astra/H | Astra/M,adopt,Astra/M
+balance,56o,Ops,context,Sol/X,Sol/X,Sol/Max | Sol/X,retain,Sol/H
+balance,52,EMB,context,Luna/Max,Luna/Max,Luna/Max,retain,Sol/H
+balance,55,CAD,context,Sol/X,Sol/X,Sol/Max | Sol/X,retain,Sol/X
+balance,57,Sci,context,Astra/H,Astra/H,Astra/H,retain,Sol/M
+balance,57t,Sci,related,Astra/H,Astra/H,Astra/H,adopt,Astra/H
+balance,58,Sci,context,Astra/H,Astra/H,Astra/H,retain,Sol/H
+balance,60,Analysis,context,Sol/Max,Sol/Max,Astra/Max | Astra/X | Sol/M | Sol/Max,retain,Sol/H
+balance,63,Mystery,context,Astra/Max,Astra/Max,Astra/Max | Luna/Max,retain,Sol/X
+balance,64,Autoform,review,Sol/Max,Sol/Max,Astra/Max | Sol/Max,adopt,Sol/Max
+balance,64a,Autoform,context,Sol/Max,Sol/Max,Astra/Max | Sol/Max,retain,Sol/H
+balance,70,Vibe,context,Sol/Max,Sol/Max,Sol/Max,retain,Sol/H
+quality,01,II,context,Astra/X,Astra/X,Astra/H | Astra/X,retain,Sol/H
+quality,02,Bulk,context,Luna/H,Luna/H,Luna/H | Luna/M,retain,Terra/H
+quality,03,Bulk,related,Luna/H,Luna/H,Luna/H | Luna/M,adopt,Luna/H
+quality,05,MMMU,context,Terra/L,Terra/L,Luna/L | Terra/L,retain,Terra/H
+quality,09,OI,context,Astra/L,Astra/L,Astra/L | Sol/L,retain,Sol/H
+quality,09p,Industry,review,Sol/Max,Sol/Max,Sol/H | Sol/Max | unresolved,override,Sol/X
+quality,12,GDP,related,Terra/M,Terra/M,Sol/X | Terra/M,adopt,Terra/M
+quality,13,QA-hot,context,Terra/Max,Terra/Max,Sol/M | Terra/Max,retain,Terra/H
+quality,14,MLCR,review,Sol/Max,Sol/Max,Astra/Max | Luna/Max | Sol/Max,adopt,Sol/Max
+quality,14c,QA,direct,Terra/Max,Terra/Max,Terra/Max,adopt,Terra/Max
+quality,18,SAGE,context,Luna/Max,Luna/Max,Luna/Max,retain,Terra/H
+quality,30,Harvey,review,Sol/Max,Sol/Max,Astra/Max | Sol/L | Sol/Max,adopt,Sol/Max
+quality,31,HLE,context,Astra/Max,Astra/Max,Astra/Max,retain,Astra/H
+quality,31h,HLE,related,Astra/Max,Astra/Max,Astra/Max,adopt,Astra/Max
+quality,33,Math,direct,Sol/Max,Sol/Max,Astra/Max | Sol/Max,adopt,Sol/Max
+quality,35,Crit,direct,Sol/M,Sol/M,Astra/H | Sol/M,adopt,Sol/M
+quality,37,Life,context,Sol/X,Sol/X,Sol/Max | Sol/X,retain,Sol/X
+quality,38,Rewrite,review,Sol/M,Sol/M,Sol/M,adopt,Sol/M
+quality,38e,Bulk,context,Luna/H,Luna/H,Luna/H | Luna/M,retain,Terra/H
+quality,38v,Tone,related,Astra/M,Astra/M,Astra/M,adopt,Astra/M
+quality,39,FC,context,Sol/X,Sol/X,Astra/H | Sol/X,retain,Terra/H
+quality,44,FC,review,Sol/X,Sol/X,Astra/H | Sol/X,adopt,Sol/X
+quality,44m,Migration,direct,Sol/Max,Sol/Max,Sol/Max,adopt,Sol/Max
+quality,71,Arena3D,related,Astra/Max,Astra/Max,Astra/Max,adopt,Astra/Max
+quality,73,3D,direct,Sol/Max,Sol/Max,Astra/Max | Sol/Max,adopt,Sol/Max
+quality,48,Auto,review,Astra/Max,Astra/Max,Astra/Max,override,Astra/H
+quality,56,Terminal,related,Astra/H,Astra/H,Astra/H,adopt,Astra/H
+quality,56o,Ops,context,Sol/Max,Sol/Max,Sol/Max,retain,Sol/H
+quality,52,EMB,context,Luna/Max,Luna/Max,Astra/M | Luna/Max,retain,Sol/X
+quality,55,CAD,context,Sol/Max,Sol/Max,Sol/Max,retain,Sol/Max
+quality,57,Sci,context,Astra/H,Astra/H,Astra/H | Astra/Max,retain,Sol/H
+quality,57t,Sci,related,Astra/H,Astra/H,Astra/H | Astra/Max,adopt,Astra/H
+quality,58,Sci,context,Astra/H,Astra/H,Astra/H | Astra/Max,retain,Sol/H
+quality,60,Analysis,context,Astra/Max,Astra/Max,Astra/Max | Astra/X,retain,Astra/H
+quality,63,Mystery,context,Astra/Max,Astra/Max,Astra/Max,retain,Astra/X
+quality,64,Autoform,review,Astra/Max,Astra/Max,Astra/Max,adopt,Astra/Max
+quality,64a,Autoform,context,Astra/Max,Astra/Max,Astra/Max,retain,Astra/H
+quality,70,Vibe,context,Astra/X,Astra/X,Astra/Max | Astra/X | Sol/Max,retain,Sol/X
+extra-quality,01,II,context,Astra/Max,Astra/Max,Astra/Max,retain,Astra/H
+extra-quality,02,Bulk,context,Luna/H,Luna/H,Luna/H,retain,Terra/H
+extra-quality,03,Bulk,related,Luna/H,Luna/H,Luna/H,adopt,Luna/H
+extra-quality,05,MMMU,context,Astra/X,Astra/X,Astra/X | Terra/L,retain,Terra/H
+extra-quality,09,OI,context,Astra/M,Astra/M,Astra/M,retain,Astra/H
+extra-quality,09p,Industry,review,Astra/Max,Astra/Max,Astra/Max | unresolved,override,Astra/X
+extra-quality,12,GDP,related,Sol/X,Sol/X,Sol/X,adopt,Sol/X
+extra-quality,13,QA-hot,context,Terra/Max,Terra/Max,Terra/Max,retain,Terra/H
+extra-quality,14,MLCR,review,Astra/Max,Astra/Max,Astra/Max,adopt,Astra/Max
+extra-quality,14c,QA,direct,Terra/Max,Terra/Max,Terra/Max,adopt,Terra/Max
+extra-quality,18,SAGE,context,Astra/Max,Astra/Max,Astra/Max | Luna/Max,retain,Terra/H
+extra-quality,30,Harvey,review,Astra/Max,Astra/Max,Astra/Max,override,Sol/Max
+extra-quality,31,HLE,context,Astra/Max,Astra/Max,Astra/Max,retain,Astra/Max
+extra-quality,31h,HLE,related,Astra/Max,Astra/Max,Astra/Max,adopt,Astra/Max
+extra-quality,33,Math,direct,Astra/Max,Astra/Max,Astra/Max,adopt,Astra/Max
+extra-quality,35,Crit,direct,Astra/H,Astra/H,Astra/H,adopt,Astra/H
+extra-quality,37,Life,context,Sol/Max,Sol/Max,Sol/Max,retain,Astra/X
+extra-quality,38,Rewrite,review,Astra/M,Astra/M,Astra/M,adopt,Astra/M
+extra-quality,38e,Bulk,context,Luna/H,Luna/H,Luna/H,retain,Terra/H
+extra-quality,38v,Tone,related,Astra/M,Astra/M,Astra/M | Astra/Max,adopt,Astra/M
+extra-quality,39,FC,context,Astra/H,Astra/H,Astra/H,retain,Terra/H
+extra-quality,44,FC,review,Astra/H,Astra/H,Astra/H,adopt,Astra/H
+extra-quality,44m,Migration,direct,Astra/Max,Astra/Max,Astra/Max | Sol/Max,override,Sol/Max
+extra-quality,71,Arena3D,related,Astra/Max,Astra/Max,Astra/Max,adopt,Astra/Max
+extra-quality,73,3D,direct,Astra/Max,Astra/Max,Astra/Max | Sol/Max,adopt,Astra/Max
+extra-quality,48,Auto,review,Astra/Max,Astra/Max,Astra/Max,adopt,Astra/Max
+extra-quality,56,Terminal,related,Astra/H,Astra/H,Astra/H,adopt,Astra/H
+extra-quality,56o,Ops,context,Sol/Max,Sol/Max,Sol/Max,retain,Astra/X
+extra-quality,52,EMB,context,Astra/M,Astra/M,Astra/H | Astra/M,retain,Astra/X
+extra-quality,55,CAD,context,Sol/Max,Sol/Max,Sol/Max,retain,Astra/X
+extra-quality,57,Sci,context,Astra/Max,Astra/Max,Astra/Max,retain,Astra/X
+extra-quality,57t,Sci,related,Astra/Max,Astra/Max,Astra/Max,adopt,Astra/Max
+extra-quality,58,Sci,context,Astra/Max,Astra/Max,Astra/Max,retain,Astra/X
+extra-quality,60,Analysis,context,Astra/Max,Astra/Max,Astra/Max,retain,Astra/H
+extra-quality,63,Mystery,context,Astra/Max,Astra/Max,Astra/Max,retain,Astra/Max
+extra-quality,64,Autoform,review,Astra/Max,Astra/Max,Astra/Max,adopt,Astra/Max
+extra-quality,64a,Autoform,context,Astra/Max,Astra/Max,Astra/Max,retain,Astra/H
+extra-quality,70,Vibe,context,Astra/Max,Astra/Max,Astra/Max,retain,Astra/H

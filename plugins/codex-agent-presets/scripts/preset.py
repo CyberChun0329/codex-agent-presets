@@ -13,7 +13,8 @@ import tomllib
 from pathlib import Path
 
 PLUGIN = Path(__file__).resolve().parents[1]
-TIERS = ("economy", "balance", "quality", "extra-quality")
+TIERS = ("balance", "quality", "extra-quality")
+MARKER_TIERS = (*TIERS, "economy")
 ROLES = tuple(
     "cqp_" + role
     for role in (
@@ -27,9 +28,12 @@ VERSION = (
     r"(?:0|[1-9][0-9]*)(?:\.(?:0|[1-9][0-9]*)){2}"
     r"(?:-[0-9A-Za-z-]+(?:\.[0-9A-Za-z-]+)*)?(?:\+[0-9A-Za-z-]+(?:\.[0-9A-Za-z-]+)*)?"
 )
-MARKER = re.compile(rf"<!-- Codex delegation preset: ({'|'.join(TIERS)}); version: ({VERSION}) -->")
+MARKER = re.compile(rf"<!-- Codex delegation preset: ({'|'.join(MARKER_TIERS)}); version: ({VERSION}) -->")
 LIMIT = "max_concurrent_threads_per_session"
-LIMITS = (LIMIT, "max_threads")
+DEFAULT_LIMIT = 16
+PUBLIC_LIMIT = ("agents", LIMIT)
+LEGACY_LIMIT = ("agents", "max_threads")
+V2_LIMIT = ("features", "multi_agent_v2", LIMIT)
 MODEL_LINE = re.compile(
     r"""(?m)^[ \t]*(?:model|"model"|'model')[ \t]*=[ \t]*"""
     r"""("{3}[^"\r\n]*"{3}|'{3}[^'\r\n]*'{3}|"(?:\\[^\r\n]|[^"\\\r\n])*"|'[^'\r\n]*')(?=[ \t]*(?:#[^\r\n]*)?\r?$)"""
@@ -111,6 +115,8 @@ def packaged_role(text, path, name):
 
 
 def payload(tier):
+    if tier not in TIERS:
+        raise PresetError("Choose Balance, Quality or Extra Quality")
     path = PLUGIN / "profiles" / f"{tier}.md"
     content = read(path)[0] or ""
     marked = marked_block(content, path)
@@ -120,14 +126,13 @@ def payload(tier):
     except (ValueError, AttributeError):
         raise PresetError(f"Invalid plugin manifest at {manifest_path}") from None
     model = re.findall(r"(?m)^Default primary model: `(gpt-[0-9]+(?:\.[0-9]+)?-[a-z]+)`\.", content)
-    limit = re.findall(r"Limit active child turns to ([1-9][0-9]*)\b", content)
-    if marked != (0, len(content), (tier, version)) or len(model) != 1 or len(limit) != 1:
+    if marked != (0, len(content), (tier, version)) or len(model) != 1:
         raise PresetError(f"Invalid or mismatched profile at {path}")
     roles = {}
     for name in ROLES:
         role = PLUGIN / "agents" / f"{name}.toml"
         roles[name] = packaged_role(read(role)[0], role, name)
-    return content, version, model[0], int(limit[0]), roles
+    return content, version, model[0], roles
 
 
 def new_line(text):
@@ -237,33 +242,34 @@ def setting_token(text, path, key):
     return (start, end), text[start:end], settings
 
 
-def set_setting(text, path, key, value, force=False):
+def set_setting(text, path, key, value):
     span, before, settings = setting_token(text, path, key)
     if span is None:
         return add_setting(text, path, key, value)
     token = str(value).lower() if isinstance(value, bool) else str(value)
-    if settings["agents"][key] == value and not force:
+    if settings["agents"][key] == value:
         return text, None
     start, end = span
     result = choose_patch(text, {**settings, "agents": {**settings["agents"], key: value}}, [(start, end, token)], path)[2]
     return result, {"before": before, "after": token, "added": None}
 
 
-def restore_setting(text, path, key, owned, allow_drift=False):
+def restore_setting(text, path, key, owned):
     if owned is None:
         return text
     span, current, settings = setting_token(text, path, key)
-    if span is None or (current != owned["after"] and not allow_drift):
+    if span is None or current != owned["after"]:
         raise PresetError(f"Preset {'concurrency default' if key == LIMIT else 'enabled setting'} has changed at {path}")
     if owned["added"] is not None:
         line = owned["added"]
-        if current != owned["after"]:
-            line = line.replace(owned["after"], current, 1)
         agents = dict(settings["agents"])
         agents.pop(key)
         candidates = []
         for fragment in (line, ", " + line, "," + line):
             candidates.extend((hit.start(), hit.end(), "") for hit in re.finditer(re.escape(fragment), text))
+        # An initially empty inline table may now have a user field after ours.
+        for hit in re.finditer(r"\{[ \t]*(" + re.escape(line) + r",[ \t]*)", text):
+            candidates.append((*hit.span(1), ""))
         return choose_patch(text, {**settings, "agents": agents}, candidates, path, True)[2]
     original = tomllib.loads("value = " + owned["before"])["value"]
     start, end = span
@@ -276,32 +282,49 @@ def explicit_limits(settings, trail=()):
             continue
         if isinstance(value, dict):
             yield from explicit_limits(value, (*trail, name))
-        elif name in LIMITS and trail:
+        elif name in (LIMIT, "max_threads") and trail:
             yield (*trail, name), value
 
 
-def limit_sources(layers):
+def configured_concurrency(layers, managed_path=None):
     limits = {}
+    ordinary_key = None
     for directory, settings in layers:
-        for key, value in explicit_limits(settings):
-            path = directory / "config.toml"
+        path = directory / "config.toml"
+        agents = agents_table(settings, path)
+        found = dict(explicit_limits(settings))
+        for key in (PUBLIC_LIMIT, LEGACY_LIMIT):
+            if key[-1] in agents:
+                found[key] = agents[key[-1]]
+        features = settings.get("features")
+        v2 = features.get("multi_agent_v2") if isinstance(features, dict) else None
+        if isinstance(v2, dict) and LIMIT in v2:
+            found[V2_LIMIT] = v2[LIMIT]
+        if PUBLIC_LIMIT in found:
+            ordinary_key = PUBLIC_LIMIT
+        elif LEGACY_LIMIT in found:
+            ordinary_key = LEGACY_LIMIT
+        for key, value in found.items():
             if type(value) is not int or value < 1:
                 raise PresetError(f"Invalid explicit concurrency limit at {path}")
-            label = ".".join(part if re.fullmatch(r"[A-Za-z0-9_-]+", part) else json.dumps(part)
-                             for part in key)
-            limits[key] = f"{value} via {label} in {path}"
-    return " | ".join(limits.values())
+            limits[key] = value, path
 
-
-def session_limit_value(layers):
-    value = None
-    for directory, settings in layers:
-        agents = agents_table(settings, directory / "config.toml")
-        if LIMIT in agents:
-            value = agents[LIMIT]
-        elif "max_threads" in agents:
-            value = agents["max_threads"]
-    return value
+    effective = V2_LIMIT if V2_LIMIT in limits else ordinary_key
+    value, path = limits.get(effective, (None, None))
+    if effective == V2_LIMIT:
+        value -= 1  # This setting counts the primary thread.
+    managed = effective == PUBLIC_LIMIT and path == managed_path
+    descriptions = []
+    for key in sorted(limits, key=lambda key: key != effective):
+        number, source_path = limits[key]
+        label = ".".join(part if re.fullmatch(r"[A-Za-z0-9_-]+", part) else json.dumps(part)
+                         for part in key)
+        if key == V2_LIMIT:
+            descriptions.append(f"{value} child threads via {label} = {number} (includes primary) in {source_path}")
+        else:
+            descriptions.append(f"{number} via {label} in {source_path}")
+    inherited = path is not None and path.parent != layers[-1][0]
+    return value, " | ".join(descriptions) or None, managed, inherited
 
 
 def layer_configs(scope, load):
@@ -418,7 +441,7 @@ def receipt(blob, path, root):
                 raise ValueError
 
         check(type(state["schema"]) is int and state["schema"] == 1 and state["root"] == str(root))
-        check(state["tier"] in TIERS and re.fullmatch(VERSION, state["version"]))
+        check(state["tier"] in MARKER_TIERS and re.fullmatch(VERSION, state["version"]))
         for key in ("profile_before", "model_before", "model_added"):
             check(state[key] is None or isinstance(state[key], str) and state[key])
         for token in (state["model_before"], state["model_after"]):
@@ -569,6 +592,7 @@ def action(args, emit=print):
     role_paths = {name: dirs["roles"] / (name + ".toml") for name in ROLES}
     current_roles = {name: load(path) for name, path in role_paths.items()}
     config = load(config_path) or ""
+    limit_owned = state.get("limit_setting") if state else None
     limit_drift = False
     if state:
         if selection != (state["tier"], state["version"]) or digest(block) != state["profile_after"]:
@@ -576,13 +600,16 @@ def action(args, emit=print):
         for name, role in current_roles.items():
             if role is None or digest(role) != state["roles_after"][name]:
                 raise PresetError(f"Preset role has changed at {role_paths[name]}")
-        replace_limit = args.command == "apply" and getattr(args, "replace_limit", False)
-        limit_owned = state.get("limit_setting")
-        if limit_owned and args.command == "apply" and not replace_limit:
-            _, current, _ = setting_token(config, config_path, LIMIT)
-            limit_drift = current is not None and current != limit_owned["after"]
+        if limit_owned:
+            _, current, local = setting_token(config, config_path, LIMIT)
+            if current is None:
+                # A local alias or V2 value replacing our key is user-owned.
+                replacement, *_ = configured_concurrency([(config_dir, local)])
+                limit_drift = replacement is not None
+            elif args.command == "apply":
+                limit_drift = current != limit_owned["after"]
         if not limit_drift:
-            config = restore_setting(config, config_path, LIMIT, limit_owned, replace_limit)
+            config = restore_setting(config, config_path, LIMIT, limit_owned)
         # A deliberate reapply also enables agents after a manual switch-off.
         # Preserve that manual choice as the new value for a later undo.
         switch = state.get("enabled_setting")
@@ -604,14 +631,14 @@ def action(args, emit=print):
                 display = name if re.fullmatch(r"(?:gpt-|o[0-9]+)[A-Za-z0-9.-]*", name) else "(custom identifier)"
                 emit(f"Configured model {display} in {directory / 'config.toml'}")
                 break
-        if state and state.get("limit_setting"):
-            value = state["limit_setting"]["after"]
+        if limit_owned and not limit_drift:
+            value = limit_owned["after"]
             emit(f"Managed concurrency default {value}")
         for directory, settings in reversed(layers):
             if "enabled" in agents_table(settings, directory / "config.toml"):
                 emit(f"Configured agents.enabled {settings['agents']['enabled']} in {directory / 'config.toml'}")
                 break
-        configured = limit_sources(layers)
+        _, configured, _, _ = configured_concurrency(layers)
         if configured:
             emit(f"Configured concurrency {configured}")
         else:
@@ -627,7 +654,7 @@ def action(args, emit=print):
         summary = f"Undo {state['tier']} {state['version']}"
         new_receipt = None
     else:
-        profile, version, model, limit, roles = payload(args.tier)
+        profile, version, model, roles = payload(args.tier)
         layers = layer_configs(scope, load)
         check_apply(scope, layers, load, roles, current_roles, state)
         if scope["project"] and getattr(args,"trusted_only",False):
@@ -636,9 +663,10 @@ def action(args, emit=print):
                 raise PresetError("Project trust changed. Select the project again.")
         settings = parse(config, config_path)
         target_layers = layers[:-1] + [(config_dir, settings)]
-        all_limit_source = limit_sources(target_layers)
-        session_layers = [(d, {"agents": {k: v for k, v in agents_table(layer, d / "config.toml").items() if k in LIMITS}}) for d, layer in target_layers]
-        limit_source = limit_sources(session_layers)
+        unmanaged_value, *_ = configured_concurrency(target_layers)
+        before_value, before_source, before_managed, before_inherited = configured_concurrency(
+            layers, config_path if limit_owned and not limit_drift else None
+        )
         enabled_before = None
         for directory, layer in layers:
             value = agents_table(layer, directory / "config.toml").get("enabled")
@@ -646,22 +674,14 @@ def action(args, emit=print):
                 if type(value) is not bool:
                     raise PresetError(f"Invalid agents.enabled at {directory / 'config.toml'}")
                 enabled_before = value
-        if args.keep_limit:
-            limit_source = limit_source or "runtime configuration"
         updated_config, model_state = edit_model(config, config_path, model, state)
         updated_config, enabled_owned = set_setting(updated_config, config_path, "enabled", True)
         owned = None
-        replace_limit = getattr(args, "replace_limit", False) or bool(state and state.get("replace_limit") and not args.keep_limit and not limit_drift)
-        has_named_limit = any(any(key in agents_table(layer, directory / "config.toml") for key in LIMITS) for directory, layer in target_layers)
-        if not limit_source or (replace_limit and has_named_limit):
-            updated_config, owned = set_setting(updated_config, config_path, LIMIT, limit, force=replace_limit)
-            limit_source = f"preset default {limit}"
-            # Keep preexisting unrelated backend limits visible in the preview.
-            other = limit_sources([(d, {**layer, "agents": {k: v for k, v in agents_table(layer, d / "config.toml").items() if k not in LIMITS}}) for d, layer in target_layers])
-            if other:
-                limit_source += " | " + other
-        elif all_limit_source and all_limit_source != limit_source:
-            limit_source = all_limit_source
+        # An older release could take ownership of an existing local limit.
+        # Keep its original token in the receipt when upgrading that managed value.
+        upgrade_owned = before_managed and limit_owned["before"] is not None
+        if not args.keep_limit and (unmanaged_value is None or upgrade_owned):
+            updated_config, owned = set_setting(updated_config, config_path, LIMIT, DEFAULT_LIMIT)
         newline = new_line(instructions)
         replacement = profile.replace("\r\n", "\n").rstrip("\n").replace("\n", newline)
         if not marked or block.endswith("\n"):
@@ -673,12 +693,16 @@ def action(args, emit=print):
             "created_dirs": [key for key, path in dirs.items() if not is_directory(path)],
             **({key: state[key] for key in ("agents_existed", "config_existed", "profile_before",
                                            "roles_before", "created_dirs")} if state else {}),
-            **model_state, "limit_setting": owned, "enabled_setting": enabled_owned, "replace_limit": replace_limit, "profile_after": digest(replacement),
+            **model_state, "limit_setting": owned, "enabled_setting": enabled_owned, "profile_after": digest(replacement),
             "roles_after": {name: digest(role) for name, role in roles.items()},
         }
         new_receipt = json.dumps(new_state, indent=2, sort_keys=True) + "\n"
-        limit_value = session_limit_value(layers[:-1] + [(config_dir, parse(updated_config, config_path))])
-        summary = f"Apply {args.tier} {version} with {model}\nEnable agents (previous: {enabled_before})\nConcurrency {limit_source}"
+        limit_value, limit_source, limit_managed, limit_inherited = configured_concurrency(
+            layers[:-1] + [(config_dir, parse(updated_config, config_path))], config_path if owned else None
+        )
+        limit_note = f"preset default {limit_source}" if limit_managed else limit_source or "runtime configuration"
+        summary = (f"Apply {args.tier} {version} with {model}\nEnable agents (previous: {enabled_before})"
+                   f"\nUsual concurrency guidance: 9 children\nConfigured concurrency: {limit_note}")
         if limit_drift:
             summary += "\nPreserved manually changed concurrency limit"
 
@@ -698,7 +722,9 @@ def action(args, emit=print):
     result = None
     if args.command == "apply":
         result = dict(version=version, tier=args.tier, model=model, enabled=True, enabledBefore=enabled_before, limit=limit_source,
-                      limitValue=limit_value, limitManaged=owned is not None,
+                      limitValue=limit_value, limitManaged=limit_managed, limitInherited=limit_inherited,
+                      limitBefore=before_source, limitBeforeValue=before_value,
+                      limitBeforeManaged=before_managed, limitBeforeInherited=before_inherited,
                       files=[str(path) for path in changes], written=args.write)
         if hasattr(args, "preview"):
             # Only pin a plan when the user applies it from a preview.
@@ -732,9 +758,7 @@ def main():
             command.add_argument("--write", action="store_true", help="apply the previewed file changes")
         if name == "apply":
             command.add_argument("tier", choices=TIERS)
-            limits = command.add_mutually_exclusive_group()
-            limits.add_argument("--replace-limit", action="store_true", help="explicitly use the preset concurrency limit")
-            limits.add_argument("--keep-limit", action="store_true",
+            command.add_argument("--keep-limit", action="store_true",
                                  help="preserve an explicit limit supplied by runtime configuration")
     args = parser.parse_args()
     try:

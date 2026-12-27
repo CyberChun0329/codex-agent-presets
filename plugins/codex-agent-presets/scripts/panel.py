@@ -27,16 +27,15 @@ CURRENT = {'type': 'string', 'enum': [VERSION]}
 SELECTION = dict(version=CURRENT, tier={'type':'string', 'enum':list(preset.TIERS)},
                  scope={'type':'string','enum':['global','project']},
                  project={'type':'string', 'description':'An exact trusted directory, or empty for global.'})
-CAP = {'concurrency': {'type':'string','enum':['preserve','tier']}}
 TOOLS = [
     dict(name='show_presets',title='Agent Presets',
-         description='Open the four-tier picker and task tree on request. Does not change settings.',
+         description='Open the three-tier picker and task tree on request. Does not change settings.',
          inputSchema=EMPTY,annotations=dict(readOnlyHint=True,openWorldHint=False),
          _meta={'ui':{'resourceUri':URI},'openai/ui':{'entrypoints':[{'type':'thread'},{'type':'global'}]}}),
     app_tool('list_preset_projects', 'List trusted Codex projects'),
-    app_tool('preview_preset', 'Preview changes to the selected preset', SELECTION, optional=CAP),
+    app_tool('preview_preset', 'Preview changes to the selected preset', SELECTION),
     app_tool('apply_preset', 'Apply the selected preset, roles and default primary model', SELECTION,
-             optional={**CAP, 'preview':{'type':'string'}}, write=True),
+             optional={'preview':{'type':'string'}}, write=True),
     app_tool('check_presets_update', 'Check the marketplace and latest release', network=True),
     app_tool('install_presets_update', 'Update only this plugin to the specified version',
              dict(version=CURRENT, target={'type':'string'}, origin={'type':'string'}),
@@ -86,7 +85,7 @@ def call(name, args):
     update.installation()
     options = SimpleNamespace(command='apply', home=HOME, project=project or None,
                               tier=args['tier'], keep_limit=False, write=write, trusted_only=True,
-                              preview=args.get('preview'), replace_limit=args.get('concurrency')=='tier')
+                              preview=args.get('preview'))
     return preset.action(options, emit=lambda *_:None)
 
 

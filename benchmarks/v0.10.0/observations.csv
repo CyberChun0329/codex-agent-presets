@@ -1,0 +1,884 @@
+panel,pair,q,scale,cost,cost_basis,seconds,time_basis,risk,interval,snapshot,url
+Codex,Luna/Max,0.25893788421853,1,0.19217143913196935,USD/task,1411.62542041382,mean,P95 USD 0.5224370694435226,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+Codex,Terra/Max,0.486481600955794,1,1.5308471982459535,USD/task,1685.52923539155,mean,P95 USD 3.7334197023864157,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+Codex,Sol/L,0.371599956554795,1,0.32526370956583217,USD/task,431.7271802976,mean,P95 USD 0.6405977213309006,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+Codex,Sol/M,0.453516511893125,1,0.5717863807280066,USD/task,505.937055827088,mean,P95 USD 1.1844468973791928,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+Codex,Sol/H,0.47455238405561,1,0.7638440246776945,USD/task,635.375702943413,mean,P95 USD 1.5047846656437713,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+Codex,Sol/X,0.497854108287173,1,0.8980194131553201,USD/task,755.824669517758,mean,P95 USD 1.8575956983084705,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+Codex,Sol/Max,0.486171442923862,1,1.2157296114476108,USD/task,1051.376479092,mean,P95 USD 2.33430138345681,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+Codex,Astra/L,0.343639114260888,1,0.5203116861696314,USD/task,363.506326436407,mean,P95 USD 0.9997630641287234,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+Codex,Astra/M,0.499572059302704,1,1.0543284135146012,USD/task,483.693933990442,mean,P95 USD 2.4381056829106593,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+Codex,Astra/H,0.535786350059737,1,2.1484115453991723,USD/task,631.010697281959,mean,P95 USD 4.654004786619395,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+Codex,Astra/X,0.536161064950581,1,3.3477724256660575,USD/task,862.193126357663,mean,P95 USD 7.032519188529308,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+Codex,Astra/Max,0.552875931356577,1,6.19719049464992,USD/task,1360.29265045617,mean,P95 USD 15.28274466405408,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+FC-cold,Luna/Max,0.240889898989899,1,1.0836226553030304,USD/task simulated cold,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+FC-cold,Terra/Max,0.414071717171717,1,17.643101345959597,USD/task simulated cold,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+FC-cold,Sol/L,0.280977777777778,1,2.4350458484848483,USD/task simulated cold,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+FC-cold,Sol/M,0.362911868686869,1,4.717985161616162,USD/task simulated cold,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+FC-cold,Sol/H,0.382927272727273,1,6.43914303030303,USD/task simulated cold,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+FC-cold,Sol/X,0.404363888888889,1,7.562384297979797,USD/task simulated cold,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+FC-cold,Sol/Max,0.415340656565656,1,10.91365113131313,USD/task simulated cold,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+FC-cold,Astra/L,0.263566414141414,1,4.101322525252526,USD/task simulated cold,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+FC-cold,Astra/M,0.399661111111111,1,10.248418222222222,USD/task simulated cold,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+FC-cold,Astra/H,0.43833005050505,1,23.950073737373735,USD/task simulated cold,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+FC-cold,Astra/X,0.42772398989899,1,38.66447161323155,USD/task simulated cold,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+FC-cold,Astra/Max,0.445936363636364,1,75.4077924040404,USD/task simulated cold,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+FC-hot,Luna/Max,0.240889898989899,1,0.1452446666666667,USD/task simulated hot,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+FC-hot,Terra/Max,0.414071717171717,1,1.2312902510101011,USD/task simulated hot,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+FC-hot,Sol/L,0.280977777777778,1,0.18321933156565656,USD/task simulated hot,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+FC-hot,Sol/M,0.362911868686869,1,0.3580388388888889,USD/task simulated hot,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+FC-hot,Sol/H,0.382927272727273,1,0.5034153320707071,USD/task simulated hot,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+FC-hot,Sol/X,0.404363888888889,1,0.6207601063131313,USD/task simulated hot,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+FC-hot,Sol/Max,0.415340656565656,1,0.9301256537878788,USD/task simulated hot,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+FC-hot,Astra/L,0.263566414141414,1,0.33916208080808086,USD/task simulated hot,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+FC-hot,Astra/M,0.399661111111111,1,0.7703632797979799,USD/task simulated hot,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+FC-hot,Astra/H,0.43833005050505,1,1.6943765732323233,USD/task simulated hot,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+FC-hot,Astra/X,0.42772398989899,1,2.7159173160305343,USD/task simulated hot,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+FC-hot,Astra/Max,0.445936363636364,1,5.418426781818182,USD/task simulated hot,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+QA-cold,Luna/Max,0.384408602150538,1,0.6082793666666667,USD/task simulated cold,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+QA-cold,Terra/Max,0.540322580645161,1,7.323418833333334,USD/task simulated cold,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+QA-cold,Sol/L,0.424731182795699,1,1.2507260433604335,USD/task simulated cold,,,observed refusal 0.016129032258064516,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+QA-cold,Sol/M,0.502688172043011,1,3.222994513661202,USD/task simulated cold,,,observed refusal 0.03494623655913978,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+QA-cold,Sol/H,0.505376344086022,1,4.277350704918033,USD/task simulated cold,,,observed refusal 0.03763440860215054,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+QA-cold,Sol/X,0.513440860215054,1,5.195982486338798,USD/task simulated cold,,,observed refusal 0.05913978494623656,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+QA-cold,Sol/Max,0.462365591397849,1,6.1154832568306015,USD/task simulated cold,,,observed refusal 0.06720430107526881,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+QA-cold,Astra/L,0.327956989247312,1,1.8792834972677595,USD/task simulated cold,,,observed refusal 0.01881720430107527,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+QA-cold,Astra/M,0.467741935483871,1,4.7956506010928965,USD/task simulated cold,,,observed refusal 0.016129032258064516,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+QA-cold,Astra/H,0.497311827956989,1,11.7390131147541,USD/task simulated cold,,,observed refusal 0.021505376344086023,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+QA-cold,Astra/X,0.524193548387097,1,22.362612841530055,USD/task simulated cold,,,observed refusal 0.024193548387096774,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+QA-cold,Astra/Max,0.551075268817204,1,39.570027650273225,USD/task simulated cold,,,observed refusal 0.024193548387096774,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+QA-hot,Luna/Max,0.384408602150538,1,0.08501442174731183,USD/task simulated hot,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+QA-hot,Terra/Max,0.540322580645161,1,0.5782154873655915,USD/task simulated hot,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+QA-hot,Sol/L,0.424731182795699,1,0.10640680013550136,USD/task simulated hot,,,observed refusal 0.016129032258064516,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+QA-hot,Sol/M,0.502688172043011,1,0.2498066587431694,USD/task simulated hot,,,observed refusal 0.03494623655913978,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+QA-hot,Sol/H,0.505376344086022,1,0.3431958112021858,USD/task simulated hot,,,observed refusal 0.03763440860215054,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+QA-hot,Sol/X,0.513440860215054,1,0.436883199453552,USD/task simulated hot,,,observed refusal 0.05913978494623656,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+QA-hot,Sol/Max,0.462365591397849,1,0.5852345986338798,USD/task simulated hot,,,observed refusal 0.06720430107526881,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+QA-hot,Astra/L,0.327956989247312,1,0.1933819344262295,USD/task simulated hot,,,observed refusal 0.01881720430107527,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+QA-hot,Astra/M,0.467741935483871,1,0.4372370710382514,USD/task simulated hot,,,observed refusal 0.016129032258064516,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+QA-hot,Astra/H,0.497311827956989,1,0.9086226284153006,USD/task simulated hot,,,observed refusal 0.021505376344086023,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+QA-hot,Astra/X,0.524193548387097,1,1.6324550874316939,USD/task simulated hot,,,observed refusal 0.024193548387096774,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+QA-hot,Astra/Max,0.551075268817204,1,2.9431260874316942,USD/task simulated hot,,,observed refusal 0.024193548387096774,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+Terminal-cold,Luna/Max,0.151515151515152,1,1.470872881818182,USD/task simulated cold,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+Terminal-cold,Terra/Max,0.505050505050505,1,19.021662924242424,USD/task simulated cold,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+Terminal-cold,Sol/L,0.409090909090909,1,4.324523262626262,USD/task simulated cold,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+Terminal-cold,Sol/M,0.494949494949495,1,6.090214777777778,USD/task simulated cold,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+Terminal-cold,Sol/H,0.535353535353535,1,7.530019828282828,USD/task simulated cold,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+Terminal-cold,Sol/X,0.575757575757576,1,7.441849282828283,USD/task simulated cold,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+Terminal-cold,Sol/Max,0.580808080808081,1,9.470347242424245,USD/task simulated cold,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+Terminal-cold,Astra/L,0.439393939393939,1,2.836620404040404,USD/task simulated cold,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+Terminal-cold,Astra/M,0.631313131313131,1,7.1042497777777776,USD/task simulated cold,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+Terminal-cold,Astra/H,0.671717171717172,1,15.806068888888888,USD/task simulated cold,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+Terminal-cold,Astra/X,0.656565656565656,1,24.578285777777776,USD/task simulated cold,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+Terminal-cold,Astra/Max,0.661616161616162,1,46.39130303030303,USD/task simulated cold,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+Terminal-hot,Luna/Max,0.151515151515152,1,0.2214265540909091,USD/task simulated hot,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+Terminal-hot,Terra/Max,0.505050505050505,1,1.5026661247474746,USD/task simulated hot,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+Terminal-hot,Sol/L,0.409090909090909,1,0.3217206404040404,USD/task simulated hot,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+Terminal-hot,Sol/M,0.494949494949495,1,0.4868746101010101,USD/task simulated hot,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+Terminal-hot,Sol/H,0.535353535353535,1,0.6363478702020203,USD/task simulated hot,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+Terminal-hot,Sol/X,0.575757575757576,1,0.6995111156565657,USD/task simulated hot,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+Terminal-hot,Sol/Max,0.580808080808081,1,0.9614308368686869,USD/task simulated hot,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+Terminal-hot,Astra/L,0.439393939393939,1,0.27108264646464647,USD/task simulated hot,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+Terminal-hot,Astra/M,0.631313131313131,1,0.6271984484848485,USD/task simulated hot,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+Terminal-hot,Astra/H,0.671717171717172,1,1.3190573232323235,USD/task simulated hot,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+Terminal-hot,Astra/X,0.656565656565656,1,2.0494348545454546,USD/task simulated hot,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+Terminal-hot,Astra/Max,0.661616161616162,1,3.8772669090909093,USD/task simulated hot,,,observed refusal 0,,2026-12-27,https://artificialanalysis.ai/agents/coding-agents/codex
+3D,Sol/Max,1281.4033,1000,222.4136459735222,suite USD,2497.5815410426035,AA estimate,,"[1242.2529, 1320.5536]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-3d
+3D,Astra/Max,1360.2591,1000,4928.474161002009,suite USD,3965.7344036223476,AA estimate,,"[1317.0835, 1403.4347]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-3d
+3D,Luna/Max,1000,1000,9.737374269290674,suite USD,899.8472377590027,AA estimate,,"[1000, 1000]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-3d
+Analyst,Sol/H,0.525,1,5.108875870183347,suite USD,19.85413827165144,AA estimate,"{""passAt1"": 0.625}",,2026-12-27,https://artificialanalysis.ai/evaluations/aa-analyst-agent
+Analyst,Sol/L,0.3875,1,2.0995256234859503,suite USD,8.434466855949202,AA estimate,"{""passAt1"": 0.61}",,2026-12-27,https://artificialanalysis.ai/evaluations/aa-analyst-agent
+Analyst,Sol/Max,0.5375,1,8.720267487226295,suite USD,43.9214135278748,AA estimate,"{""passAt1"": 0.635}",,2026-12-27,https://artificialanalysis.ai/evaluations/aa-analyst-agent
+Analyst,Sol/M,0.5,1,3.9005987458854476,suite USD,14.313429407931588,AA estimate,"{""passAt1"": 0.62}",,2026-12-27,https://artificialanalysis.ai/evaluations/aa-analyst-agent
+Analyst,Sol/X,0.5375,1,7.015457949038834,suite USD,30.825470498455495,AA estimate,"{""passAt1"": 0.615}",,2026-12-27,https://artificialanalysis.ai/evaluations/aa-analyst-agent
+Analyst,Luna/Max,0.4375,1,1.229102350034039,suite USD,97.16836004428602,AA estimate,"{""passAt1"": 0.6575}",,2026-12-27,https://artificialanalysis.ai/evaluations/aa-analyst-agent
+Brief,Terra/H,1264.73,1000,0.2755634102049543,suite / 91 benchmark items,400.8590451996808,AA estimate,,"[1255.8, 1273.9]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Brief,Terra/L,1031.19,1000,0.08483095654913812,suite / 91 benchmark items,138.0592317839145,AA estimate,,"[1021.03, 1040.82]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Brief,Terra/Max,1396.22,1000,0.8077762402973092,suite / 91 benchmark items,1064.0855970079926,AA estimate,,"[1387.64, 1405.36]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Brief,Terra/M,1192.76,1000,0.18372845655950432,suite / 91 benchmark items,283.9676929289329,AA estimate,,"[1183.36, 1202.27]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Brief,Terra/X,1329.49,1000,0.40585356484217183,suite / 91 benchmark items,566.1339064830947,AA estimate,,"[1320.27, 1338.56]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Brief,Sol/H,1539.13,1000,0.7930632606358786,suite / 91 benchmark items,524.6672921704319,AA estimate,,"[1528.98, 1549]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Brief,Sol/L,1229.22,1000,0.18064614218051725,suite / 91 benchmark items,181.1557723765285,AA estimate,,"[1218.52, 1239.76]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Brief,Sol/Max,1606.6,1000,1.5655435698964228,suite / 91 benchmark items,1019.4769626759564,AA estimate,,"[1597.55, 1616.95]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Brief,Sol/M,1490.71,1000,0.5247631033795994,suite / 91 benchmark items,380.5581384062431,AA estimate,,"[1481.99, 1500.35]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Brief,Sol/X,1571.29,1000,1.0081918322376917,suite / 91 benchmark items,647.6873020226407,AA estimate,,"[1562.4, 1581.23]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Brief,Astra/H,1644.97,1000,3.9144751124496713,suite / 91 benchmark items,671.8017667983507,AA estimate,,"[1635.3, 1656.27]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Brief,Astra/L,1166.88,1000,0.4541086989773322,suite / 91 benchmark items,163.102849000181,AA estimate,,"[1156.86, 1177.23]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Brief,Astra/Max,1747.92,1000,14.42602656842622,suite / 91 benchmark items,2073.920870550116,AA estimate,,"[1735.48, 1758.98]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Brief,Astra/M,1485.86,1000,1.5059285235890496,suite / 91 benchmark items,336.9067458827652,AA estimate,,"[1475.23, 1495.91]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Brief,Astra/X,1687.16,1000,5.876611699066257,suite / 91 benchmark items,997.5920353971999,AA estimate,,"[1677.33, 1698.09]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Brief,Luna/H,1182.28,1000,0.06220832086165861,suite / 91 benchmark items,500.5465640683325,AA estimate,,"[1174.16, 1189.78]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Brief,Luna/L,743.96,1000,0.0060857300903773325,suite / 91 benchmark items,64.85131425513096,AA estimate,,"[734.54, 752.89]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Brief,Luna/Max,1334.19,1000,0.19450754375035254,suite / 91 benchmark items,1161.7275679517197,AA estimate,,"[1326.61, 1341.82]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Brief,Luna/M,1095.59,1000,0.033123035438949636,suite / 91 benchmark items,301.9806728523208,AA estimate,,"[1087.04, 1103.78]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Brief,Luna/X,1232.99,1000,0.08249954686550105,suite / 91 benchmark items,620.9362293567632,AA estimate,,"[1225.23, 1240.62]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Analysis,Terra/H,1295.03,1000,0.2755634102049543,suite / 91 benchmark items,,,,"[1277.73, 1313.95]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Analysis,Terra/L,1008.12,1000,0.08483095654913812,suite / 91 benchmark items,,,,"[990.04, 1025.77]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Analysis,Terra/Max,1477.61,1000,0.8077762402973092,suite / 91 benchmark items,,,,"[1460.58, 1493.46]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Analysis,Terra/M,1219.94,1000,0.18372845655950432,suite / 91 benchmark items,,,,"[1201.44, 1238.62]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Analysis,Terra/X,1375.43,1000,0.40585356484217183,suite / 91 benchmark items,,,,"[1359.3, 1393.53]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Analysis,Sol/H,1639.73,1000,0.7930632606358786,suite / 91 benchmark items,,,,"[1622.94, 1659.18]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Analysis,Sol/L,1312.42,1000,0.18064614218051725,suite / 91 benchmark items,,,,"[1292.38, 1331.1]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Analysis,Sol/Max,1698.53,1000,1.5655435698964228,suite / 91 benchmark items,,,,"[1681.53, 1716.9]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Analysis,Sol/M,1608.76,1000,0.5247631033795994,suite / 91 benchmark items,,,,"[1591.72, 1626.82]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Analysis,Sol/X,1665.28,1000,1.0081918322376917,suite / 91 benchmark items,,,,"[1648.42, 1683.49]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Analysis,Astra/H,1727.68,1000,3.9144751124496713,suite / 91 benchmark items,,,,"[1710.43, 1745.85]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Analysis,Astra/L,1173.64,1000,0.4541086989773322,suite / 91 benchmark items,,,,"[1152.19, 1193.65]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Analysis,Astra/Max,1827.65,1000,14.42602656842622,suite / 91 benchmark items,,,,"[1806.36, 1848.38]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Analysis,Astra/M,1560.89,1000,1.5059285235890496,suite / 91 benchmark items,,,,"[1540.17, 1580.34]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Analysis,Astra/X,1782.53,1000,5.876611699066257,suite / 91 benchmark items,,,,"[1764.5, 1801.92]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Analysis,Luna/H,1166.11,1000,0.06220832086165861,suite / 91 benchmark items,,,,"[1150.4, 1182.51]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Analysis,Luna/L,658.04,1000,0.0060857300903773325,suite / 91 benchmark items,,,,"[640.01, 676.55]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Analysis,Luna/Max,1367.72,1000,0.19450754375035254,suite / 91 benchmark items,,,,"[1352.07, 1383.37]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Analysis,Luna/M,1058.89,1000,0.033123035438949636,suite / 91 benchmark items,,,,"[1042.77, 1075.29]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Analysis,Luna/X,1246.64,1000,0.08249954686550105,suite / 91 benchmark items,,,,"[1230.74, 1262.13]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Presentation,Terra/H,1311.23,1000,0.2755634102049543,suite / 91 benchmark items,,,,"[1295.11, 1326.63]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Presentation,Terra/L,1068.33,1000,0.08483095654913812,suite / 91 benchmark items,,,,"[1051.34, 1085.83]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Presentation,Terra/Max,1463.56,1000,0.8077762402973092,suite / 91 benchmark items,,,,"[1448.15, 1479.46]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Presentation,Terra/M,1258.54,1000,0.18372845655950432,suite / 91 benchmark items,,,,"[1241.72, 1273.92]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Presentation,Terra/X,1370.28,1000,0.40585356484217183,suite / 91 benchmark items,,,,"[1354.43, 1386.18]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Presentation,Sol/H,1600.9,1000,0.7930632606358786,suite / 91 benchmark items,,,,"[1582.03, 1618.99]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Presentation,Sol/L,1208.04,1000,0.18064614218051725,suite / 91 benchmark items,,,,"[1190.52, 1226.67]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Presentation,Sol/Max,1699,1000,1.5655435698964228,suite / 91 benchmark items,,,,"[1681.87, 1717.04]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Presentation,Sol/M,1533.77,1000,0.5247631033795994,suite / 91 benchmark items,,,,"[1519.12, 1550.96]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Presentation,Sol/X,1657.15,1000,1.0081918322376917,suite / 91 benchmark items,,,,"[1640.43, 1675.39]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Presentation,Astra/H,1676.8,1000,3.9144751124496713,suite / 91 benchmark items,,,,"[1658.3, 1696.69]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Presentation,Astra/L,1164.18,1000,0.4541086989773322,suite / 91 benchmark items,,,,"[1146.77, 1183.72]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Presentation,Astra/Max,1800.55,1000,14.42602656842622,suite / 91 benchmark items,,,,"[1780.48, 1822.89]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Presentation,Astra/M,1506.84,1000,1.5059285235890496,suite / 91 benchmark items,,,,"[1488.97, 1525.83]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Presentation,Astra/X,1744.79,1000,5.876611699066257,suite / 91 benchmark items,,,,"[1726.15, 1765.85]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Presentation,Luna/H,1296,1000,0.06220832086165861,suite / 91 benchmark items,,,,"[1282.58, 1308.48]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Presentation,Luna/L,779.32,1000,0.0060857300903773325,suite / 91 benchmark items,,,,"[763.43, 794.7]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Presentation,Luna/Max,1395.54,1000,0.19450754375035254,suite / 91 benchmark items,,,,"[1382.41, 1408.29]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Presentation,Luna/M,1193.21,1000,0.033123035438949636,suite / 91 benchmark items,,,,"[1180.88, 1206.78]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Presentation,Luna/X,1333.55,1000,0.08249954686550105,suite / 91 benchmark items,,,,"[1320.38, 1347.1]",2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Rubric,Terra/H,0.37676767676767675,1,0.2755634102049543,suite / 91 benchmark items,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Rubric,Terra/L,0.2808080808080808,1,0.08483095654913812,suite / 91 benchmark items,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Rubric,Terra/Max,0.42424242424242425,1,0.8077762402973092,suite / 91 benchmark items,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Rubric,Terra/M,0.33636363636363636,1,0.18372845655950432,suite / 91 benchmark items,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Rubric,Terra/X,0.4080808080808081,1,0.40585356484217183,suite / 91 benchmark items,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Rubric,Sol/H,0.498989898989899,1,0.7930632606358786,suite / 91 benchmark items,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Rubric,Sol/L,0.3686868686868687,1,0.18064614218051725,suite / 91 benchmark items,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Rubric,Sol/Max,0.5272727272727272,1,1.5655435698964228,suite / 91 benchmark items,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Rubric,Sol/M,0.4818181818181818,1,0.5247631033795994,suite / 91 benchmark items,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Rubric,Sol/X,0.5181818181818182,1,1.0081918322376917,suite / 91 benchmark items,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Rubric,Astra/H,0.6060606060606061,1,3.9144751124496713,suite / 91 benchmark items,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Rubric,Astra/L,0.3616161616161616,1,0.4541086989773322,suite / 91 benchmark items,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Rubric,Astra/Max,0.6505050505050505,1,14.42602656842622,suite / 91 benchmark items,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Rubric,Astra/M,0.5141414141414141,1,1.5059285235890496,suite / 91 benchmark items,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Rubric,Astra/X,0.598989898989899,1,5.876611699066257,suite / 91 benchmark items,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Rubric,Luna/H,0.3181818181818182,1,0.06220832086165861,suite / 91 benchmark items,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Rubric,Luna/L,0.14444444444444443,1,0.0060857300903773325,suite / 91 benchmark items,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Rubric,Luna/Max,0.4121212121212121,1,0.19450754375035254,suite / 91 benchmark items,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Rubric,Luna/M,0.2808080808080808,1,0.033123035438949636,suite / 91 benchmark items,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Rubric,Luna/X,0.33636363636363636,1,0.08249954686550105,suite / 91 benchmark items,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+xlsx,Terra/H,0.37727272727272726,1,0.3093887911425079,"input/output allocated, USD per xlsx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+xlsx,Terra/L,0.29545454545454547,1,0.08811506442873203,"input/output allocated, USD per xlsx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+xlsx,Terra/Max,0.41818181818181815,1,0.9615592197785866,"input/output allocated, USD per xlsx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+xlsx,Terra/M,0.32045454545454544,1,0.1962417423218166,"input/output allocated, USD per xlsx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+xlsx,Terra/X,0.4022727272727273,1,0.4609243110453404,"input/output allocated, USD per xlsx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+xlsx,Sol/H,0.5159090909090909,1,0.9022637650643625,"input/output allocated, USD per xlsx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+xlsx,Sol/L,0.35909090909090907,1,0.18960324535284562,"input/output allocated, USD per xlsx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+xlsx,Sol/Max,0.5477272727272727,1,1.7489573022525533,"input/output allocated, USD per xlsx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+xlsx,Sol/M,0.49772727272727274,1,0.5827199907836428,"input/output allocated, USD per xlsx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+xlsx,Sol/X,0.5318181818181819,1,1.1265018973904002,"input/output allocated, USD per xlsx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+xlsx,Astra/H,0.6363636363636364,1,3.877454250861268,"input/output allocated, USD per xlsx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+xlsx,Astra/L,0.35909090909090907,1,0.4582151429328391,"input/output allocated, USD per xlsx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+xlsx,Astra/Max,0.6795454545454546,1,13.369737276472245,"input/output allocated, USD per xlsx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+xlsx,Astra/M,0.5227272727272727,1,1.617619847796463,"input/output allocated, USD per xlsx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+xlsx,Astra/X,0.6113636363636363,1,5.407706594720869,"input/output allocated, USD per xlsx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+xlsx,Luna/H,0.3068181818181818,1,0.061293970261396484,"input/output allocated, USD per xlsx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+xlsx,Luna/L,0.12272727272727273,1,0.006460197929432196,"input/output allocated, USD per xlsx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+xlsx,Luna/Max,0.4090909090909091,1,0.21816571182291863,"input/output allocated, USD per xlsx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+xlsx,Luna/M,0.24545454545454545,1,0.030713929505145596,"input/output allocated, USD per xlsx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+xlsx,Luna/X,0.32727272727272727,1,0.087339689577951,"input/output allocated, USD per xlsx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+pdf,Terra/H,0.3620689655172414,1,0.279748858325793,"input/output allocated, USD per pdf task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+pdf,Terra/L,0.23275862068965517,1,0.08554471963192502,"input/output allocated, USD per pdf task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+pdf,Terra/Max,0.3793103448275862,1,0.7778287072423193,"input/output allocated, USD per pdf task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+pdf,Terra/M,0.27586206896551724,1,0.19631795953014528,"input/output allocated, USD per pdf task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+pdf,Terra/X,0.3879310344827586,1,0.4255577301975753,"input/output allocated, USD per pdf task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+pdf,Sol/H,0.46551724137931033,1,0.7854151316881395,"input/output allocated, USD per pdf task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+pdf,Sol/L,0.3103448275862069,1,0.1746388893955385,"input/output allocated, USD per pdf task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+pdf,Sol/Max,0.4482758620689655,1,1.616142246627442,"input/output allocated, USD per pdf task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+pdf,Sol/M,0.43103448275862066,1,0.5200611057998513,"input/output allocated, USD per pdf task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+pdf,Sol/X,0.4827586206896552,1,1.0288530828097493,"input/output allocated, USD per pdf task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+pdf,Astra/H,0.5689655172413793,1,4.303334698722018,"input/output allocated, USD per pdf task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+pdf,Astra/L,0.3103448275862069,1,0.4342204546108949,"input/output allocated, USD per pdf task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+pdf,Astra/Max,0.6637931034482759,1,16.51291140518876,"input/output allocated, USD per pdf task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+pdf,Astra/M,0.45689655172413796,1,1.484755176406744,"input/output allocated, USD per pdf task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+pdf,Astra/X,0.6120689655172413,1,7.110731491769278,"input/output allocated, USD per pdf task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+pdf,Luna/H,0.33620689655172414,1,0.0792900123021808,"input/output allocated, USD per pdf task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+pdf,Luna/L,0.15517241379310345,1,0.008121874803481782,"input/output allocated, USD per pdf task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+pdf,Luna/Max,0.3275862068965517,1,0.20145878582631194,"input/output allocated, USD per pdf task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+pdf,Luna/M,0.29310344827586204,1,0.03755503864019169,"input/output allocated, USD per pdf task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+pdf,Luna/X,0.3275862068965517,1,0.10281530643448757,"input/output allocated, USD per pdf task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+pptx,Terra/H,0.3551020408163265,1,0.2531717866397252,"input/output allocated, USD per pptx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+pptx,Terra/L,0.2571428571428571,1,0.09206204965641111,"input/output allocated, USD per pptx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+pptx,Terra/Max,0.45714285714285713,1,0.6738656672850346,"input/output allocated, USD per pptx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+pptx,Terra/M,0.3551020408163265,1,0.17923043911434197,"input/output allocated, USD per pptx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+pptx,Terra/X,0.39183673469387753,1,0.3577798479881176,"input/output allocated, USD per pptx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+pptx,Sol/H,0.44081632653061226,1,0.6872838068800402,"input/output allocated, USD per pptx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+pptx,Sol/L,0.34285714285714286,1,0.17398242576300654,"input/output allocated, USD per pptx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+pptx,Sol/Max,0.5020408163265306,1,1.3582418464856616,"input/output allocated, USD per pptx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+pptx,Sol/M,0.44081632653061226,1,0.47440551140126924,"input/output allocated, USD per pptx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+pptx,Sol/X,0.4775510204081633,1,0.8967939809615977,"input/output allocated, USD per pptx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+pptx,Astra/H,0.5755102040816327,1,3.6780201755661825,"input/output allocated, USD per pptx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+pptx,Astra/L,0.34285714285714286,1,0.4696697952061138,"input/output allocated, USD per pptx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+pptx,Astra/Max,0.5877551020408164,1,14.563497672508896,"input/output allocated, USD per pptx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+pptx,Astra/M,0.5061224489795918,1,1.461791673261628,"input/output allocated, USD per pptx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+pptx,Astra/X,0.5673469387755102,1,5.823826085325692,"input/output allocated, USD per pptx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+pptx,Luna/H,0.2938775510204082,1,0.0542460214817408,"input/output allocated, USD per pptx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+pptx,Luna/L,0.1469387755102041,1,0.005399501280114924,"input/output allocated, USD per pptx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+pptx,Luna/Max,0.4204081632653061,1,0.1716105928246772,"input/output allocated, USD per pptx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+pptx,Luna/M,0.2897959183673469,1,0.034743395954640675,"input/output allocated, USD per pptx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+pptx,Luna/X,0.3183673469387755,1,0.07093360674924437,"input/output allocated, USD per pptx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+docx,Terra/H,0.3727810650887574,1,0.24095296173855493,"input/output allocated, USD per docx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+docx,Terra/L,0.2958579881656805,1,0.07254464603766936,"input/output allocated, USD per docx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+docx,Terra/Max,0.3727810650887574,1,0.6856054368282781,"input/output allocated, USD per docx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+docx,Terra/M,0.33727810650887574,1,0.16124817925054558,"input/output allocated, USD per docx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+docx,Terra/X,0.40236686390532544,1,0.34312659222026676,"input/output allocated, USD per docx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+docx,Sol/H,0.5207100591715976,1,0.7087511551415642,"input/output allocated, USD per docx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+docx,Sol/L,0.40236686390532544,1,0.18392824773310476,"input/output allocated, USD per docx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+docx,Sol/Max,0.5325443786982249,1,1.442128794014673,"input/output allocated, USD per docx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+docx,Sol/M,0.47928994082840237,1,0.4854934219183336,"input/output allocated, USD per docx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+docx,Sol/X,0.5325443786982249,1,0.910129556518423,"input/output allocated, USD per docx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+docx,Astra/H,0.5857988165680473,1,4.118688700727858,"input/output allocated, USD per docx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+docx,Astra/L,0.40236686390532544,1,0.46031507709802716,"input/output allocated, USD per docx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+docx,Astra/Max,0.6390532544378699,1,15.663417419072562,"input/output allocated, USD per docx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+docx,Astra/M,0.48520710059171596,1,1.3851183670677656,"input/output allocated, USD per docx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+docx,Astra/X,0.5798816568047337,1,6.270872844401502,"input/output allocated, USD per docx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+docx,Luna/H,0.33136094674556216,1,0.06450865495255616,"input/output allocated, USD per docx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+docx,Luna/L,0.14792899408284024,1,0.004907852984952384,"input/output allocated, USD per docx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+docx,Luna/Max,0.4437869822485207,1,0.1780978245976866,"input/output allocated, USD per docx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+docx,Luna/M,0.3076923076923077,1,0.036025505340743696,"input/output allocated, USD per docx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+docx,Luna/X,0.3668639053254438,1,0.07796319684930016,"input/output allocated, USD per docx task",,,,,2026-12-27,https://artificialanalysis.ai/evaluations/aa-briefcase
+Calendar,Terra/Max,0.46153846153846156,1,5.071398128491367,suite USD,561.3543837486696,AA estimate,"{""hardFailRate"": 0.1076923076923077}",,2026-12-27,https://artificialanalysis.ai/evaluations/aa-calendarbench
+Calendar,Terra/M,0.46153846153846156,1,2.6746714564567045,suite USD,203.66116405070858,AA estimate,"{""hardFailRate"": 0.1076923076923077}",,2026-12-27,https://artificialanalysis.ai/evaluations/aa-calendarbench
+Calendar,Sol/H,0.7692307692307693,1,4.574222146458622,suite USD,136.57555802243522,AA estimate,"{""hardFailRate"": 0.046153846153846156}",,2026-12-27,https://artificialanalysis.ai/evaluations/aa-calendarbench
+Calendar,Sol/L,0.23076923076923078,1,3.5797234295123133,suite USD,77.80958915940529,AA estimate,"{""hardFailRate"": 0.4461538461538462}",,2026-12-27,https://artificialanalysis.ai/evaluations/aa-calendarbench
+Calendar,Sol/Max,0.7692307692307693,1,6.118796188924301,suite USD,246.3641068689307,AA estimate,"{""hardFailRate"": 0.015384615384615385}",,2026-12-27,https://artificialanalysis.ai/evaluations/aa-calendarbench
+Calendar,Sol/M,0.6923076923076923,1,4.360821640016465,suite USD,115.9831961629977,AA estimate,"{""hardFailRate"": 0.015384615384615385}",,2026-12-27,https://artificialanalysis.ai/evaluations/aa-calendarbench
+Calendar,Sol/X,0.7692307692307693,1,5.075356497280604,suite USD,167.30721808142482,AA estimate,"{""hardFailRate"": 0}",,2026-12-27,https://artificialanalysis.ai/evaluations/aa-calendarbench
+Calendar,Luna/H,0,1,0.6830593792981554,suite USD,400.02097070548706,AA estimate,"{""hardFailRate"": 0.5692307692307692}",,2026-12-27,https://artificialanalysis.ai/evaluations/aa-calendarbench
+Calendar,Luna/L,0,1,0.1498196362157611,suite USD,47.31888951145659,AA estimate,"{""hardFailRate"": 0.9230769230769231}",,2026-12-27,https://artificialanalysis.ai/evaluations/aa-calendarbench
+Calendar,Luna/Max,0,1,1.1354549807404202,suite USD,653.8155398831683,AA estimate,"{""hardFailRate"": 0.4307692307692308}",,2026-12-27,https://artificialanalysis.ai/evaluations/aa-calendarbench
+Calendar,Luna/M,0,1,0.4700521302613522,suite USD,266.04882109033207,AA estimate,"{""hardFailRate"": 0.7538461538461538}",,2026-12-27,https://artificialanalysis.ai/evaluations/aa-calendarbench
+Inbox,Terra/Max,0.26666666666666666,1,5.810632252586739,suite USD,513.21768691668,AA estimate,"{""hardFailRate"": 0.06666666666666667}",,2026-12-27,https://artificialanalysis.ai/evaluations/aa-inboxbench
+Inbox,Terra/M,0.2,1,3.3259675734466585,suite USD,169.5922976537341,AA estimate,"{""hardFailRate"": 0.17777777777777778}",,2026-12-27,https://artificialanalysis.ai/evaluations/aa-inboxbench
+Inbox,Sol/Max,0.26666666666666666,1,8.651799535367587,suite USD,243.64360251379276,AA estimate,"{""hardFailRate"": 0.022222222222222223}",,2026-12-27,https://artificialanalysis.ai/evaluations/aa-inboxbench
+Inbox,Sol/M,0.2,1,6.997481483920926,suite USD,141.33185939886746,AA estimate,"{""hardFailRate"": 0.044444444444444446}",,2026-12-27,https://artificialanalysis.ai/evaluations/aa-inboxbench
+Inbox,Astra/Max,0.6,1,31.026080667144193,suite USD,282.055349344609,AA estimate,"{""hardFailRate"": 0}",,2026-12-27,https://artificialanalysis.ai/evaluations/aa-inboxbench
+Inbox,Astra/M,0.4,1,25.881534165055974,suite USD,166.96954454069788,AA estimate,"{""hardFailRate"": 0.022222222222222223}",,2026-12-27,https://artificialanalysis.ai/evaluations/aa-inboxbench
+Inbox,Luna/Max,0,1,1.4806969790378943,suite USD,554.932062648962,AA estimate,"{""hardFailRate"": 0.2222222222222222}",,2026-12-27,https://artificialanalysis.ai/evaluations/aa-inboxbench
+Inbox,Luna/M,0,1,0.8222753861823484,suite USD,277.3836667942663,AA estimate,"{""hardFailRate"": 0.35555555555555557}",,2026-12-27,https://artificialanalysis.ai/evaluations/aa-inboxbench
+II,Terra/H,37.9312786790921,100,0.31206547309018495,weighted USD per task,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index
+II,Terra/L,25.0242179884643,100,0.07827097824045087,weighted USD per task,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index
+II,Terra/Max,47.0572821758839,100,1.0770336416677129,weighted USD per task,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index
+II,Terra/M,33.6983098706993,100,0.20366863960818793,weighted USD per task,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index
+II,Terra/X,41.0686596540158,100,0.459187080196894,weighted USD per task,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index
+II,Sol/H,51.0594778465979,100,0.6483269773873895,weighted USD per task,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index
+II,Sol/L,35.9125644548588,100,0.22011754333939446,weighted USD per task,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index
+II,Sol/Max,53.8089402758824,100,1.142096342383229,weighted USD per task,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index
+II,Sol/M,47.8942122420326,100,0.47363610343910506,weighted USD per task,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index
+II,Sol/X,51.7941421673906,100,0.7326194437725491,weighted USD per task,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index
+II,Astra/H,57.6399601431962,100,2.3933678368937565,weighted USD per task,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index
+II,Astra/L,38.6282534911332,100,0.4077149403594932,weighted USD per task,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index
+II,Astra/Max,61.4582919833131,100,8.705127900525158,weighted USD per task,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index
+II,Astra/M,53.6787721354343,100,1.2046366794000396,weighted USD per task,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index
+II,Astra/X,58.9294033955331,100,3.3755261975051627,weighted USD per task,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index
+II,Luna/H,18.7714935364878,100,0.10592468312255197,weighted USD per task,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index
+II,Luna/L,8.92492523894711,100,0.00483402428209745,weighted USD per task,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index
+II,Luna/Max,24.3862418614957,100,0.27399220513206035,weighted USD per task,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index
+II,Luna/M,16.2768997184439,100,0.052368066757022366,weighted USD per task,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index
+II,Luna/X,20.5705904258077,100,0.16002329633276635,weighted USD per task,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index
+LCR,Terra/H,0.823333333333333,1,9.590477,suite USD,5.043936302914906,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning
+LCR,Terra/L,0.81,1,9.489547,suite USD,1.9075755170724824,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning
+LCR,Terra/Max,0.826666666666667,1,10.255567000000001,suite USD,25.361558765814387,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning
+LCR,Terra/M,0.806666666666667,1,9.526462,suite USD,2.9474831159620813,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning
+LCR,Terra/X,0.816666666666667,1,9.712817000000001,suite USD,8.910916962634257,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning
+LCR,Luna/H,0.793333333333333,1,0.9703947000000002,suite USD,4.291198129344713,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning
+LCR,Luna/L,0.74,1,0.9561002000000002,suite USD,2.28977670794791,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning
+LCR,Luna/Max,0.833333333333333,1,1.0187532000000001,suite USD,11.041423260442645,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning
+LCR,Luna/M,0.783333333333333,1,0.9635487000000001,suite USD,3.3681088882165153,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning
+LCR,Luna/X,0.8,1,0.9817157000000002,suite USD,5.795035939371171,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning
+Atlas,Sol/Max,0.19666666666666668,1,184.76749672477266,suite USD,1056.3325354790384,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/atlas-finance-aa
+Atlas,Astra/Max,0.29333333333333333,1,1591.7560737331191,suite USD,1974.6278038577857,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/atlas-finance-aa
+Atlas,Luna/Max,0.04333333333333334,1,85.30688044508906,suite USD,1689.470751887686,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/atlas-finance-aa
+Auto,Terra/H,0.60252646824294,1,0.04367485601252039,suite / 300 benchmark items,137.97582597746893,AA estimate,"{""violationsPerTask"": 0.8833333333333333}",,2026-12-27,https://artificialanalysis.ai/evaluations/automationbench-aa
+Auto,Terra/L,0.5290420232389582,1,0.03250891030917,suite / 300 benchmark items,95.96757348545972,AA estimate,"{""violationsPerTask"": 0.9666666666666667}",,2026-12-27,https://artificialanalysis.ai/evaluations/automationbench-aa
+Auto,Terra/Max,0.6396107987376322,1,0.06834063415432907,suite / 300 benchmark items,248.984754148402,AA estimate,"{""violationsPerTask"": 0.9266666666666666}",,2026-12-27,https://artificialanalysis.ai/evaluations/automationbench-aa
+Auto,Terra/M,0.5681270625654283,1,0.03899984872228215,suite / 300 benchmark items,115.49142797984828,AA estimate,"{""violationsPerTask"": 0.9833333333333333}",,2026-12-27,https://artificialanalysis.ai/evaluations/automationbench-aa
+Auto,Terra/X,0.6246488307042849,1,0.05101990219015371,suite / 300 benchmark items,171.54594969601766,AA estimate,"{""violationsPerTask"": 0.9233333333333333}",,2026-12-27,https://artificialanalysis.ai/evaluations/automationbench-aa
+Auto,Sol/H,0.6740991296166249,1,0.07508998090179296,suite / 300 benchmark items,120.69036539293761,AA estimate,"{""violationsPerTask"": 0.5966666666666667}",,2026-12-27,https://artificialanalysis.ai/evaluations/automationbench-aa
+Auto,Sol/L,0.528320146522193,1,0.04597949526324029,suite / 300 benchmark items,73.59109562293855,AA estimate,"{""violationsPerTask"": 0.7466666666666667}",,2026-12-27,https://artificialanalysis.ai/evaluations/automationbench-aa
+Auto,Sol/Max,0.6886842484129693,1,0.09534481414640701,suite / 300 benchmark items,172.04698636174894,AA estimate,"{""violationsPerTask"": 0.5566666666666666}",,2026-12-27,https://artificialanalysis.ai/evaluations/automationbench-aa
+Auto,Sol/M,0.6472630344970681,1,0.06582107916163898,suite / 300 benchmark items,107.60894052433743,AA estimate,"{""violationsPerTask"": 0.6466666666666666}",,2026-12-27,https://artificialanalysis.ai/evaluations/automationbench-aa
+Auto,Sol/X,0.6857839619599372,1,0.08446079722824655,suite / 300 benchmark items,140.37524461912813,AA estimate,"{""violationsPerTask"": 0.5066666666666667}",,2026-12-27,https://artificialanalysis.ai/evaluations/automationbench-aa
+Auto,Astra/H,0.7767742193516664,1,0.279642359774803,suite / 300 benchmark items,146.16718638034058,AA estimate,"{""violationsPerTask"": 0.39}",,2026-12-27,https://artificialanalysis.ai/evaluations/automationbench-aa
+Auto,Astra/L,0.6096409049312458,1,0.17462396078780246,suite / 300 benchmark items,95.66815685155204,AA estimate,"{""violationsPerTask"": 0.64}",,2026-12-27,https://artificialanalysis.ai/evaluations/automationbench-aa
+Auto,Astra/Max,0.8237855095327627,1,0.47831106640083704,suite / 300 benchmark items,280.17265899859535,AA estimate,"{""violationsPerTask"": 0.32666666666666666}",,2026-12-27,https://artificialanalysis.ai/evaluations/automationbench-aa
+Auto,Astra/M,0.7126716234306852,1,0.21312821554425104,suite / 300 benchmark items,118.89705352017594,AA estimate,"{""violationsPerTask"": 0.5133333333333333}",,2026-12-27,https://artificialanalysis.ai/evaluations/automationbench-aa
+Auto,Astra/X,0.8004788413856225,1,0.3521415626572657,suite / 300 benchmark items,200.32859552335037,AA estimate,"{""violationsPerTask"": 0.36333333333333334}",,2026-12-27,https://artificialanalysis.ai/evaluations/automationbench-aa
+Auto,Luna/H,0.3864960769164946,1,0.00649993312108213,suite / 300 benchmark items,123.22892609813091,AA estimate,"{""violationsPerTask"": 1.2866666666666666}",,2026-12-27,https://artificialanalysis.ai/evaluations/automationbench-aa
+Auto,Luna/L,0.14025529584340252,1,0.002248381179204595,suite / 300 benchmark items,32.791061690758774,AA estimate,"{""violationsPerTask"": 1.2966666666666666}",,2026-12-27,https://artificialanalysis.ai/evaluations/automationbench-aa
+Auto,Luna/Max,0.4589757747272172,1,0.011171669872839898,suite / 300 benchmark items,225.96769102494233,AA estimate,"{""violationsPerTask"": 1.1366666666666667}",,2026-12-27,https://artificialanalysis.ai/evaluations/automationbench-aa
+Auto,Luna/M,0.3541064166634123,1,0.005367335669278855,suite / 300 benchmark items,94.1323266079286,AA estimate,"{""violationsPerTask"": 1.4633333333333334}",,2026-12-27,https://artificialanalysis.ai/evaluations/automationbench-aa
+Auto,Luna/X,0.41581914717630925,1,0.007597250762030032,suite / 300 benchmark items,137.90686526706475,AA estimate,"{""violationsPerTask"": 1.2833333333333334}",,2026-12-27,https://artificialanalysis.ai/evaluations/automationbench-aa
+Crit,Terra/H,0.768571428571429,1,0.05792549476319764,suite / 70 benchmark items,144.86394440090552,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/critpt-v2
+Crit,Terra/L,0.685714285714286,1,0.01606052615498506,suite / 70 benchmark items,38.71420698442438,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/critpt-v2
+Crit,Terra/Max,0.814285714285714,1,0.20813318355268673,suite / 70 benchmark items,500.2418448152925,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/critpt-v2
+Crit,Terra/M,0.745714285714286,1,0.03457739412894485,suite / 70 benchmark items,83.78794480036461,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/critpt-v2
+Crit,Terra/X,0.771428571428571,1,0.09789127307905889,suite / 70 benchmark items,242.45723374030538,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/critpt-v2
+Crit,Sol/H,0.777142857142857,1,0.11043056525839896,suite / 70 benchmark items,125.08493923660473,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/critpt-v2
+Crit,Sol/L,0.714285714285714,1,0.027365516315177096,suite / 70 benchmark items,31.11863330197643,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/critpt-v2
+Crit,Sol/Max,0.785714285714286,1,0.24086103047780694,suite / 70 benchmark items,289.34464132737577,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/critpt-v2
+Crit,Sol/M,0.782857142857143,1,0.06611695603904738,suite / 70 benchmark items,75.6494417107928,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/critpt-v2
+Crit,Sol/X,0.782857142857143,1,0.15280705932442518,suite / 70 benchmark items,178.0648283240427,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/critpt-v2
+Crit,Astra/H,0.831428571428571,1,0.31081151229382525,suite / 70 benchmark items,110.93643710118381,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/critpt-v2
+Crit,Astra/L,0.748571428571429,1,0.08259617230845585,suite / 70 benchmark items,29.18696265633066,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/critpt-v2
+Crit,Astra/Max,0.84,1,0.8567832473276977,suite / 70 benchmark items,352.17325479647366,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/critpt-v2
+Crit,Astra/M,0.797142857142857,1,0.15878769819673125,suite / 70 benchmark items,56.37379328675374,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/critpt-v2
+Crit,Astra/X,0.834285714285714,1,0.4622250752498417,suite / 70 benchmark items,190.68385581562188,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/critpt-v2
+Crit,Luna/H,0.534285714285714,1,0.008427312124045613,suite / 70 benchmark items,101.83268122277369,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/critpt-v2
+Crit,Luna/L,0.197142857142857,1,0.0018620999316039904,suite / 70 benchmark items,24.40168871299445,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/critpt-v2
+Crit,Luna/Max,0.651428571428571,1,0.026163815315078442,suite / 70 benchmark items,299.29352228597435,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/critpt-v2
+Crit,Luna/M,0.471428571428571,1,0.00518586029537853,suite / 70 benchmark items,65.71620030510284,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/critpt-v2
+Crit,Luna/X,0.591428571428571,1,0.011108869344302144,suite / 70 benchmark items,131.98201657187553,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/critpt-v2
+Deep,Sol/Max,1570.43977292997,1000,2120.3921356590395,suite USD,51954.681181797205,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/deeprsi
+Deep,Astra/Max,1793.92844128782,1000,10272.425949900116,suite USD,29887.299066644075,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/deeprsi
+Ops,Sol/H,0.23366159355416294,1,39.764404052886555,suite USD,12.559934777218997,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/enterprise-ops-gym-aa
+Ops,Sol/L,0.19874664279319607,1,28.912682524013533,suite USD,5.820030862407226,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/enterprise-ops-gym-aa
+Ops,Sol/Max,0.2891674127126231,1,78.81927680456084,suite USD,53.309137353536904,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/enterprise-ops-gym-aa
+Ops,Sol/M,0.21396598030438674,1,33.99512938903652,suite USD,8.165359445935769,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/enterprise-ops-gym-aa
+Ops,Sol/X,0.26320501342882724,1,54.33373694353258,suite USD,25.635646181958183,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/enterprise-ops-gym-aa
+FCgeneric,Terra/H,0.37457904040404,1,51.7244434006746,suite USD,330.54009331352086,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/frontiercode-2-0
+FCgeneric,Terra/L,0.244852272727273,1,14.078540854042526,suite USD,101.3716799961494,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/frontiercode-2-0
+FCgeneric,Terra/Max,0.42075101010101,1,170.6119560050599,suite USD,1050.8297333431237,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/frontiercode-2-0
+FCgeneric,Terra/M,0.345359343434343,1,33.98746312752567,suite USD,216.20741878984362,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/frontiercode-2-0
+FCgeneric,Terra/X,0.368595202020202,1,75.26767423781615,suite USD,470.5494629574461,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/frontiercode-2-0
+FCgeneric,Sol/H,0.40224898989899,1,86.84512222270766,suite USD,288.40263913888185,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/frontiercode-2-0
+FCgeneric,Sol/L,0.313682323232323,1,29.51007721575533,suite USD,112.48330958055175,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/frontiercode-2-0
+FCgeneric,Sol/Max,0.443797727272727,1,171.30331921189833,suite USD,616.6752177823408,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/frontiercode-2-0
+FCgeneric,Sol/M,0.413984848484848,1,60.421694744291926,suite USD,203.34731090617726,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/frontiercode-2-0
+FCgeneric,Sol/X,0.427523484848485,1,105.7945826122003,suite USD,363.06439253037973,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/frontiercode-2-0
+FCgeneric,Astra/H,0.449530050505051,1,337.4861380863022,suite USD,312.6301672775671,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/frontiercode-2-0
+FCgeneric,Astra/L,0.232504292929293,1,54.64670083181349,suite USD,73.78228070455195,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/frontiercode-2-0
+FCgeneric,Astra/Max,0.483619949494949,1,1027.1286578500967,suite USD,1232.614305482145,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/frontiercode-2-0
+FCgeneric,Astra/M,0.447755555555556,1,156.55687448590913,suite USD,161.74095617122296,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/frontiercode-2-0
+FCgeneric,Astra/X,0.446460858585859,1,495.16985871860413,suite USD,546.2543802752231,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/frontiercode-2-0
+FCgeneric,Luna/H,0.186015151515152,1,12.100283439689004,suite USD,234.673377635724,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/frontiercode-2-0
+FCgeneric,Luna/L,0.0219545454545455,1,0.9676030967569291,suite USD,23.10839216081523,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/frontiercode-2-0
+FCgeneric,Luna/Max,0.251747727272727,1,29.585143790485695,suite USD,511.18125395029597,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/frontiercode-2-0
+FCgeneric,Luna/M,0.127693181818182,1,7.43370166001022,suite USD,143.81299705776675,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/frontiercode-2-0
+FCgeneric,Luna/X,0.184238888888889,1,17.072796376485098,suite USD,289.08666862118446,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/frontiercode-2-0
+Physics,Terra/H,0.07562151830932035,1,34.86614252910935,suite USD,758.6753820070755,AA estimate,"{""passAt1"": 0.09259259259259259}",,2026-12-27,https://artificialanalysis.ai/evaluations/frontierphysics
+Physics,Terra/L,0.025449417009602196,1,8.014785682118141,suite USD,232.4642075612898,AA estimate,"{""passAt1"": 0.030864197530864196}",,2026-12-27,https://artificialanalysis.ai/evaluations/frontierphysics
+Physics,Terra/Max,0.15053942399267728,1,81.0665272022334,suite USD,1607.4066940292141,AA estimate,"{""passAt1"": 0.1728395061728395}",,2026-12-27,https://artificialanalysis.ai/evaluations/frontierphysics
+Physics,Terra/M,0.061305783005865665,1,23.949351632820104,suite USD,538.3640647514029,AA estimate,"{""passAt1"": 0.07407407407407407}",,2026-12-27,https://artificialanalysis.ai/evaluations/frontierphysics
+Physics,Terra/X,0.10217916896053271,1,40.11063957569168,suite USD,912.4250457321801,AA estimate,"{""passAt1"": 0.12345679012345678}",,2026-12-27,https://artificialanalysis.ai/evaluations/frontierphysics
+Physics,Sol/H,0.1792286761523582,1,59.888145639455104,suite USD,708.1709626999311,AA estimate,"{""passAt1"": 0.2037037037037037}",,2026-12-27,https://artificialanalysis.ai/evaluations/frontierphysics
+Physics,Sol/L,0.11101604625330452,1,29.240929401840912,suite USD,365.87588375591565,AA estimate,"{""passAt1"": 0.13580246913580246}",,2026-12-27,https://artificialanalysis.ai/evaluations/frontierphysics
+Physics,Sol/Max,0.21818146792692722,1,92.00472367584555,suite USD,1147.7821810830853,AA estimate,"{""passAt1"": 0.24074074074074073}",,2026-12-27,https://artificialanalysis.ai/evaluations/frontierphysics
+Physics,Sol/M,0.15467616077867644,1,47.946355180323394,suite USD,572.7603906700243,AA estimate,"{""passAt1"": 0.1728395061728395}",,2026-12-27,https://artificialanalysis.ai/evaluations/frontierphysics
+Physics,Sol/X,0.16687494144187384,1,62.33544712127609,suite USD,757.0005191441747,AA estimate,"{""passAt1"": 0.18518518518518517}",,2026-12-27,https://artificialanalysis.ai/evaluations/frontierphysics
+Physics,Astra/H,0.2767560622800614,1,285.8884140901449,suite USD,748.3460114487704,AA estimate,"{""passAt1"": 0.2962962962962963}",,2026-12-27,https://artificialanalysis.ai/evaluations/frontierphysics
+Physics,Astra/L,0.09346026426395417,1,49.493924797939684,suite USD,202.58233226319697,AA estimate,"{""passAt1"": 0.11728395061728394}",,2026-12-27,https://artificialanalysis.ai/evaluations/frontierphysics
+Physics,Astra/Max,0.35176079746068534,1,1122.304461644897,suite USD,2153.2302624228196,AA estimate,"{""passAt1"": 0.37037037037037035}",,2026-12-27,https://artificialanalysis.ai/evaluations/frontierphysics
+Physics,Astra/M,0.24998224409659678,1,144.76089617243292,suite USD,449.5541540325612,AA estimate,"{""passAt1"": 0.2777777777777778}",,2026-12-27,https://artificialanalysis.ai/evaluations/frontierphysics
+Physics,Astra/X,0.2906811028431818,1,395.0326583474595,suite USD,1078.9878879113598,AA estimate,"{""passAt1"": 0.30864197530864196}",,2026-12-27,https://artificialanalysis.ai/evaluations/frontierphysics
+Physics,Luna/H,0.027071558490041843,1,12.620007904328295,suite USD,727.0901041484731,AA estimate,"{""passAt1"": 0.030864197530864196}",,2026-12-27,https://artificialanalysis.ai/evaluations/frontierphysics
+Physics,Luna/L,0,1,0.31295555082307247,suite USD,42.10532406476673,AA estimate,"{""passAt1"": 0}",,2026-12-27,https://artificialanalysis.ai/evaluations/frontierphysics
+Physics,Luna/Max,0.031456951128584744,1,37.70180333913824,suite USD,1405.184415986443,AA estimate,"{""passAt1"": 0.037037037037037035}",,2026-12-27,https://artificialanalysis.ai/evaluations/frontierphysics
+Physics,Luna/M,0.0185220455453109,1,4.369326905811224,suite USD,375.1604297150801,AA estimate,"{""passAt1"": 0.024691358024691357}",,2026-12-27,https://artificialanalysis.ai/evaluations/frontierphysics
+Physics,Luna/X,0.030065621936666242,1,14.649931099393132,suite USD,809.300482275968,AA estimate,"{""passAt1"": 0.037037037037037035}",,2026-12-27,https://artificialanalysis.ai/evaluations/frontierphysics
+PhysicsPass,Terra/H,0.09259259259259259,1,34.86614252910935,suite USD,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/frontierphysics
+PhysicsPass,Terra/L,0.030864197530864196,1,8.014785682118141,suite USD,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/frontierphysics
+PhysicsPass,Terra/Max,0.1728395061728395,1,81.0665272022334,suite USD,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/frontierphysics
+PhysicsPass,Terra/M,0.07407407407407407,1,23.949351632820104,suite USD,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/frontierphysics
+PhysicsPass,Terra/X,0.12345679012345678,1,40.11063957569168,suite USD,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/frontierphysics
+PhysicsPass,Sol/H,0.2037037037037037,1,59.888145639455104,suite USD,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/frontierphysics
+PhysicsPass,Sol/L,0.13580246913580246,1,29.240929401840912,suite USD,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/frontierphysics
+PhysicsPass,Sol/Max,0.24074074074074073,1,92.00472367584555,suite USD,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/frontierphysics
+PhysicsPass,Sol/M,0.1728395061728395,1,47.946355180323394,suite USD,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/frontierphysics
+PhysicsPass,Sol/X,0.18518518518518517,1,62.33544712127609,suite USD,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/frontierphysics
+PhysicsPass,Astra/H,0.2962962962962963,1,285.8884140901449,suite USD,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/frontierphysics
+PhysicsPass,Astra/L,0.11728395061728394,1,49.493924797939684,suite USD,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/frontierphysics
+PhysicsPass,Astra/Max,0.37037037037037035,1,1122.304461644897,suite USD,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/frontierphysics
+PhysicsPass,Astra/M,0.2777777777777778,1,144.76089617243292,suite USD,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/frontierphysics
+PhysicsPass,Astra/X,0.30864197530864196,1,395.0326583474595,suite USD,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/frontierphysics
+PhysicsPass,Luna/H,0.030864197530864196,1,12.620007904328295,suite USD,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/frontierphysics
+PhysicsPass,Luna/L,0,1,0.31295555082307247,suite USD,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/frontierphysics
+PhysicsPass,Luna/Max,0.037037037037037035,1,37.70180333913824,suite USD,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/frontierphysics
+PhysicsPass,Luna/M,0.024691358024691357,1,4.369326905811224,suite USD,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/frontierphysics
+PhysicsPass,Luna/X,0.037037037037037035,1,14.649931099393132,suite USD,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/frontierphysics
+GDP,Terra/H,0.42,1,0.05080161528902691,suite / 100 benchmark items,49.25686710062306,AA estimate,"{""macroCriterionPassRate"": 0.8284993429174428}",,2026-12-27,https://artificialanalysis.ai/evaluations/gdp-pdf
+GDP,Terra/L,0.37,1,0.022627502966293074,suite / 100 benchmark items,20.17199670288163,AA estimate,"{""macroCriterionPassRate"": 0.7983270550108413}",,2026-12-27,https://artificialanalysis.ai/evaluations/gdp-pdf
+GDP,Terra/Max,0.426,1,0.13908468045079622,suite / 100 benchmark items,212.91116407661005,AA estimate,"{""macroCriterionPassRate"": 0.8430237328230914}",,2026-12-27,https://artificialanalysis.ai/evaluations/gdp-pdf
+GDP,Terra/M,0.418,1,0.036618694958730186,suite / 100 benchmark items,31.098492987691568,AA estimate,"{""macroCriterionPassRate"": 0.8193596129233583}",,2026-12-27,https://artificialanalysis.ai/evaluations/gdp-pdf
+GDP,Terra/X,0.41,1,0.07655427560912113,suite / 100 benchmark items,90.65645507006813,AA estimate,"{""macroCriterionPassRate"": 0.8260263718229642}",,2026-12-27,https://artificialanalysis.ai/evaluations/gdp-pdf
+GDP,Sol/H,0.428,1,0.09008107719625834,suite / 100 benchmark items,35.804880008173,AA estimate,"{""macroCriterionPassRate"": 0.8516518186364869}",,2026-12-27,https://artificialanalysis.ai/evaluations/gdp-pdf
+GDP,Sol/L,0.4,1,0.03325246776751341,suite / 100 benchmark items,17.487978589031446,AA estimate,"{""macroCriterionPassRate"": 0.8263453192976431}",,2026-12-27,https://artificialanalysis.ai/evaluations/gdp-pdf
+GDP,Sol/Max,0.448,1,0.1552357017403572,suite / 100 benchmark items,88.72800500783016,AA estimate,"{""macroCriterionPassRate"": 0.8562557776518512}",,2026-12-27,https://artificialanalysis.ai/evaluations/gdp-pdf
+GDP,Sol/M,0.412,1,0.06317191902693597,suite / 100 benchmark items,25.661587691622156,AA estimate,"{""macroCriterionPassRate"": 0.8450277506774047}",,2026-12-27,https://artificialanalysis.ai/evaluations/gdp-pdf
+GDP,Sol/X,0.452,1,0.11939013501127177,suite / 100 benchmark items,54.522186147889634,AA estimate,"{""macroCriterionPassRate"": 0.8575986514451714}",,2026-12-27,https://artificialanalysis.ai/evaluations/gdp-pdf
+GDP,Astra/H,0.458,1,0.34560887635991683,suite / 100 benchmark items,47.540805756209,AA estimate,"{""macroCriterionPassRate"": 0.8751902713432236}",,2026-12-27,https://artificialanalysis.ai/evaluations/gdp-pdf
+GDP,Astra/L,0.422,1,0.14481671811416977,suite / 100 benchmark items,42.16173007179665,AA estimate,"{""macroCriterionPassRate"": 0.8666952923097038}",,2026-12-27,https://artificialanalysis.ai/evaluations/gdp-pdf
+GDP,Astra/Max,0.476,1,0.8024041646723009,suite / 100 benchmark items,151.1957532404269,AA estimate,"{""macroCriterionPassRate"": 0.8669707029492039}",,2026-12-27,https://artificialanalysis.ai/evaluations/gdp-pdf
+GDP,Astra/M,0.452,1,0.20434045916609697,suite / 100 benchmark items,44.5292887259839,AA estimate,"{""macroCriterionPassRate"": 0.875181476170165}",,2026-12-27,https://artificialanalysis.ai/evaluations/gdp-pdf
+GDP,Astra/X,0.47,1,0.5038500507553908,suite / 100 benchmark items,75.87188748145796,AA estimate,"{""macroCriterionPassRate"": 0.8687276286661079}",,2026-12-27,https://artificialanalysis.ai/evaluations/gdp-pdf
+GDP,Luna/H,0.298,1,0.009854293839936573,suite / 100 benchmark items,64.93038167006264,AA estimate,"{""macroCriterionPassRate"": 0.7685978378456748}",,2026-12-27,https://artificialanalysis.ai/evaluations/gdp-pdf
+GDP,Luna/L,0.112,1,0.0022976906525464776,suite / 100 benchmark items,12.32415440614178,AA estimate,"{""macroCriterionPassRate"": 0.5954412815730883}",,2026-12-27,https://artificialanalysis.ai/evaluations/gdp-pdf
+GDP,Luna/Max,0.394,1,0.02632554348021803,suite / 100 benchmark items,184.55781578591169,AA estimate,"{""macroCriterionPassRate"": 0.8030839970265363}",,2026-12-27,https://artificialanalysis.ai/evaluations/gdp-pdf
+GDP,Luna/M,0.266,1,0.006046853502388898,suite / 100 benchmark items,36.37962341978303,AA estimate,"{""macroCriterionPassRate"": 0.7489977715890214}",,2026-12-27,https://artificialanalysis.ai/evaluations/gdp-pdf
+GDP,Luna/X,0.352,1,0.013426859570422429,suite / 100 benchmark items,89.28138344160567,AA estimate,"{""macroCriterionPassRate"": 0.7975874129447076}",,2026-12-27,https://artificialanalysis.ai/evaluations/gdp-pdf
+GDPchecks,Terra/H,0.8284993429174428,1,0.05080161528902691,suite / 100 benchmark items,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/gdp-pdf
+GDPchecks,Terra/L,0.7983270550108413,1,0.022627502966293074,suite / 100 benchmark items,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/gdp-pdf
+GDPchecks,Terra/Max,0.8430237328230914,1,0.13908468045079622,suite / 100 benchmark items,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/gdp-pdf
+GDPchecks,Terra/M,0.8193596129233583,1,0.036618694958730186,suite / 100 benchmark items,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/gdp-pdf
+GDPchecks,Terra/X,0.8260263718229642,1,0.07655427560912113,suite / 100 benchmark items,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/gdp-pdf
+GDPchecks,Sol/H,0.8516518186364869,1,0.09008107719625834,suite / 100 benchmark items,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/gdp-pdf
+GDPchecks,Sol/L,0.8263453192976431,1,0.03325246776751341,suite / 100 benchmark items,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/gdp-pdf
+GDPchecks,Sol/Max,0.8562557776518512,1,0.1552357017403572,suite / 100 benchmark items,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/gdp-pdf
+GDPchecks,Sol/M,0.8450277506774047,1,0.06317191902693597,suite / 100 benchmark items,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/gdp-pdf
+GDPchecks,Sol/X,0.8575986514451714,1,0.11939013501127177,suite / 100 benchmark items,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/gdp-pdf
+GDPchecks,Astra/H,0.8751902713432236,1,0.34560887635991683,suite / 100 benchmark items,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/gdp-pdf
+GDPchecks,Astra/L,0.8666952923097038,1,0.14481671811416977,suite / 100 benchmark items,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/gdp-pdf
+GDPchecks,Astra/Max,0.8669707029492039,1,0.8024041646723009,suite / 100 benchmark items,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/gdp-pdf
+GDPchecks,Astra/M,0.875181476170165,1,0.20434045916609697,suite / 100 benchmark items,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/gdp-pdf
+GDPchecks,Astra/X,0.8687276286661079,1,0.5038500507553908,suite / 100 benchmark items,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/gdp-pdf
+GDPchecks,Luna/H,0.7685978378456748,1,0.009854293839936573,suite / 100 benchmark items,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/gdp-pdf
+GDPchecks,Luna/L,0.5954412815730883,1,0.0022976906525464776,suite / 100 benchmark items,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/gdp-pdf
+GDPchecks,Luna/Max,0.8030839970265363,1,0.02632554348021803,suite / 100 benchmark items,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/gdp-pdf
+GDPchecks,Luna/M,0.7489977715890214,1,0.006046853502388898,suite / 100 benchmark items,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/gdp-pdf
+GDPchecks,Luna/X,0.7975874129447076,1,0.013426859570422429,suite / 100 benchmark items,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/gdp-pdf
+GDPval,Terra/H,1354.12,1000,35.856031066580236,suite USD,226.89108725805863,AA estimate,,"[1332.55, 1375.7]",2026-12-27,https://artificialanalysis.ai/evaluations/gdpval-aa
+GDPval,Terra/L,1210.49,1000,9.934863897010908,suite USD,75.48278092964738,AA estimate,,"[1188.55, 1232.44]",2026-12-27,https://artificialanalysis.ai/evaluations/gdpval-aa
+GDPval,Terra/Max,1480.53,1000,110.82948873507328,suite USD,673.7921707733592,AA estimate,,"[1459, 1502.05]",2026-12-27,https://artificialanalysis.ai/evaluations/gdpval-aa
+GDPval,Terra/M,1328.81,1000,23.54506778085515,suite USD,147.49808298722695,AA estimate,,"[1307.51, 1350.11]",2026-12-27,https://artificialanalysis.ai/evaluations/gdpval-aa
+GDPval,Terra/X,1417.63,1000,57.912574833778955,suite USD,362.367374289527,AA estimate,,"[1396.43, 1438.83]",2026-12-27,https://artificialanalysis.ai/evaluations/gdpval-aa
+GDPval,Sol/Max,1551.76,1000,183.2498626680709,suite USD,579.3514551788714,AA estimate,,"[1530.47, 1573.05]",2026-12-27,https://artificialanalysis.ai/evaluations/gdpval-aa
+GDPval,Luna/H,1358.25,1000,7.018374887701427,suite USD,197.73459914910353,AA estimate,,"[1338.14, 1378.37]",2026-12-27,https://artificialanalysis.ai/evaluations/gdpval-aa
+GDPval,Luna/L,1045.97,1000,0.8345319672957123,suite USD,37.11245440666525,AA estimate,,"[1024.94, 1066.99]",2026-12-27,https://artificialanalysis.ai/evaluations/gdpval-aa
+GDPval,Luna/Max,1451.44,1000,19.65787656054401,suite USD,446.8247749892299,AA estimate,,"[1432.5, 1470.38]",2026-12-27,https://artificialanalysis.ai/evaluations/gdpval-aa
+GDPval,Luna/M,1277.01,1000,3.7259461784616654,suite USD,122.16540745227782,AA estimate,,"[1257.26, 1296.77]",2026-12-27,https://artificialanalysis.ai/evaluations/gdpval-aa
+GDPval,Luna/X,1383.91,1000,10.057385461608703,suite USD,244.86647502138288,AA estimate,,"[1364.08, 1403.74]",2026-12-27,https://artificialanalysis.ai/evaluations/gdpval-aa
+Harvey,Sol/H,0.058333333333333334,1,1.0301585606637933,suite / 120 benchmark items,539.1093116090705,AA estimate,"{""hallucinationsPerTask"": 0.025, ""criteriaPass"": 0.894031727606887, ""ungatedAverageAllPass"": 0.06111111111111111}",,2026-12-27,https://artificialanalysis.ai/evaluations/harvey-lab-aa
+Harvey,Sol/L,0.030555555555555555,1,0.24568833823626424,suite / 120 benchmark items,152.5139353672231,AA estimate,"{""hallucinationsPerTask"": 0.09166666666666666, ""criteriaPass"": 0.825159605339524, ""ungatedAverageAllPass"": 0.030555555555555555}",,2026-12-27,https://artificialanalysis.ai/evaluations/harvey-lab-aa
+Harvey,Sol/Max,0.1111111111111111,1,1.9184484550167669,suite / 120 benchmark items,1047.4637454932488,AA estimate,"{""hallucinationsPerTask"": 0.05, ""criteriaPass"": 0.915457535306636, ""ungatedAverageAllPass"": 0.1111111111111111}",,2026-12-27,https://artificialanalysis.ai/evaluations/harvey-lab-aa
+Harvey,Sol/M,0.05,1,0.7134679025076991,suite / 120 benchmark items,388.93874562700233,AA estimate,"{""hallucinationsPerTask"": 0.05, ""criteriaPass"": 0.88358483265622, ""ungatedAverageAllPass"": 0.05277777777777778}",,2026-12-27,https://artificialanalysis.ai/evaluations/harvey-lab-aa
+Harvey,Sol/X,0.06111111111111111,1,1.2253130314630631,suite / 120 benchmark items,639.3447824235378,AA estimate,"{""hallucinationsPerTask"": 0.03333333333333333, ""criteriaPass"": 0.90080286322306, ""ungatedAverageAllPass"": 0.06944444444444443}",,2026-12-27,https://artificialanalysis.ai/evaluations/harvey-lab-aa
+Harvey,Astra/Max,0.175,1,14.241103427950389,suite / 120 benchmark items,1999.4123896380627,AA estimate,"{""hallucinationsPerTask"": 0.125, ""criteriaPass"": 0.935674211646353, ""ungatedAverageAllPass"": 0.175}",,2026-12-27,https://artificialanalysis.ai/evaluations/harvey-lab-aa
+Harvey,Luna/Max,0.03333333333333333,1,0.26826060268099483,suite / 120 benchmark items,769.2980078752578,AA estimate,"{""hallucinationsPerTask"": 0.375, ""criteriaPass"": 0.860466241052428, ""ungatedAverageAllPass"": 0.03888888888888888}",,2026-12-27,https://artificialanalysis.ai/evaluations/harvey-lab-aa
+HarveyCriteria,Sol/H,0.894031727606887,1,1.0301585606637933,suite / 120 benchmark items,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/harvey-lab-aa
+HarveyCriteria,Sol/L,0.825159605339524,1,0.24568833823626424,suite / 120 benchmark items,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/harvey-lab-aa
+HarveyCriteria,Sol/Max,0.915457535306636,1,1.9184484550167669,suite / 120 benchmark items,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/harvey-lab-aa
+HarveyCriteria,Sol/M,0.88358483265622,1,0.7134679025076991,suite / 120 benchmark items,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/harvey-lab-aa
+HarveyCriteria,Sol/X,0.90080286322306,1,1.2253130314630631,suite / 120 benchmark items,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/harvey-lab-aa
+HarveyCriteria,Astra/Max,0.935674211646353,1,14.241103427950389,suite / 120 benchmark items,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/harvey-lab-aa
+HarveyCriteria,Luna/Max,0.860466241052428,1,0.26826060268099483,suite / 120 benchmark items,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/harvey-lab-aa
+Health,Sol/H,0.5319386065272603,1,0.0058474315999999995,suite / 5000 benchmark items,8.250916500529673,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/healthbench
+Health,Sol/L,0.5302431006238497,1,0.0030791836000000003,suite / 5000 benchmark items,4.330420352027563,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/healthbench
+Health,Sol/Max,0.5391563103957766,1,0.0316353896,suite / 5000 benchmark items,47.63740410809848,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/healthbench
+Health,Sol/M,0.530917359549045,1,0.0036374755999999996,suite / 5000 benchmark items,5.073112944224051,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/healthbench
+Health,Sol/X,0.5325418389215647,1,0.011556229599999999,suite / 5000 benchmark items,16.821035862863067,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/healthbench
+Health,Astra/Max,0.5346918077139737,1,0.1102052864,suite / 5000 benchmark items,57.590007603168964,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/healthbench
+Health,Luna/Max,0.5457844450559368,1,0.0017455377600000001,suite / 5000 benchmark items,25.320675895018283,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/healthbench
+HLE,Terra/H,0.354,1,18.256048,suite USD,56.497380632213,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/hle-diamond
+HLE,Terra/L,0.249,1,3.1445479999999995,suite USD,8.464550687582172,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/hle-diamond
+HLE,Terra/Max,0.473,1,146.503118,suite USD,449.85491835463824,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/hle-diamond
+HLE,Terra/M,0.313,1,8.961993,suite USD,26.29789728429886,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/hle-diamond
+HLE,Terra/X,0.423,1,41.241617999999995,suite USD,129.40004906051917,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/hle-diamond
+HLE,Sol/H,0.583,1,42.190006,suite USD,61.00894658730593,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/hle-diamond
+HLE,Sol/L,0.345,1,4.508686,suite USD,5.037965602884138,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/hle-diamond
+HLE,Sol/Max,0.64,1,148.88130600000002,suite USD,224.48792776344484,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/hle-diamond
+HLE,Sol/M,0.507,1,18.721756,suite USD,26.62309327646235,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/hle-diamond
+HLE,Sol/X,0.618,1,75.98738600000001,suite USD,111.78481154831249,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/hle-diamond
+HLE,Astra/H,0.66,1,114.298304,suite USD,54.00437726840871,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/hle-diamond
+HLE,Astra/L,0.459,1,19.677903999999998,suite USD,7.5234169510515265,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/hle-diamond
+HLE,Astra/Max,0.739,1,583.557064,suite USD,305.7579132992181,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/hle-diamond
+HLE,Astra/M,0.562,1,44.445664,suite USD,19.575267077623778,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/hle-diamond
+HLE,Astra/X,0.691,1,224.128984,suite USD,120.2991549763468,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/hle-diamond
+HLE,Luna/H,0.156,1,3.6252272999999997,suite USD,56.44680940154324,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/hle-diamond
+HLE,Luna/L,0.102,1,0.5290163,suite USD,8.322871342994958,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/hle-diamond
+HLE,Luna/Max,0.222,1,14.8947557,suite USD,217.09991713507492,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/hle-diamond
+HLE,Luna/M,0.151,1,1.7238493000000001,suite USD,27.63419123724207,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/hle-diamond
+HLE,Luna/X,0.189,1,6.1972267,suite USD,92.57468205460484,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/hle-diamond
+MKA,Terra/Max,0.43755021366952485,1,130.79740714324095,suite USD,727.4668718047482,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/mka
+MKA,Astra/Max,0.558185058654245,1,1773.5405380333762,suite USD,1250.4579756552155,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/mka
+MKA,Luna/Max,0.3675354471188268,1,46.646489884034956,suite USD,796.9238657215625,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/mka
+MLCR,Terra/Max,0.305555555555556,1,3.837252,suite USD,74.40833996050007,AA estimate,"{""accuracy"": 0.9833333333333333, ""completeness"": 0.3055555555555556}",,2026-12-27,https://artificialanalysis.ai/evaluations/mlcr-aa
+MLCR,Sol/H,0.338888888888889,1,5.058434,suite USD,6.9363050602279275,AA estimate,"{""accuracy"": 0.9611111111111111, ""completeness"": 0.3388888888888889}",,2026-12-27,https://artificialanalysis.ai/evaluations/mlcr-aa
+MLCR,Sol/L,0.322222222222222,1,4.944064,suite USD,4.300446812530554,AA estimate,"{""accuracy"": 0.9333333333333333, ""completeness"": 0.3277777777777778}",,2026-12-27,https://artificialanalysis.ai/evaluations/mlcr-aa
+MLCR,Sol/Max,0.372222222222222,1,6.513514,suite USD,43.95975678910921,AA estimate,"{""accuracy"": 0.9888888888888889, ""completeness"": 0.37777777777777777}",,2026-12-27,https://artificialanalysis.ai/evaluations/mlcr-aa
+MLCR,Sol/M,0.316666666666667,1,4.968264,suite USD,4.807171460215571,AA estimate,"{""accuracy"": 0.95, ""completeness"": 0.31666666666666665}",,2026-12-27,https://artificialanalysis.ai/evaluations/mlcr-aa
+MLCR,Sol/X,0.35,1,5.377694,suite USD,14.921850444474948,AA estimate,"{""accuracy"": 0.9666666666666667, ""completeness"": 0.35}",,2026-12-27,https://artificialanalysis.ai/evaluations/mlcr-aa
+MLCR,Astra/Max,0.411111111111111,1,23.713056,suite USD,40.48735809622833,AA estimate,"{""accuracy"": 0.9722222222222222, ""completeness"": 0.4222222222222222}",,2026-12-27,https://artificialanalysis.ai/evaluations/mlcr-aa
+MLCR,Luna/H,0.194444444444444,1,0.2654347,suite USD,6.991874591278294,AA estimate,"{""accuracy"": 0.8555555555555555, ""completeness"": 0.23333333333333334}",,2026-12-27,https://artificialanalysis.ai/evaluations/mlcr-aa
+MLCR,Luna/L,0.188888888888889,1,0.2486757,suite USD,2.898895914411206,AA estimate,"{""accuracy"": 0.75, ""completeness"": 0.20555555555555555}",,2026-12-27,https://artificialanalysis.ai/evaluations/mlcr-aa
+MLCR,Luna/Max,0.261111111111111,1,0.34504619999999997,suite USD,25.87960140855348,AA estimate,"{""accuracy"": 0.8888888888888888, ""completeness"": 0.2777777777777778}",,2026-12-27,https://artificialanalysis.ai/evaluations/mlcr-aa
+MLCR,Luna/M,0.183333333333333,1,0.2570182,suite USD,5.009315570709972,AA estimate,"{""accuracy"": 0.7944444444444444, ""completeness"": 0.21666666666666667}",,2026-12-27,https://artificialanalysis.ai/evaluations/mlcr-aa
+MLCR,Luna/X,0.205555555555556,1,0.2786572,suite USD,9.98433585657187,AA estimate,"{""accuracy"": 0.8666666666666667, ""completeness"": 0.2388888888888889}",,2026-12-27,https://artificialanalysis.ai/evaluations/mlcr-aa
+MMMU,Terra/H,0.838150289017341,1,4.154652,suite USD,5.850029634822006,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/mmmu-pro
+MMMU,Terra/L,0.82485549132948,1,2.0384320000000002,suite USD,2.0339706479893036,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/mmmu-pro
+MMMU,Terra/Max,0.846820809248555,1,25.456277,suite USD,43.59995262353582,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/mmmu-pro
+MMMU,Terra/M,0.827745664739884,1,2.845637,suite USD,3.373617433580193,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/mmmu-pro
+MMMU,Terra/X,0.838150289017341,1,7.751517,suite USD,12.439482749949315,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/mmmu-pro
+MMMU,Astra/H,0.871676300578035,1,23.390176,suite USD,4.401938855587811,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/mmmu-pro
+MMMU,Astra/L,0.855491329479769,1,17.619016000000002,suite USD,2.884343756754485,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/mmmu-pro
+MMMU,Astra/Max,0.884971098265896,1,67.664016,suite USD,18.231033063662252,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/mmmu-pro
+MMMU,Astra/M,0.857225433526012,1,19.205336000000003,suite USD,3.2281539421412018,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/mmmu-pro
+MMMU,Astra/X,0.877456647398844,1,30.244096,suite USD,7.063663301503976,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/mmmu-pro
+MMMU,Luna/H,0.77514450867052,1,1.0100082,suite USD,8.338964189946891,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/mmmu-pro
+MMMU,Luna/L,0.759537572254335,1,0.3815292,suite USD,2.916896008343227,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/mmmu-pro
+MMMU,Luna/Max,0.796531791907514,1,3.5344815,suite USD,29.061670688323904,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/mmmu-pro
+MMMU,Luna/M,0.778612716763006,1,0.6532427,suite USD,5.326151729751115,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/mmmu-pro
+MMMU,Luna/X,0.797109826589595,1,1.4254247,suite USD,11.565167364611131,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/mmmu-pro
+OI,Terra/H,27.7666666666667,200,8.856584999999999,suite USD,9.078935614834862,AA estimate,"{""hallucinationRate"": 0.3697850821744627, ""accuracy"": 0.4726666666666667}",,2026-12-27,https://artificialanalysis.ai/evaluations/omniscience
+OI,Terra/L,22.9333333333333,200,2.3587049999999996,suite USD,2.249713154608125,AA estimate,"{""hallucinationRate"": 0.41579914268218005, ""accuracy"": 0.45566666666666666}",,2026-12-27,https://artificialanalysis.ai/evaluations/omniscience
+OI,Terra/Max,29.5666666666667,200,127.543949,suite USD,130.74764428682352,AA estimate,"{""hallucinationRate"": 0.3450031826861871, ""accuracy"": 0.47633333333333333}",,2026-12-27,https://artificialanalysis.ai/evaluations/omniscience
+OI,Terra/M,26.6,200,4.867745,suite USD,4.744407230858033,AA estimate,"{""hallucinationRate"": 0.39632213062777427, ""accuracy"": 0.47433333333333333}",,2026-12-27,https://artificialanalysis.ai/evaluations/omniscience
+OI,Terra/X,28.9333333333333,200,23.806435,suite USD,24.904877841427147,AA estimate,"{""hallucinationRate"": 0.36754329698524696, ""accuracy"": 0.48033333333333333}",,2026-12-27,https://artificialanalysis.ai/evaluations/omniscience
+OI,Sol/H,38.3,200,19.849592,suite USD,9.505142279572246,AA estimate,"{""hallucinationRate"": 0.5998271391529818, ""accuracy"": 0.6143333333333333}",,2026-12-27,https://artificialanalysis.ai/evaluations/omniscience
+OI,Sol/L,24.7666666666667,200,1.6127019999999999,suite USD,0.45846525259370385,AA estimate,"{""hallucinationRate"": 0.6583394562821455, ""accuracy"": 0.5463333333333333}",,2026-12-27,https://artificialanalysis.ai/evaluations/omniscience
+OI,Sol/Max,40.3666666666667,200,158.506802,suite USD,79.99303744015887,AA estimate,"{""hallucinationRate"": 0.5543006081668115, ""accuracy"": 0.6163333333333333}",,2026-12-27,https://artificialanalysis.ai/evaluations/omniscience
+OI,Sol/M,34.2,200,6.361532,suite USD,2.865064005603183,AA estimate,"{""hallucinationRate"": 0.6114285714285714, ""accuracy"": 0.5916666666666667}",,2026-12-27,https://artificialanalysis.ai/evaluations/omniscience
+OI,Sol/X,38.6,200,59.173232,suite USD,29.152730639593184,AA estimate,"{""hallucinationRate"": 0.5623409669211196, ""accuracy"": 0.607}",,2026-12-27,https://artificialanalysis.ai/evaluations/omniscience
+OI,Astra/H,43.1,200,48.501808,suite USD,7.516180135167577,AA estimate,"{""hallucinationRate"": 0.5295698924731183, ""accuracy"": 0.628}",,2026-12-27,https://artificialanalysis.ai/evaluations/omniscience
+OI,Astra/L,37.5,200,7.940528,suite USD,0.8647314622085396,AA estimate,"{""hallucinationRate"": 0.5120967741935484, ""accuracy"": 0.5866666666666667}",,2026-12-27,https://artificialanalysis.ai/evaluations/omniscience
+OI,Astra/Max,43.2,200,617.6718079999999,suite USD,108.32527992433397,AA estimate,"{""hallucinationRate"": 0.6400384985563041, ""accuracy"": 0.6536666666666666}",,2026-12-27,https://artificialanalysis.ai/evaluations/omniscience
+OI,Astra/M,40.6333333333333,200,14.759528000000001,suite USD,1.9639131795091034,AA estimate,"{""hallucinationRate"": 0.5004212299915753, ""accuracy"": 0.6043333333333333}",,2026-12-27,https://artificialanalysis.ai/evaluations/omniscience
+OI,Astra/X,44.9,200,120.604048,suite USD,21.54946948210899,AA estimate,"{""hallucinationRate"": 0.5818181818181818, ""accuracy"": 0.6516666666666666}",,2026-12-27,https://artificialanalysis.ai/evaluations/omniscience
+OI,Luna/H,-12.8,200,1.7201935,suite USD,8.896183103336119,AA estimate,"{""hallucinationRate"": 0.8491803278688524, ""accuracy"": 0.39}",,2026-12-27,https://artificialanalysis.ai/evaluations/omniscience
+OI,Luna/L,-18.1,200,0.5353819999999999,suite USD,2.97951524804538,AA estimate,"{""hallucinationRate"": 0.8482003129890454, ""accuracy"": 0.361}",,2026-12-27,https://artificialanalysis.ai/evaluations/omniscience
+OI,Luna/Max,-8.26666666666667,200,7.031279,suite USD,34.130310527042,AA estimate,"{""hallucinationRate"": 0.7934842628382109, ""accuracy"": 0.3963333333333333}",,2026-12-27,https://artificialanalysis.ai/evaluations/omniscience
+OI,Luna/M,-13.5666666666667,200,1.083902,suite USD,5.813729203778046,AA estimate,"{""hallucinationRate"": 0.8526373028820011, ""accuracy"": 0.387}",,2026-12-27,https://artificialanalysis.ai/evaluations/omniscience
+OI,Luna/X,-12.9666666666667,200,2.6556165,suite USD,13.177848978086432,AA estimate,"{""hallucinationRate"": 0.8398479913137894, ""accuracy"": 0.386}",,2026-12-27,https://artificialanalysis.ai/evaluations/omniscience
+Sci,Terra/H,0.333333333333333,1,43.06040965296748,suite USD,609.4454804388889,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/terminal-bench-science
+Sci,Terra/L,0.0761904761904762,1,8.215945528508238,suite USD,140.2264730961535,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/terminal-bench-science
+Sci,Terra/Max,0.580952380952381,1,198.3812566120834,suite USD,2120.9544844759803,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/terminal-bench-science
+Sci,Terra/M,0.247619047619048,1,26.483517660928854,suite USD,391.42858631360036,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/terminal-bench-science
+Sci,Terra/X,0.419047619047619,1,72.80088859990374,suite USD,968.3471329617269,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/terminal-bench-science
+Sci,Sol/H,0.676190476190476,1,103.47871968858414,suite USD,789.8813957264665,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/terminal-bench-science
+Sci,Sol/L,0.371428571428571,1,28.57943446236882,suite USD,233.3935567911631,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/terminal-bench-science
+Sci,Sol/Max,0.676190476190476,1,171.72972353854846,suite USD,1454.2665529249687,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/terminal-bench-science
+Sci,Sol/M,0.604761904761905,1,72.10009059855118,suite USD,554.1763711592156,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/terminal-bench-science
+Sci,Sol/X,0.666666666666667,1,104.13609648819185,suite USD,851.2094312415006,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/terminal-bench-science
+Sci,Astra/H,0.780952380952381,1,271.22626012904504,suite USD,532.2869212539136,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/terminal-bench-science
+Sci,Astra/L,0.419047619047619,1,44.326206899983546,suite USD,120.11812033254755,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/terminal-bench-science
+Sci,Astra/Max,0.828571428571429,1,1179.6761313099396,suite USD,1678.6821127588387,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/terminal-bench-science
+Sci,Astra/M,0.733333333333333,1,167.8773339250269,suite USD,369.08452983735646,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/terminal-bench-science
+Sci,Astra/X,0.79047619047619,1,365.72589122174014,suite USD,781.1152217998886,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/terminal-bench-science
+Sci,Luna/H,0.0285714285714286,1,20.68188134195198,suite USD,592.7009265672183,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/terminal-bench-science
+Sci,Luna/L,0.00952380952380952,1,0.5438637578176552,suite USD,75.80379662448307,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/terminal-bench-science
+Sci,Luna/Max,0.0857142857142857,1,49.338771700827266,suite USD,1115.8470519608106,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/terminal-bench-science
+Sci,Luna/M,0.0142857142857143,1,10.13204914699548,suite USD,402.0864168817975,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/terminal-bench-science
+Sci,Luna/X,0.0523809523809524,1,34.269791009644734,suite USD,715.6635778232891,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/terminal-bench-science
+TB,Terra/H,0.429292929292929,1,28.877775130220925,suite USD,487.31634205494305,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/terminalbench-4-1
+TB,Terra/L,0.151515151515152,1,7.035664590953427,suite USD,126.82271211945307,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/terminalbench-4-1
+TB,Terra/Max,0.565656565656566,1,98.0306271328373,suite USD,1564.169738450318,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/terminalbench-4-1
+TB,Terra/M,0.318181818181818,1,18.193368050892932,suite USD,304.53141910722474,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/terminalbench-4-1
+TB,Terra/X,0.464646464646465,1,43.363022006180664,suite USD,756.9633417962583,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/terminalbench-4-1
+TB,Sol/H,0.580808080808081,1,50.85744258057704,suite USD,458.3058003989272,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/terminalbench-4-1
+TB,Sol/L,0.378787878787879,1,23.102559111069752,suite USD,172.9631822501381,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/terminalbench-4-1
+TB,Sol/Max,0.601010101010101,1,85.37336517949775,suite USD,832.4040273122614,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/terminalbench-4-1
+TB,Sol/M,0.535353535353535,1,44.71425445193143,suite USD,339.16876947207874,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/terminalbench-4-1
+TB,Sol/X,0.55050505050505,1,61.63656471772202,suite USD,543.702993870251,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/terminalbench-4-1
+TB,Astra/H,0.641414141414141,1,157.73060057055923,suite USD,393.01568261063386,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/terminalbench-4-1
+TB,Astra/L,0.484848484848485,1,36.34007497073247,suite USD,101.15167097370437,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/terminalbench-4-1
+TB,Astra/Max,0.661616161616162,1,374.0266686719387,suite USD,1119.1200720115082,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/terminalbench-4-1
+TB,Astra/M,0.606060606060606,1,82.93572263162692,suite USD,225.60189691374177,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/terminalbench-4-1
+TB,Astra/X,0.666666666666667,1,204.36522836579545,suite USD,606.7120356177085,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/terminalbench-4-1
+TB,Luna/H,0.0505050505050505,1,8.737194621043226,suite USD,588.4800457394308,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/terminalbench-4-1
+TB,Luna/L,0,1,0.3595902426109652,suite USD,33.12269196099844,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/terminalbench-4-1
+TB,Luna/Max,0.126262626262626,1,20.34082454172133,suite USD,1031.8397674601413,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/terminalbench-4-1
+TB,Luna/M,0.0252525252525253,1,5.158111284061232,suite USD,375.1588594450651,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/terminalbench-4-1
+TB,Luna/X,0.0808080808080808,1,16.578709459412167,suite USD,786.8628455983559,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/terminalbench-4-1
+Tinker20,Sol/Max,16.7961466348708,100,69.61237601122383,API suite / 20 + compute/task (scenario),,,,,2026-12-27,https://artificialanalysis.ai/evaluations/tinkerbench-aa
+Tinker20,Astra/Max,30.5177798788351,100,241.7334906481599,API suite / 20 + compute/task (scenario),,,,,2026-12-27,https://artificialanalysis.ai/evaluations/tinkerbench-aa
+Tinker40,Sol/Max,16.7961466348708,100,67.24916620636192,API suite / 40 + compute/task (scenario),,,,,2026-12-27,https://artificialanalysis.ai/evaluations/tinkerbench-aa
+Tinker40,Astra/Max,30.5177798788351,100,204.43378646845494,API suite / 40 + compute/task (scenario),,,,,2026-12-27,https://artificialanalysis.ai/evaluations/tinkerbench-aa
+Vials,Terra/Max,0.6303317535545023,1,18.185607334446573,suite USD,136.37365835982789,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/vials-aa
+Vials,Sol/Max,0.6492890995260664,1,18.89981735455483,suite USD,58.12311560629673,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/vials-aa
+Vials,Astra/Max,0.7014218009478673,1,78.63178117644446,suite USD,77.070206808137,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/vials-aa
+Vials,Luna/Max,0.27014218009478674,1,4.653836362350108,suite USD,156.84684771763403,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/vials-aa
+SciCode,Terra/H,0.516203703703704,1,2.290317,suite USD,18.678144750528233,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/scicode
+SciCode,Terra/L,0.524305555555556,1,1.0524049999999998,suite USD,5.558995104588817,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/scicode
+SciCode,Terra/Max,0.550925925925926,1,21.077172000000004,suite USD,218.5110789303198,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/scicode
+SciCode,Terra/M,0.516203703703704,1,1.490808,suite USD,9.753515461796404,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/scicode
+SciCode,Terra/X,0.533564814814815,1,4.349391,suite USD,41.17077229520132,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/scicode
+SciCode,Luna/H,0.503472222222222,1,0.28238040000000003,suite USD,12.115165864863252,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/scicode
+SciCode,Luna/L,0.46875,1,0.1471081,suite USD,5.276517160883808,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/scicode
+SciCode,Luna/Max,0.546296296296296,1,1.0588551000000002,suite USD,50.546534901133626,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/scicode
+SciCode,Luna/M,0.509259259259259,1,0.2012082,suite USD,8.071460395917395,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/scicode
+SciCode,Luna/X,0.517361111111111,1,0.41445699999999996,suite USD,18.381263411610096,AA estimate,,,2026-12-27,https://artificialanalysis.ai/evaluations/scicode
+Prof,Astra/Max,0.6257063982002847,1,0.27820210285714286,suite / 525,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/healthbench
+Prof,Sol/Max,0.6543827579282206,1,0.046939478095238095,suite / 525,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/healthbench
+Prof,Sol/X,0.6443242179731182,1,0.02297528761904762,suite / 525,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/healthbench
+Prof,Sol/H,0.6416688398397059,1,0.012140411428571429,suite / 525,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/healthbench
+Prof,Sol/M,0.6299465215130027,1,0.0074119161904761905,suite / 525,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/healthbench
+Prof,Sol/L,0.6227056033751764,1,0.005704049523809524,suite / 525,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/healthbench
+Prof,Luna/Max,0.6189434003955461,1,0.004059698666666667,suite / 525,,,,,2026-12-27,https://artificialanalysis.ai/evaluations/healthbench
+Fin,Astra/L,47.5211479820105,100,0.19987105650191556,weighted USD/task,41.53899058776905,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/finance-and-accounting
+Fin,Astra/M,55.5010510676457,100,0.5345688313649617,weighted USD/task,95.35077196351665,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/finance-and-accounting
+Fin,Astra/H,61.2796073075548,100,1.2991273388186715,weighted USD/task,189.43190662066706,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/finance-and-accounting
+Fin,Astra/X,61.9941953799599,100,1.9435183683881596,weighted USD/task,308.93057283761067,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/finance-and-accounting
+Fin,Astra/Max,62.8800066296124,100,4.681311299348399,weighted USD/task,684.0626862190046,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/finance-and-accounting
+Fin,Sol/L,41.7488729525776,100,0.07054164445483627,weighted USD/task,41.08236070661364,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/finance-and-accounting
+Fin,Sol/M,51.9431903356576,100,0.183990318380385,weighted USD/task,101.6691880690819,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/finance-and-accounting
+Fin,Sol/H,55.985705806954,100,0.273925139487781,weighted USD/task,151.20578247537213,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/finance-and-accounting
+Fin,Sol/X,56.298968189313,100,0.3530531677570117,weighted USD/task,204.56436363890893,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/finance-and-accounting
+Fin,Sol/Max,57.9009770287577,100,0.5494947364665335,weighted USD/task,355.4732138079556,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/finance-and-accounting
+Fin,Terra/L,39.1962345219232,100,0.03711951140580709,weighted USD/task,43.45232205637245,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/finance-and-accounting
+Fin,Terra/M,44.1054239809092,100,0.07064275794913911,weighted USD/task,80.75765797587248,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/finance-and-accounting
+Fin,Terra/H,46.5400263153396,100,0.10223084582969375,weighted USD/task,121.43672195234926,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/finance-and-accounting
+Fin,Terra/X,49.3066309919512,100,0.15025018792348704,weighted USD/task,189.16131189994607,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/finance-and-accounting
+Fin,Terra/Max,51.6890695092602,100,0.30877062392469795,weighted USD/task,439.57534225492776,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/finance-and-accounting
+Fin,Luna/L,17.0958042310905,100,0.0027658546251685687,weighted USD/task,17.916175735820417,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/finance-and-accounting
+Fin,Luna/M,26.9841835262763,100,0.012252551669254657,weighted USD/task,75.7633151754549,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/finance-and-accounting
+Fin,Luna/H,29.1332544305508,100,0.021878334115152387,weighted USD/task,128.57107007087643,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/finance-and-accounting
+Fin,Luna/X,31.441901461648,100,0.028984048471780446,weighted USD/task,167.16921475688935,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/finance-and-accounting
+Fin,Luna/Max,34.9824568709059,100,0.06619175848263531,weighted USD/task,319.62201568475746,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/finance-and-accounting
+Strategy,Astra/L,48.3333057296869,100,0.32762265722610073,weighted USD/task,64.24104411177848,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/strategy-and-ops
+Strategy,Astra/M,58.120632386246,100,0.6872561591564833,weighted USD/task,121.94235396396616,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/strategy-and-ops
+Strategy,Astra/H,62.7018870709278,100,1.4900976361164404,weighted USD/task,217.12142861197415,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/strategy-and-ops
+Strategy,Astra/X,64.1851618198541,100,2.169985057847776,weighted USD/task,338.8129015237854,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/strategy-and-ops
+Strategy,Astra/Max,65.2082221207176,100,4.931921979282359,weighted USD/task,697.4096359813373,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/strategy-and-ops
+Strategy,Sol/L,45.5444845134049,100,0.10429620626893314,weighted USD/task,58.678593246656284,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/strategy-and-ops
+Strategy,Sol/M,54.5195885058713,100,0.2303358132849475,weighted USD/task,124.29145280813658,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/strategy-and-ops
+Strategy,Sol/H,56.8394555189383,100,0.3232524711974591,weighted USD/task,171.27651760755347,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/strategy-and-ops
+Strategy,Sol/X,57.6912649581715,100,0.40302821671152994,weighted USD/task,219.97517999748476,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/strategy-and-ops
+Strategy,Sol/Max,58.9489296260499,100,0.5933875911096721,weighted USD/task,356.8124674898602,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/strategy-and-ops
+Strategy,Terra/L,40.6392107192693,100,0.06095088843768459,weighted USD/task,65.94956150913924,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/strategy-and-ops
+Strategy,Terra/M,44.534387749762,100,0.09838608737418406,weighted USD/task,105.2113896551039,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/strategy-and-ops
+Strategy,Terra/H,47.254612576228,100,0.131953361139084,weighted USD/task,146.54817779040104,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/strategy-and-ops
+Strategy,Terra/X,49.3410701388625,100,0.18153532403276898,weighted USD/task,210.14730418072992,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/strategy-and-ops
+Strategy,Terra/Max,50.0318353532471,100,0.33379916687377814,weighted USD/task,421.2685286101501,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/strategy-and-ops
+Strategy,Luna/L,18.2742077182298,100,0.004354941997905348,weighted USD/task,24.56755893225633,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/strategy-and-ops
+Strategy,Luna/M,32.4558999166935,100,0.015983345959547132,weighted USD/task,94.56989522147293,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/strategy-and-ops
+Strategy,Luna/H,35.2860169766689,100,0.026152160077630653,weighted USD/task,150.02166187484406,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/strategy-and-ops
+Strategy,Luna/X,37.8540863339517,100,0.033663881988302974,weighted USD/task,186.44194386765616,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/strategy-and-ops
+Strategy,Luna/Max,40.8267659675395,100,0.07210192156559857,weighted USD/task,340.13591981802756,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/strategy-and-ops
+Legal,Astra/L,46.8614739584884,100,0.15834520547392042,weighted USD/task,34.17529194331123,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/legal
+Legal,Astra/M,54.2669558747926,100,0.4377661879455098,weighted USD/task,78.81178824249038,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/legal
+Legal,Astra/H,58.102735604469,100,1.0795460365146299,weighted USD/task,157.9878934211365,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/legal
+Legal,Astra/X,59.18137635685,100,1.6240691190406933,weighted USD/task,260.7119679309704,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/legal
+Legal,Astra/Max,59.8320459354104,100,3.9386780493339115,weighted USD/task,589.8147993118948,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/legal
+Legal,Sol/L,40.8384086027051,100,0.0563019148113667,weighted USD/task,32.98183290531495,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/legal
+Legal,Sol/M,49.7465744404892,100,0.1511436228218393,weighted USD/task,83.6341194546669,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/legal
+Legal,Sol/H,52.8105164808077,100,0.22784335971386446,weighted USD/task,126.70458148082172,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/legal
+Legal,Sol/X,54.3957942769288,100,0.2969301838447872,weighted USD/task,175.16736126707374,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/legal
+Legal,Sol/Max,56.282795650432,100,0.46731940097010255,weighted USD/task,310.6132981487994,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/legal
+Legal,Terra/L,38.1924036853072,100,0.029172313930289337,weighted USD/task,34.66212937369032,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/legal
+Legal,Terra/M,41.9089820050215,100,0.05751842164409143,weighted USD/task,66.47337441388837,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/legal
+Legal,Terra/H,44.0374308246474,100,0.08458913743201932,weighted USD/task,101.94303501278117,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/legal
+Legal,Terra/X,45.5069656046398,100,0.12652901204997813,weighted USD/task,163.34509178052127,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/legal
+Legal,Terra/Max,47.7659924575199,100,0.2672106832925563,weighted USD/task,396.93337610429063,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/legal
+Legal,Luna/L,16.9275927015751,100,0.0022481185097296703,weighted USD/task,15.111701959696829,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/legal
+Legal,Luna/M,25.1203778791255,100,0.010111707255368129,weighted USD/task,63.489619646807306,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/legal
+Legal,Luna/H,27.177514817193,100,0.018314312687570628,weighted USD/task,109.27159138364077,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/legal
+Legal,Luna/X,28.972399751099,100,0.024435086767722016,weighted USD/task,143.77064692140783,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/legal
+Legal,Luna/Max,33.0277657633756,100,0.05622409597153592,weighted USD/task,278.9946634471764,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/legal
+Medical,Astra/Max,58.0800462686667,100,4.011446679320266,weighted USD/task,582.6651699447517,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/healthcare-and-medical
+Medical,Sol/L,39.57922731526,100,0.07885148558025411,weighted USD/task,38.93946682518166,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/healthcare-and-medical
+Medical,Sol/M,47.1692140622084,100,0.17584527580097073,weighted USD/task,90.93226939258733,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/healthcare-and-medical
+Medical,Sol/H,51.1235711212097,100,0.25123717789810984,weighted USD/task,132.23261422100984,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/healthcare-and-medical
+Medical,Sol/X,51.9312945670255,100,0.3180018341454673,weighted USD/task,177.48643103949385,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/healthcare-and-medical
+Medical,Sol/Max,52.6199480566519,100,0.48395543467332225,weighted USD/task,306.31545967036953,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/healthcare-and-medical
+Medical,Terra/Max,44.668416574979,100,0.2718209146271087,weighted USD/task,376.1344757591307,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/healthcare-and-medical
+Medical,Luna/L,17.2479236790706,100,0.003270256166569734,weighted USD/task,16.87913198336592,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/healthcare-and-medical
+Medical,Luna/M,25.548583132326,100,0.011637445574246228,weighted USD/task,68.05320481898845,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/healthcare-and-medical
+Medical,Luna/H,27.3127102668197,100,0.01970384884156828,weighted USD/task,112.43826823472858,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/healthcare-and-medical
+Medical,Luna/X,27.2804083391302,100,0.02566983715428878,weighted USD/task,144.18432648190065,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/healthcare-and-medical
+Medical,Luna/Max,32.2936497268688,100,0.05682654433369943,weighted USD/task,272.74956427290454,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/healthcare-and-medical
+Engineering,Astra/L,43.9777246664491,100,0.3001693090290694,weighted USD/task,61.349036100057994,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/engineering
+Engineering,Astra/M,55.5192019864205,100,0.9273527694894376,weighted USD/task,154.17518315861795,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/engineering
+Engineering,Astra/H,60.5791658717184,100,1.902762989801127,weighted USD/task,274.70797103136266,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/engineering
+Engineering,Astra/X,61.6369293725877,100,2.705965199938453,weighted USD/task,432.2271929389504,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/engineering
+Engineering,Astra/Max,64.6138430936545,100,7.114601924292629,weighted USD/task,932.8663993135875,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/engineering
+Engineering,Sol/L,39.7175976919703,100,0.1661575589153105,weighted USD/task,98.43544927506362,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/engineering
+Engineering,Sol/M,51.1662935341937,100,0.36002680712739443,weighted USD/task,201.80938258744484,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/engineering
+Engineering,Sol/H,54.3099445537314,100,0.49524953314578285,weighted USD/task,283.05825232718087,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/engineering
+Engineering,Sol/X,55.2609050962369,100,0.5666975496671702,weighted USD/task,339.6172884609141,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/engineering
+Engineering,Sol/Max,57.0967281532952,100,0.8905123903607083,weighted USD/task,571.8621689580417,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/engineering
+Engineering,Terra/L,30.420204613819,100,0.05616292866933057,weighted USD/task,72.0901700621643,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/engineering
+Engineering,Terra/M,37.5372070183703,100,0.15200802988548429,weighted USD/task,169.6231510966552,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/engineering
+Engineering,Terra/H,41.1066632891538,100,0.23415772302592266,weighted USD/task,258.709533037527,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/engineering
+Engineering,Terra/X,44.3884803800815,100,0.3418291188013856,weighted USD/task,382.54311923104666,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/engineering
+Engineering,Terra/Max,49.5463748676324,100,0.8050834995175602,weighted USD/task,840.2833617761684,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/engineering
+Engineering,Luna/L,17.7773721861472,100,0.003387096277837405,weighted USD/task,24.356984743958645,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/engineering
+Engineering,Luna/M,22.3622954013406,100,0.038072501642524285,weighted USD/task,152.9487713942697,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/engineering
+Engineering,Luna/H,24.4656813857662,100,0.0799480340179446,weighted USD/task,258.16190849901244,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/engineering
+Engineering,Luna/X,25.5900180159035,100,0.11850618040938395,weighted USD/task,320.5394692600768,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/engineering
+Engineering,Luna/Max,29.3631150199439,100,0.2130846386398146,weighted USD/task,542.2789219915807,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/engineering
+Economics,Astra/L,47.5066666666667,100,0.16366864621032515,weighted USD/task,36.85421645867781,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/economics
+Economics,Astra/M,55.9315166666667,100,0.4950169947516294,weighted USD/task,89.67513087390891,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/economics
+Economics,Astra/H,61.46,100,1.2596086219888891,weighted USD/task,184.21808827157804,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/economics
+Economics,Astra/X,62.8888,100,1.9066536681331856,weighted USD/task,306.35987058284525,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/economics
+Economics,Astra/Max,64.5141666666667,100,4.655825042028712,weighted USD/task,690.9082589806761,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/economics
+Economics,Sol/L,43.17425,100,0.060470154519282185,weighted USD/task,35.92999903825197,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/economics
+Economics,Sol/M,52.8954166666667,100,0.1722213110679202,weighted USD/task,95.85025571289628,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/economics
+Economics,Sol/H,56.7573166666667,100,0.2639636004702023,weighted USD/task,147.86761436766906,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/economics
+Economics,Sol/X,57.9572166666667,100,0.34528023962299825,weighted USD/task,204.242265882657,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/economics
+Economics,Sol/Max,59.5705666666667,100,0.5460194329299805,weighted USD/task,361.59080470489226,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/economics
+Economics,Terra/L,37.6604333333333,100,0.029865419909685397,weighted USD/task,36.49424813141205,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/economics
+Economics,Terra/M,42.7678,100,0.06333861396166082,weighted USD/task,74.47371348200089,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/economics
+Economics,Terra/H,45.21615,100,0.09573893585484032,weighted USD/task,117.30667056640247,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/economics
+Economics,Terra/X,48.1588,100,0.14593025879401972,weighted USD/task,191.52187955926033,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/economics
+Economics,Terra/Max,50.5951333333333,100,0.3125757485568122,weighted USD/task,467.87871065453004,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/economics
+Economics,Luna/L,18.9016166666667,100,0.0023561648999951713,weighted USD/task,16.403820616853675,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/economics
+Economics,Luna/M,28.6159166666667,100,0.011383291182043226,weighted USD/task,72.17009105998676,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/economics
+Economics,Luna/H,30.7840333333333,100,0.021218966509488072,weighted USD/task,127.49627825789031,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/economics
+Economics,Luna/X,33.6837333333333,100,0.02857876132021368,weighted USD/task,170.2463498819953,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/economics
+Economics,Luna/Max,37.0259833333333,100,0.06672791147213847,weighted USD/task,333.77798882165763,AA estimate,,,2026-12-27,https://artificialanalysis.ai/indexes/economics
+Migration,Astra/Max,89.602,100,71.515209,USD/test,6554.652,Vals per test,token coverage 60,SE 1.742,2026-12-22,https://www.vals.ai/benchmarks/vals_index
+Migration,Sol/Max,85.345,100,9.761639,USD/test,5205.139,Vals per test,token coverage 60,SE 2.209,2026-12-22,https://www.vals.ai/benchmarks/vals_index
+Migration,Terra/Max,72.185,100,6.021213,USD/test,4463.786,Vals per test,token coverage 60,SE 3.185,2026-12-22,https://www.vals.ai/benchmarks/vals_index
+Migration,Astra/M,74.503,100,12.768557,USD/test,2938.268,vals_seconds_per_test,,,v0.8.0,https://www.vals.ai/benchmarks/vals_index
+Migration,Astra/H,80.615,100,16.07406,USD/test,3086.902,vals_seconds_per_test,,,v0.8.0,https://www.vals.ai/benchmarks/vals_index
+Migration,Astra/X,82.13,100,19.918067,USD/test,3358.581,vals_seconds_per_test,,,v0.8.0,https://www.vals.ai/benchmarks/vals_index
+Migration130,Astra/Max,91.83,100,71.856851,USD/test,6100.141,Vals per test,token coverage 130,SE 0.983,2026-12-22,https://www.vals.ai/benchmarks/code-migration-v1-1
+Migration130,Luna/Max,46.669,100,0.827763,USD/test,3621.471,Vals per test,token coverage 130,SE 3.613,2026-12-22,https://www.vals.ai/benchmarks/code-migration-v1-1
+EMB,Astra/Max,78.235,100,5.033673,USD/test,1617.556,Vals per test,token coverage 102,SE 2.371,2026-12-22,https://www.vals.ai/benchmarks/emb-v1-1
+EMB,Sol/Max,74.294,100,0.840823,USD/test,887.077,Vals per test,token coverage 102,SE 2.247,2026-12-22,https://www.vals.ai/benchmarks/emb-v1-1
+EMB,Terra/Max,73.33,100,0.559258,USD/test,756.889,Vals per test,token coverage 102,SE 2.235,2026-12-22,https://www.vals.ai/benchmarks/emb-v1-1
+EMB,Luna/Max,69.954,100,0.141708,USD/test,1041.052,Vals per test,token coverage 102,SE 2.542,2026-12-22,https://www.vals.ai/benchmarks/emb-v1-1
+EMB,Astra/H,77.114,100,1.799768,USD/test,505.947,vals_seconds_per_test,,,v0.8.0,https://www.vals.ai/benchmarks/emb-v1-1
+EMB,Astra/M,76.247,100,1.044745,USD/test,254.576,vals_seconds_per_test,,,v0.8.0,https://www.vals.ai/benchmarks/emb-v1-1
+EMB,Astra/X,77.864,100,3.188799,USD/test,817.329,vals_seconds_per_test,,,v0.8.0,https://www.vals.ai/benchmarks/emb-v1-1
+Research,Astra/Max,58.173,100,21.635382,USD/test,5483.427,Vals per test,token coverage 188,SE 3.428,2026-12-22,https://www.vals.ai/benchmarks/legal_research
+Research,Sol/Max,43.269,100,3.706651,USD/test,4070.286,Vals per test,token coverage 203,SE 3.444,2026-12-22,https://www.vals.ai/benchmarks/legal_research
+Research,Luna/Max,35.577,100,0.292722,USD/test,2510.567,Vals per test,token coverage 206,SE 3.328,2026-12-22,https://www.vals.ai/benchmarks/legal_research
+Research,Terra/Max,29.808,100,3.175199,USD/test,4223.262,Vals per test,token coverage 201,SE 3.179,2026-12-22,https://www.vals.ai/benchmarks/legal_research
+Research,Astra/H,60.577,100,5.809829,USD/test,827.621,vals_seconds_per_test,,,v0.8.0,https://www.vals.ai/benchmarks/legal_research
+Research,Astra/M,52.404,100,2.133171,USD/test,337.173,vals_seconds_per_test,,,v0.8.0,https://www.vals.ai/benchmarks/legal_research
+Research,Astra/X,56.25,100,10.365969,USD/test,1848.005,vals_seconds_per_test,,,v0.8.0,https://www.vals.ai/benchmarks/legal_research
+Finance,Astra/Max,65.952,100,10.193945,USD/test,1675.065,Vals per test,token coverage 449,SE 2.025,2026-12-22,https://www.vals.ai/benchmarks/fabv2-1
+Finance,Sol/Max,58.913,100,2.062252,USD/test,1317.656,Vals per test,token coverage 449,SE 2.096,2026-12-22,https://www.vals.ai/benchmarks/fabv2-1
+Finance,Luna/Max,56.841,100,0.120919,USD/test,926.859,Vals per test,token coverage 449,SE 2.123,2026-12-22,https://www.vals.ai/benchmarks/fabv2-1
+Finance,Terra/Max,55.958,100,1.922848,USD/test,1787.129,Vals per test,token coverage 449,SE 2.094,2026-12-22,https://www.vals.ai/benchmarks/fabv2-1
+Tax,Astra/Max,31.027,100,13.151388,USD/test,3260.959,Vals per test,token coverage 193,SE 3.334,2026-12-22,https://www.vals.ai/benchmarks/tax_agent_bench
+Tax,Sol/Max,24.839,100,2.401632,USD/test,2617.192,Vals per test,token coverage 190,SE 3.116,2026-12-22,https://www.vals.ai/benchmarks/tax_agent_bench
+Tax,Luna/Max,19.947,100,0.190956,USD/test,1995.736,Vals per test,token coverage 190,SE 2.866,2026-12-22,https://www.vals.ai/benchmarks/tax_agent_bench
+Tax,Terra/Max,17.081,100,2.159819,USD/test,2751.35,Vals per test,token coverage 189,SE 2.714,2026-12-22,https://www.vals.ai/benchmarks/tax_agent_bench
+Tax,Astra/H,24.541,100,3.452767,USD/test,174.492,vals_seconds_per_test,,,v0.8.0,https://www.vals.ai/benchmarks/tax_agent_bench
+Tax,Astra/M,28.993,100,1.685527,USD/test,218.966,vals_seconds_per_test,,,v0.8.0,https://www.vals.ai/benchmarks/tax_agent_bench
+Tax,Astra/X,34.151,100,6.562775,USD/test,1000.096,vals_seconds_per_test,,,v0.8.0,https://www.vals.ai/benchmarks/tax_agent_bench
+HLAB,Astra/Max,17.083,100,14.493591,USD/test,2880.045,Vals per test,token coverage 120,SE 3.103,2026-12-22,https://www.vals.ai/benchmarks/hlab
+HLAB,Sol/Max,12.083,100,2.246196,USD/test,1619.556,Vals per test,token coverage 120,SE 2.711,2026-12-22,https://www.vals.ai/benchmarks/hlab
+HLAB,Luna/Max,4.167,100,0.298018,USD/test,1305.488,Vals per test,token coverage 120,SE 1.629,2026-12-22,https://www.vals.ai/benchmarks/hlab
+HLAB,Terra/Max,1.667,100,1.477673,USD/test,821.505,Vals per test,token coverage 120,SE 1.013,2026-12-22,https://www.vals.ai/benchmarks/hlab
+HLAB,Astra/M,5.0,100,2.748151,USD/test,685.905,vals_seconds_per_test,,,v0.8.0,https://www.vals.ai/benchmarks/hlab
+HLAB,Astra/H,7.5,100,4.560633,USD/test,1023.8712,vals_seconds_per_test,,,v0.8.0,https://www.vals.ai/benchmarks/hlab
+HLAB,Astra/X,8.75,100,5.638505,USD/test,1326.7098,vals_seconds_per_test,,,v0.8.0,https://www.vals.ai/benchmarks/hlab
+Mystery,Astra/Max,60.811,100,2.978294,USD/test,781.286,Vals per test,token coverage 222,SE 3.284,2026-12-21,https://www.vals.ai/benchmarks/mysterymechanism
+Mystery,Sol/Max,36.937,100,0.486648,USD/test,654.39,Vals per test,token coverage 222,SE 3.247,2026-12-21,https://www.vals.ai/benchmarks/mysterymechanism
+Mystery,Luna/Max,19.369,100,0.025854,USD/test,361.208,Vals per test,token coverage 222,SE 2.658,2026-12-21,https://www.vals.ai/benchmarks/mysterymechanism
+Autoform,Astra/Max,91.071,100,22.256987,USD/test,2817.98,Vals per test,token coverage ?,SE 3.845,2026-12-20,https://www.vals.ai/benchmarks/autoform_hard
+Autoform,Sol/Max,85.714,100,8.090518,USD/test,4366.778,Vals per test,token coverage ?,SE 4.718,2026-12-20,https://www.vals.ai/benchmarks/autoform_hard
+ScienceVals,Astra/Max,81.429,100,15.185448,USD/test,2555.103,Vals per test,token coverage 70,SE 4.682,2026-12-21,https://www.vals.ai/benchmarks/terminal-bench-science
+ScienceVals,Sol/Max,67.143,100,2.53223,USD/test,2343.448,Vals per test,token coverage 70,SE 5.654,2026-12-21,https://www.vals.ai/benchmarks/terminal-bench-science
+ScienceVals,Luna/Max,4.286,100,0.240966,USD/test,4559.47,Vals per test,token coverage 70,SE 2.438,2026-12-21,https://www.vals.ai/benchmarks/terminal-bench-science
+TerminalVals,Astra/Max,71.717,100,5.53076,USD/test,1951.024,Vals per test,token coverage 66,SE 5.301,2026-12-22,https://www.vals.ai/benchmarks/terminal-bench-4-1
+TerminalVals,Sol/Max,58.081,100,1.127386,USD/test,1400.789,Vals per test,token coverage 66,SE 5.449,2026-12-22,https://www.vals.ai/benchmarks/terminal-bench-4-1
+TerminalVals,Terra/Max,51.01,100,2.15663,USD/test,2032.802,Vals per test,token coverage 66,SE 1.821,2026-12-22,https://www.vals.ai/benchmarks/terminal-bench-4-1
+TerminalVals,Astra/H,68.687,100,2.072929,USD/test,869.752,vals_seconds_per_test,,,v0.8.0,https://www.vals.ai/benchmarks/terminal-bench-4-1
+TerminalVals,Astra/M,61.616,100,1.220499,USD/test,566.689,vals_seconds_per_test,,,v0.8.0,https://www.vals.ai/benchmarks/terminal-bench-4-1
+TerminalVals,Astra/X,65.152,100,3.037812,USD/test,787.11,vals_seconds_per_test,,,v0.8.0,https://www.vals.ai/benchmarks/terminal-bench-4-1
+Vibe,Astra/Max,85.217,100,16.006979,USD/test,3765.103,Vals per test,token coverage 50,SE 2.615,2026-12-22,https://www.vals.ai/benchmarks/vibe-code-v1-1-1
+Vibe,Sol/Max,79.483,100,3.228244,USD/test,2870.698,Vals per test,token coverage 50,SE 3.658,2026-12-22,https://www.vals.ai/benchmarks/vibe-code-v1-1-1
+Vibe,Terra/Max,75.52,100,5.996953,USD/test,2250.002,Vals per test,token coverage 50,SE 4.113,2026-12-22,https://www.vals.ai/benchmarks/vibe-code-v1-1-1
+Vibe,Luna/Max,65.315,100,1.345703,USD/test,2219.515,Vals per test,token coverage 50,SE 4.632,2026-12-22,https://www.vals.ai/benchmarks/vibe-code-v1-1-1
+Vibe,Astra/M,75.338,100,2.24654,USD/test,702.5412,vals_seconds_per_test,,,v0.8.0,https://www.vals.ai/benchmarks/vibe-code-v1-1-1
+Vibe,Astra/H,74.081,100,4.556986,USD/test,1216.3488,vals_seconds_per_test,,,v0.8.0,https://www.vals.ai/benchmarks/vibe-code-v1-1-1
+Vibe,Astra/X,82.092,100,6.237086,USD/test,1692.5508,vals_seconds_per_test,,,v0.8.0,https://www.vals.ai/benchmarks/vibe-code-v1-1-1
+SAGE,Astra/Max,93.502,100,0.520583,USD/test,39.474,Vals per test,token coverage ?,SE 1.073,2026-12-09,https://www.vals.ai/benchmarks/sage
+SAGE,Luna/Max,83.404,100,0.005772,USD/test,47.63,Vals per test,token coverage ?,SE 2.296,2026-12-09,https://www.vals.ai/benchmarks/sage
+CAD,Sol/M,41.2,100,0.29,USD/test,,unavailable,,,v0.8.0,https://openai.com/index/introducing-gpt-6-2-astra-sol/
+CAD,Sol/H,64.0,100,0.75,USD/test,,unavailable,,,v0.8.0,https://openai.com/index/introducing-gpt-6-2-astra-sol/
+CAD,Sol/X,70.4,100,1.0,USD/test,,unavailable,,,v0.8.0,https://openai.com/index/introducing-gpt-6-2-astra-sol/
+CAD,Sol/Max,73.1,100,1.6,USD/test,,unavailable,,,v0.8.0,https://openai.com/index/introducing-gpt-6-2-astra-sol/
+Life,Sol/M,70.3,100,0.38,USD/test,,unavailable,,,v0.8.0,https://openai.com/index/introducing-gpt-6-2-astra-sol/
+Life,Sol/H,80.8,100,0.65,USD/test,,unavailable,,,v0.8.0,https://openai.com/index/introducing-gpt-6-2-astra-sol/
+Life,Sol/X,82.6,100,0.88,USD/test,,,,,v0.8.0,https://openai.com/index/introducing-gpt-6-2-astra-sol/
+Life,Sol/Max,83.8,100,1.27,USD/test,,,,,v0.8.0,https://openai.com/index/introducing-gpt-6-2-astra-sol/
+Patch,Sol/M,70.5,100,0.17,USD/test,,,,,v0.8.0,https://openai.com/index/introducing-gpt-6-2-astra-sol/
+Patch,Sol/H,74.1,100,0.36,USD/test,,,,,v0.8.0,https://openai.com/index/introducing-gpt-6-2-astra-sol/
+Patch,Sol/X,74.2,100,0.51,USD/test,,,,,v0.8.0,https://openai.com/index/introducing-gpt-6-2-astra-sol/
+Patch,Sol/Max,75.6,100,0.85,USD/test,,,,,v0.8.0,https://openai.com/index/introducing-gpt-6-2-astra-sol/
+TerminalOfficial,Astra/M,0.624,1,1.31,USD/test,,,,,v0.8.0,https://openai.com/index/introducing-gpt-6-3-astra/
+TerminalOfficial,Astra/H,0.655,1,2.1,USD/test,,,,,v0.8.0,https://openai.com/index/introducing-gpt-6-3-astra/
+TerminalOfficial,Astra/X,0.648,1,2.72,USD/test,,,,,v0.8.0,https://openai.com/index/introducing-gpt-6-3-astra/
+TerminalOfficial,Astra/Max,0.673,1,4.4,USD/test,,,,,v0.8.0,https://openai.com/index/introducing-gpt-6-3-astra/
+Math,Astra/Max,97.93,100,4.12,USD/problem,,,,±1.90,2026-12-27,https://matharena.ai/?comp=overall--arxivmath
+Math,Sol/Max,93.19,100,0.83,USD/problem,,,,±3.24,2026-12-27,https://matharena.ai/?comp=overall--arxivmath
+Lean,Astra/Max,94.0,100,33.79,USD/problem,,,,±6.58,2026-12-27,https://matharena.ai/?comp=arxivlean--november
+Lean,Sol/Max,32.0,100,6.1,USD/problem,,,,±12.93,2026-12-27,https://matharena.ai/?comp=arxivlean--november
+Broken,Astra/Max,98.61,100,6.61,USD/problem,,,,±1.65,2026-12-27,https://matharena.ai/?comp=overall--brokenarxiv
+Broken,Sol/Max,89.99,100,0.86,USD/problem,,,,±4.52,2026-12-27,https://matharena.ai/?comp=overall--brokenarxiv
+Oct,Astra/Max,97.87,100,3.77,USD/problem,,,,±4.13,2026-12-27,https://matharena.ai/?comp=arxiv--october
+Oct,Sol/Max,95.74,100,0.6,USD/problem,,,,±5.77,2026-12-27,https://matharena.ai/?comp=arxiv--october
+Sep,Astra/Max,100.0,100,1.74,USD/problem,,,,±0.00,2026-12-27,https://matharena.ai/?comp=arxiv--september
+Sep,Sol/Max,98.11,100,0.57,USD/problem,,,,±3.66,2026-12-27,https://matharena.ai/?comp=arxiv--september
+Nov,Astra/Max,95.92,100,7.03,USD/problem,,,,±3.92,2026-12-27,https://matharena.ai/?comp=arxiv--november
+Nov,Sol/Max,85.71,100,1.31,USD/problem,,,,±6.93,2026-12-27,https://matharena.ai/?comp=arxiv--november
+Arena3D,Astra/Max,2061,1000,9.53,USD/battle P50,,,,,2026-12-27,https://arena.ai/leaderboard/code/webdev/3d
+Arena3D,Sol/Max,1848,1000,1.48,USD/battle P50,,,,,2026-12-27,https://arena.ai/leaderboard/code/webdev/3d
+Arena3D,Terra/Max,1743,1000,0.72,USD/battle P50,,,,,2026-12-27,https://arena.ai/leaderboard/code/webdev/3d/models/gpt-6.1-terra-max-xzyf
+Tone,Astra/Max,2212,1000,0.705,USD/script,414.0,per script,,±46,2026-12-27,https://benchmark.towardsai.com/compare/family-openai.html
+Tone,Astra/M,2196,1000,0.231,USD/script,108.0,per script,,±43,2026-12-27,https://benchmark.towardsai.com/compare/family-openai.html
+Tone,Sol/L,1994,1000,0.053,USD/script,60.0,per script,,±37,2026-12-27,https://benchmark.towardsai.com/compare/family-openai.html
+Tone,Sol/M,1960,1000,0.057,USD/script,72.0,per script,,±41,2026-12-27,https://benchmark.towardsai.com/compare/family-openai.html
+Tone,Sol/H,1939,1000,0.073,USD/script,102.0,per script,,±40,2026-12-27,https://benchmark.towardsai.com/compare/family-openai.html
+Tone,Sol/Max,1933,1000,0.274,USD/script,516.0,per script,,±47,2026-12-27,https://benchmark.towardsai.com/compare/family-openai.html
+Tone,Sol/X,1931,1000,0.099,USD/script,162.0,per script,,±40,2026-12-27,https://benchmark.towardsai.com/compare/family-openai.html
+Tone,Terra/H,1806,1000,0.027,USD/script,54.0,per script,,±33,2026-12-27,https://benchmark.towardsai.com/compare/family-openai.html
+Tone,Terra/Max,1803,1000,0.071,USD/script,216.0,per script,,±38,2026-12-27,https://benchmark.towardsai.com/compare/family-openai.html
+Tone,Terra/L,1800,1000,0.027,USD/script,54.0,per script,,±34,2026-12-27,https://benchmark.towardsai.com/compare/family-openai.html
+Tone,Terra/M,1792,1000,0.027,USD/script,54.0,per script,,±41,2026-12-27,https://benchmark.towardsai.com/compare/family-openai.html
+Tone,Terra/X,1786,1000,0.028,USD/script,54.0,per script,,±44,2026-12-27,https://benchmark.towardsai.com/compare/family-openai.html
+Tone,Luna/H,1628,1000,0.003,USD/script,60.0,per script,,±35,2026-12-27,https://benchmark.towardsai.com/compare/family-openai.html
+Tone,Luna/Max,1620,1000,0.0049,USD/script,132.0,per script,,±40,2026-12-27,https://benchmark.towardsai.com/compare/family-openai.html
+Tone,Luna/M,1604,1000,0.0027,USD/script,48.0,per script,,±38,2026-12-27,https://benchmark.towardsai.com/compare/family-openai.html
+ToneScore,Astra/Max,85.6,100,0.705,USD/script,414.0,per script,,,2026-12-27,https://benchmark.towardsai.com/compare/family-openai.html
+ToneScore,Astra/M,85.3,100,0.231,USD/script,108.0,per script,,,2026-12-27,https://benchmark.towardsai.com/compare/family-openai.html
+ToneScore,Sol/L,83.5,100,0.053,USD/script,60.0,per script,,,2026-12-27,https://benchmark.towardsai.com/compare/family-openai.html
+ToneScore,Sol/M,83.4,100,0.057,USD/script,72.0,per script,,,2026-12-27,https://benchmark.towardsai.com/compare/family-openai.html
+ToneScore,Sol/H,83.2,100,0.073,USD/script,102.0,per script,,,2026-12-27,https://benchmark.towardsai.com/compare/family-openai.html
+ToneScore,Sol/Max,83.0,100,0.274,USD/script,516.0,per script,,,2026-12-27,https://benchmark.towardsai.com/compare/family-openai.html
+ToneScore,Sol/X,83.0,100,0.099,USD/script,162.0,per script,,,2026-12-27,https://benchmark.towardsai.com/compare/family-openai.html
+ToneScore,Terra/H,81.9,100,0.027,USD/script,54.0,per script,,,2026-12-27,https://benchmark.towardsai.com/compare/family-openai.html
+ToneScore,Terra/Max,82.0,100,0.071,USD/script,216.0,per script,,,2026-12-27,https://benchmark.towardsai.com/compare/family-openai.html
+ToneScore,Terra/L,81.8,100,0.027,USD/script,54.0,per script,,,2026-12-27,https://benchmark.towardsai.com/compare/family-openai.html
+ToneScore,Terra/M,81.8,100,0.027,USD/script,54.0,per script,,,2026-12-27,https://benchmark.towardsai.com/compare/family-openai.html
+ToneScore,Terra/X,81.7,100,0.028,USD/script,54.0,per script,,,2026-12-27,https://benchmark.towardsai.com/compare/family-openai.html
+ToneScore,Luna/H,79.9,100,0.003,USD/script,60.0,per script,,,2026-12-27,https://benchmark.towardsai.com/compare/family-openai.html
+ToneScore,Luna/Max,80.0,100,0.0049,USD/script,132.0,per script,,,2026-12-27,https://benchmark.towardsai.com/compare/family-openai.html
+ToneScore,Luna/M,79.6,100,0.0027,USD/script,48.0,per script,,,2026-12-27,https://benchmark.towardsai.com/compare/family-openai.html
+Voice,Astra/Max,82.4,100,0.705,USD/script,414.0,per script,,,2026-12-27,https://benchmark.towardsai.com/compare/family-openai.html
+Voice,Astra/M,82.7,100,0.231,USD/script,108.0,per script,,,2026-12-27,https://benchmark.towardsai.com/compare/family-openai.html
+Voice,Sol/L,79.7,100,0.053,USD/script,60.0,per script,,,2026-12-27,https://benchmark.towardsai.com/compare/family-openai.html
+Voice,Sol/M,79.7,100,0.057,USD/script,72.0,per script,,,2026-12-27,https://benchmark.towardsai.com/compare/family-openai.html
+Voice,Sol/H,79.5,100,0.073,USD/script,102.0,per script,,,2026-12-27,https://benchmark.towardsai.com/compare/family-openai.html
+Voice,Sol/Max,78.9,100,0.274,USD/script,516.0,per script,,,2026-12-27,https://benchmark.towardsai.com/compare/family-openai.html
+Voice,Sol/X,78.9,100,0.099,USD/script,162.0,per script,,,2026-12-27,https://benchmark.towardsai.com/compare/family-openai.html
+Voice,Terra/H,76.4,100,0.027,USD/script,54.0,per script,,,2026-12-27,https://benchmark.towardsai.com/compare/family-openai.html
+Voice,Terra/Max,76.2,100,0.071,USD/script,216.0,per script,,,2026-12-27,https://benchmark.towardsai.com/compare/family-openai.html
+Voice,Terra/L,76.6,100,0.027,USD/script,54.0,per script,,,2026-12-27,https://benchmark.towardsai.com/compare/family-openai.html
+Voice,Terra/M,76.4,100,0.027,USD/script,54.0,per script,,,2026-12-27,https://benchmark.towardsai.com/compare/family-openai.html
+Voice,Terra/X,76.0,100,0.028,USD/script,54.0,per script,,,2026-12-27,https://benchmark.towardsai.com/compare/family-openai.html
+Voice,Luna/H,75.3,100,0.003,USD/script,60.0,per script,,,2026-12-27,https://benchmark.towardsai.com/compare/family-openai.html
+Voice,Luna/Max,74.0,100,0.0049,USD/script,132.0,per script,,,2026-12-27,https://benchmark.towardsai.com/compare/family-openai.html
+Voice,Luna/M,75.2,100,0.0027,USD/script,48.0,per script,,,2026-12-27,https://benchmark.towardsai.com/compare/family-openai.html
+News,Astra/H,76.0,100,0.22,USD/story,20.9,per story,,,2026-12-27,https://newslabs.io/leaderboard
+News,Astra/M,56.0,100,0.21,USD/story,14.6,per story,,,2026-12-27,https://newslabs.io/leaderboard
+Rewrite,Sol/M,27,28,0.0098,USD/single example,8.5,n=1,,,2026-12-27,https://flaviocopes.com/gpt-6-3-astra/
+Rewrite,Astra/M,28,28,0.037,USD/single example,9.0,n=1,,,2026-12-27,https://flaviocopes.com/gpt-6-3-astra/
+Bulk,Terra/H,98.5,100,0.53,USD/100 rows,1.75,sec/row,,,2026-12-27,https://autosheet.com/blog/gpt-6-1-terra-is-our-new-default-model-for-bulk-tasks
+Bulk,Sol/H,98.4,100,0.98,USD/100 rows,1.64,sec/row,,,2026-12-27,https://autosheet.com/blog/gpt-6-1-terra-is-our-new-default-model-for-bulk-tasks
+Bulk,Terra/L,98.4,100,0.44,USD/100 rows,1.31,sec/row,,,2026-12-27,https://autosheet.com/blog/gpt-6-1-terra-is-our-new-default-model-for-bulk-tasks
+Bulk,Terra/M,98.3,100,0.48,USD/100 rows,1.77,sec/row,,,2026-12-27,https://autosheet.com/blog/gpt-6-1-terra-is-our-new-default-model-for-bulk-tasks
+Bulk,Sol/M,98.2,100,0.85,USD/100 rows,1.28,sec/row,,,2026-12-27,https://autosheet.com/blog/gpt-6-1-terra-is-our-new-default-model-for-bulk-tasks
+Bulk,Sol/L,98.0,100,0.84,USD/100 rows,1.13,sec/row,,,2026-12-27,https://autosheet.com/blog/gpt-6-1-terra-is-our-new-default-model-for-bulk-tasks
+Bulk,Luna/H,97.2,100,0.057,USD/100 rows,1.94,sec/row,,,2026-12-27,https://autosheet.com/blog/gpt-6-1-terra-is-our-new-default-model-for-bulk-tasks
+Bulk,Luna/M,96.9,100,0.053,USD/100 rows,1.63,sec/row,,,2026-12-27,https://autosheet.com/blog/gpt-6-1-terra-is-our-new-default-model-for-bulk-tasks
+Bulk,Luna/L,96.6,100,0.05,USD/100 rows,1.43,sec/row,,,2026-12-27,https://autosheet.com/blog/gpt-6-1-terra-is-our-new-default-model-for-bulk-tasks

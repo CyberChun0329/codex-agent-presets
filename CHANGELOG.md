@@ -1,5 +1,17 @@
 # Changelog / 版本记录
 
+## 0.10.0
+
+### English
+
+- Retire Economy and refine task routing and collaboration across the three remaining presets.
+- Allow up to 9 active subagents in routine work and up to 16 on demand by default. Show limits and updated benchmarks in the console.
+
+### 简体中文
+
+- 取消 Economy，完善三档的任务分工和协作方式。
+- 三档常规并发 9，默认可按需增派至 16。控制台显示并发设置并更新评测数据。
+
 ## 0.9.0
 
 ### English

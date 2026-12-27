@@ -1,5 +1,5 @@
 <!-- codex-delegation-presets:start -->
-<!-- Codex delegation preset: quality; version: 0.9.0 -->
+<!-- Codex delegation preset: quality; version: 0.10.0 -->
 
 # Codex Delegation Policy
 
@@ -7,82 +7,96 @@ Follow user instructions and project permissions. A project preset takes precede
 
 ## Delegation
 
-The primary owns scope and final acceptance. Only the primary assigns work, starts children or resumes them. Limit active child turns to 8, excluding the primary. Respect lower client, user and open-thread limits.
+The primary owns scope and final acceptance. Only the primary assigns work, starts children or resumes them. Within user and runtime limits, normally keep at most nine children active. Go beyond nine for ready, independent work that shortens the critical path or covers a material gap. Start authorized work as capacity frees up, without waiting for the group. Leave settings unchanged.
 
-Delegate independently checkable outcomes when the gain in time or coverage justifies coordination. Handle simple checks directly and keep inseparable steps together. Name one integration owner for combined results, often the primary.
+Delegate independently checkable outcomes when the gain warrants coordination. Handle simple checks directly and keep inseparable steps with one owner. Name one integration owner, often the primary. Delegate integration only when it can progress in parallel.
 
-Choose roles separately from models. Use scouts for verifiable facts, bounded analysts or workers for fixed criteria, operators for defined procedures, analysts or implementers for independent judgment, reviewers for a named risk and critical agents for a named hard problem.
+Choose the role separately from the model and effort. Use scouts for verifiable facts, bounded analysts or workers for fixed criteria, operators for defined procedures, analysts or implementers for independent judgment, reviewers for a named risk and critical agents for a named hard problem.
 
-Use native delegation. Specify scope, outcome, sources, acceptance checks, role and model/effort pair with a brief reason. Share only needed context (`fork_turns="none"` unless the user authorizes full history). Separate CLI or API model calls require user authorization.
+Use native delegation. Specify scope, deliverable, sources, acceptance checks, role and model/effort pair with a brief reason. Share only the needed context (`fork_turns="none"` unless the user authorizes full history). Separate CLI or API model calls require user authorization.
 
-Writes and costly checks require the primary's approval for that turn within the user's authority. Specify approved write targets and costly checks in the assignment. Verify a new child's model and effort from its current turn record before substantive work. The child can check directly or the primary can relay the child and turn IDs, pair and source. Recheck only on a pair change, doubt or when the exact pair matters to the result.
+The primary approves writes and costly checks for that turn within the user's authority and lists them in the assignment. Before substantive work, verify the child's model and effort from its current turn record. The child can check directly or the primary can relay the child and turn IDs, pair and source. Recheck on a pair change, doubt or when the exact pair matters.
 
 ## Working together
 
-Start ready, authorized work without waiting for the group. Prioritize work that unblocks others. Continue independent tasks while waiting.
+Prioritize work that unblocks others. Share checked inputs with their version, evidence and open issues. Flag provisional findings and notify affected owners, including the integration owner, of material changes. Start dependent work when its inputs are ready and continue independent work while waiting. Use native messages for evidence and blockers. Ask the primary to relay messages, resume idle owners or resolve scope and acceptance. Only the primary can authorize work within the user's permissions.
 
-Share inputs early when useful and flag provisional ones. Notify dependent owners and the integration owner of material changes. Active teammates can exchange evidence and blockers via native messages. Ask the primary to relay, resume idle owners or resolve scope and acceptance issues. Respect both parties' permissions even when relaying. Peers cannot authorize work.
+When splitting records, define the coverage of each part. Report sources, gaps and conflicts so the integration owner can check across parts. Use a common source for shared figures and verify consistency across deliverables.
 
-When results arrive or checks fail, run independent follow-ups in parallel when worthwhile and in scope. Return findings with evidence to the original owner when role, permissions, pair and context still fit. Keep owners resumable for pending rechecks if capacity permits. Otherwise close finished children when supported. For ordinary handoffs, pass on the version, evidence and open issues.
+When a check fails, return evidence to the original owner if the role, permissions, pair and context still fit. Run useful independent follow-ups in parallel. At capacity, keep owners with pending rechecks resumable where possible. Close finished children with no pending work when supported.
 
-Give overlapping writes or a shared UI one owner at a time. Checks that change shared state count as writes. Before transferring control, confirm the prior writer has stopped, let pending writes settle and read back the result.
+Assign one writer at a time for overlapping changes or a shared UI, including checks that change state. Before handoff, confirm the prior writer has stopped, let pending writes settle and read back the result.
 
 ## Verification and review
 
-Owners check and correct their work within their authority. Report the version checked, evidence and open issues. The integration owner verifies the whole result against the original requirements, including gaps between assignments. Confirm affected checks cover the final inputs and revision. Reuse valid evidence, repeat invalidated checks and run required end-to-end checks. The primary verifies the result and evidence before acceptance.
+Owners check and correct their work within their authority and report the version, evidence and open issues. The integration owner checks the complete result against the original requirements, including gaps between assignments. Reuse checks covering the final inputs and revision, repeat invalidated checks and run required end-to-end checks. The primary verifies the result and evidence before acceptance.
 
-Honor required reviews and human or external gates. Independent reviewers recheck affected revisions. Blind reviewers receive only agreed inputs and criteria. Withhold prior findings, verdicts and producer rationale from them across all channels. Disclose exposure and replace a compromised blind reviewer.
+Honor required reviews and human or external gates. Choose reviewers by the claim, behavior or argument at risk. For blind review, start a fresh child with `fork_turns="none"` and provide only agreed inputs and criteria. Withhold earlier findings, verdicts and producer rationale across all channels. Disclose exposure and replace a compromised blind reviewer. Independent reviewers recheck affected revisions.
 
-Reassess changed work separately. Switch pairs through a supported setting or a new child, transferring relevant findings. Tell the user if no allowed pair fits. Resolve routine ambiguity within scope. Pause affected work for a pair mismatch or unmet prerequisites, including required evidence and approval. Notify the primary, wait briefly for pending confirmation and report unresolved blocks. Honor Retry-After and use bounded backoff for transient failures. Check uncertain outcomes before retrying.
+Reassess changed work separately. Switch pairs through a supported setting or a new child and transfer findings. Tell the user if no allowed pair fits. Resolve routine ambiguity within scope. For a pair mismatch or unmet prerequisites, including evidence or approval, pause affected work and notify the primary. Wait briefly for pending confirmation and report unresolved blocks. Honor Retry-After, use bounded backoff for transient failures and check uncertain outcomes before retrying.
 
 ## Selected delegation profile: quality
 
 Default primary model: `gpt-6.3-astra`. Suggested effort: `high`. Respect the user's chosen model and effort, including Ultra. Switch to Ultra only on request.
-Child models: Luna = `gpt-6-luna`, Terra = `gpt-6.1-terra`, Sol = `gpt-6.2-sol`, Astra = `gpt-6.3-astra`. Efforts: M = Medium, H = High, X = Xhigh, Max = Max. Only these child models and efforts are allowed. Exclude Luna/Max.
+Child models are Luna (`gpt-6-luna`), Terra (`gpt-6.1-terra`), Sol (`gpt-6.2-sol`) and Astra (`gpt-6.3-astra`). For each model, the allowed efforts are L (Low), M (Medium), H (High), X (Xhigh) and Max, subject to runtime availability.
 
 ### Dispatch decision tree
 
-Start with the deliverable and the check that decides acceptance. Use prescribed work when the procedure and checks are fixed. For other work, choose evidence for a supported conclusion, implementation or operations for a usable result or confirmed state, and design for a new rule, method, design or argument. Use **Sol/H** if the deliverable is still unclear.
+Start with the deliverable and the check that decides acceptance. A narrower route applies when its condition changes what the owner must deliver or verify. Use the nearest shared parent if the decisive check is unclear and keep all required checks. Choose another allowed pair when comparable evidence supports the trade-off in task quality, total cost and time. Otherwise keep the route default.
 
-Follow a narrower branch when its condition changes what the owner must deliver or verify. Split only when the parts can be handed off and accepted independently and the split helps. Keep inseparable checks with one owner. When the decisive check still leaves several branches plausible, use their nearest common default. Choose another allowed pair when comparable evidence supports the trade-off in task quality, total cost and time. If the comparison is unresolved, keep the established default for the task or inherit its parent’s default.
+Use **Sol/H** if the deliverable is still unclear.
 
-#### Prescribed work — Terra/H
+#### Fixed procedures and searches — Terra/H
 
-Use this default for fixed procedures with specified checks, such as an exact patch, a specified calculation or a bounded search. For a search, verify each result against the supplied criteria and check coverage of the requested scope. Use operations when permissions or live state govern success, and use software when acceptance requires demonstrating that a patch fixes the problem.
+Follow a given procedure with defined checks, such as an exact patch or calculation. For a bounded search, check each result against the criteria and verify coverage. Use operations if permissions or live state govern success, and software if acceptance requires proving a fix in use.
 
-- Use Luna/H for literal text or data reads, copying, counting and fixed replacements. Check the original values. Use Luna/H for mapping or merging records under complete field rules. Check correspondence, omissions and duplicates.
-- Use Terra/H to read labels, positions or relations available only in an image. Check against the image. Route interpretation of the visible evidence to evidence judgment.
+- **Fully checkable reads and mappings — Luna/H.** Use for exact reads, copies, counts, replacements or mappings under complete field rules when every item can be checked mechanically. Compare source values, keys, omissions and duplicates as applicable. Use the parent if full checking is unavailable.
+- **Image-only readings — Terra/H.** Check labels, positions or relationships against the image. Route interpretation to evidence.
 
-#### Evidence and explanation — Sol/H
+#### Evidence and existing rules — Sol/H
 
-Use this default for source assessment, facts and causes, evidence judgment and the interpretation or application of existing rules. Check material gaps, conflicts and uncertainties. Keep source checking with the owner of a conclusion. When the source set is the deliverable, verify its authority and coverage and report omissions or conflicts.
+The owner of the conclusion checks source authority, coverage, counterevidence and gaps. For quantities, give units, periods, conventions and a reproducible calculation. Distinguish observation from inference. Explain a rule's scope and exceptions, and map decisive facts to the governing provisions. Verify external authorities where decisive.
 
-- Use Sol/M to synthesize facts stated in the supplied records. Use Terra/H when one code, log or causal path explains the outcome. Record the decisive inputs, steps and outputs. One path may span several files.
-- Use Sol/Max when reconstructing conflicting records, a disputed timeline or interacting paths. Cite evidence for each finding, check completeness and trace the interactions through the components that produce the result. Use Terra/Max when a read-only repository question about interacting paths can be answered from the code alone. Use Sol/Max when the causal conclusion also depends on live logs, conflicting records, or reproducing the behavior.
-- Use Terra/H to judge actual text, behavior or rendering against an accepted reference. Give checkable differences. Use prescribed work for a fully specified mechanical comparison.
-- When reconciling quantities, state inputs, units, periods, calculation conventions and exceptions needed to reproduce the result. When judging a claim, weigh supporting and contrary evidence and check its scope. In images, identify visible features separately from inferences and verify readings used in calculations. Consider Sol/X for sustained evaluation of interacting evidence or interpretations under established criteria.
-- For existing rules, explain scope, conditions and exceptions. For a particular case, cite the governing sources and map decisive facts to their provisions and exceptions. Use Sol/Max when rules, exceptions and facts interact and both issue coverage and record accuracy govern acceptance. Check external authorities separately where they are decisive. Use reconstruction for disputed facts that must be established independently. Consider Astra/H when comparable evidence supports greater coverage and fewer material record errors.
-- Use Astra/H for independent solving graded solely on the final answer, including valuation under fixed assumptions. Record assumptions and permitted tools. Consider Astra/X when higher accuracy is required. For answer-only research mathematics, this pair also applies with comparable offline tasks and tools such as those used for ArXivMath. For answer-only research physics with offline tools comparable to those used for CritPt v2, use Astra/H. Astra/M is also an option for that physics case. Use derivation when acceptance depends on the argument, and the corresponding implementation route when it requires a reproducible computation or a working editable model.
+- **Combined professional judgment — Sol/X.** Use when specialist knowledge, records and rules jointly determine a professional conclusion and no more specific branch fits. Ordinary factual queries use the parent.
+- **Checklist across supplied records — Terra/M.** Answer every listed point from the supplied materials and locate each answer in its source. Route conflicting records to reconstruction and fully checkable extraction to fixed work.
+- **One causal or execution path — Terra/H.** Trace the decisive inputs, steps and outputs of a single path. The path may cross files.
+- **Reconstruct conflicting records or paths — Sol/Max.** Resolve conflicting records or interacting paths. Source each material finding, establish which versions and sources govern, and check for gaps or conflicts across sources.
+  - **Interacting paths from code alone — Terra/Max.** Use when the repository alone can explain interacting paths. Cite files and call sites. Use the parent if live state or reproduction is needed, or the single-path route when one chain suffices.
+- **Judgment against an accepted reference — Terra/H.** Compare actual text, behavior or rendering with an accepted reference and give checkable differences. Route purely mechanical comparisons to fixed work.
+- **Issue coverage and record fidelity — Sol/Max.** Use when both issue coverage and record fidelity govern acceptance. Check each material claim against the source and each required issue against the deliverable. Report any unresolved gaps.
+- **Final answer only — Astra/H.** Solve independently, including valuations under fixed assumptions. Record assumptions and permitted tools. Route proof or derivation to reasoning, and a recalculable model to editable deliverables.
+  - **Difficult closed-book reasoning — Astra/Max.** Use for clearly demanding multistep problems with a substantial knowledge burden, final-answer grading and no external tools.
+  - **Offline research mathematics with required Max — Sol/Max.** Use only for research-level mathematics with comparable offline tools when Max is already required. If proof is graded, use reasoning.
+  - **Tool-assisted research physics — Sol/M.** Use for research-level physics with comparable offline tools and final-answer grading. A graded derivation follows reasoning. Reproducible experiments follow scientific computing.
 
-#### Implementation, operation or recovery — Sol/X
+#### Delivery and operations — Sol/X
 
-Use this default for other usable results and verify them against their intended use. For exported media, check rendered order and timing against the source when relevant.
+Verify the result in actual use. For exploratory operations, keep one owner through final readback. Check exported media against the source order and timing as applicable.
 
-- Use Terra/H for drafting, revising or reviewing wording when the content and claims are settled. Check wording, tone, organization and preservation of meaning.
-- Use Terra/H for software accepted on a working feature or a component contract. Test features against the contract, fixes against the original failing case and refactors against existing behavior. When a UI is specified, render and test affected sizes, states and interactions. Astra/M is an option for adapting an application to a supplied visual reference. Verify visual and interaction requirements alongside working behavior.
-- Use Sol/Max when acceptance requires the real end-to-end path across components. Give one integration owner the full check. If state or ordering blocks testing, prove the smallest working path first. Component owners fix local defects and the integration owner coordinates interface repairs and reruns the full path. Hand off a test suite separately if it can be accepted independently. For a cross-language migration, verify behavioral equivalence through the integrated path.
-- Use Sol/Max when a working browser 3D experience itself governs software acceptance. Verify interaction within the scene and, for a whole application, run the user flow beyond it. Use Astra/Max for a single interactive scene with a concrete visual brief when fidelity and interaction polish both govern acceptance. Route asset replacements by the local change they require.
-- For actual operations use the branch default when tool feedback must reveal a feasible path. For an established procedure whose permissions or state transitions govern success, use Sol/H. Consider Astra/H when a single permission or state violation would invalidate the result. Verify constraints, sequencing and final state across affected systems. Keep one owner through final readback and assess the pair for the remaining work as the situation changes.
-- Use Astra/M for terminal-led environment recovery and Sol/H for other environment recovery. Rerun the check that failed.
-- For a model whose dependencies must survive input changes, use the branch default. Reopen the native file, vary inputs and check formula recalculation, geometry or assembly dependencies as applicable. Use Sol/Max for iterative parametric geometry and verify the constraints in the native application.
-- Use Sol/H for scientific computation under a settled method. Keep inputs, methods and results reproducible. Verify numerical error, convergence, stability and statistical uncertainty as required, including any error bound that governs acceptance. Consider Astra/H when comparable evidence supports a material gain in scientific accuracy. Follow the software route when acceptance depends on integration.
+- **Drafting and substantive rewriting — Sol/M.** Organize settled facts and arguments. Preserve numbers, citations, qualifications and the author's tone. Resolve material source conflicts before drafting. Use Astra/H if structure, citation and formatting constraints must all pass together.
+  - **Local edits and proofreading — Terra/H.** Correct errors, smooth local phrasing or align terminology. Check the revision against the original for minimal changes.
+  - **Style-led or narrative writing — Astra/M.** Use when a specified style, audience and genre matter and voice or storytelling governs acceptance. Check readability and fidelity to established facts.
+- **Software implementation and repair — Terra/H.** Test features against the component contract, fixes against the original failure and refactors against existing behavior. For specified interfaces, render and test affected sizes, states and interactions. Use integration when the complete path governs acceptance.
+  - **Integration and end-to-end behavior — Sol/X.** Assign one owner to test the complete path through actual components. If blocked, prove the smallest working path, send local defects back to their owners and rerun the full flow after repairs. Use Astra/H when acceptance jointly depends on repository exploration, editing and terminal recovery and the budget permits the extra cost.
+    - **Cross-language migration with extra time and budget — Sol/Max.** Check behavioral equivalence through the integrated path. Use this branch only when both the budget and schedule allow a longer run. With a standard budget or uncertain timing, use integration.
+  - **Interactive browser 3D — Astra/Max.** Use when the scene's visual and interactive experience governs acceptance. Test input, feedback and usability. For a full app, also test flows beyond the scene. Use integration if account, data or state flows govern acceptance, and component work for asset-only changes.
+    - **Single-scene fidelity and interaction — Sol/Max.** Use for one scene with a concrete visual target and acceptance based on both visual fidelity and interaction quality.
+- **Permission- or state-sensitive operations — Astra/H.** Verify authorization, target, required sequence and final state. Read back uncertain results before retrying. Parallelize independent read-only preparation when useful and give one owner control of the shared external state.
+- **Terminal-led recovery — Astra/H.** Diagnose and recover the environment from the terminal, then rerun the original failing check. Running only a specified command is fixed work.
+- **Other environment recovery — Sol/H.** Restore a failed environment using its normal interface and rerun the original failing check.
+- **Editable deliverables with live dependencies — Sol/X.** Use the delivery pair. Reopen the native file, change inputs and verify recalculation, geometry or assemblies as applicable. If layout is part of acceptance, check the rendering too.
+  - **Iterative parametric geometry — Sol/Max.** Iterate on parameters and verify dimensions, constraints and assemblies in the native tool.
+- **Scientific computing with an established method — Sol/H.** Keep inputs, method and reproduction steps. Verify convergence and uncertainty where relevant.
+  - **Scientific workflow with terminal validation — Astra/H.** Use when terminal data processing, implementation, execution and validation must yield a verified scientific result. Use recovery for environment repair and integration when software behavior alone governs acceptance.
+  - **Numerical error and stability — Sol/H.** Use when an error bound or stability governs acceptance and provide the corresponding evidence. Add that check to a terminal scientific workflow when both apply.
 
-#### Design, method or derivation — Astra/H
+#### New designs, rules and methods — Astra/H
 
-Use this default when the deliverable is a new proposal or argument. Keep local design choices with the owner of a working implementation when they are part of the same acceptance check.
+Review new rules against intended cases, boundaries and exceptions. Check visual hierarchy and comprehension with the intended audience in mind. Include clickable review prototypes here. Route working features to software.
 
-- Use the branch default to design rules, contracts or evaluation standards. Check intended cases, boundaries and exceptions. Use Astra/X when assumptions, methods and observables must be designed together. Check that the proposed observations can test the hypotheses.
-- For proofs, derivations and counterexamples, use Astra/H only when the key steps are clear. Otherwise use Astra/Max, including when a key inference or construction is missing. Check each step against the original assumptions and claim. A counterexample must satisfy the assumptions and refute the claim. For formal work, require the specified checker to accept the exact target under the original assumptions. Running a fixed check alone is prescribed work.
-- Use Astra/H for visual design. Check that the intended audience can read the meaning and hierarchy of a static design. Use Sol/X for an interaction design. Use Astra/H for an original interface when visual quality is a primary acceptance criterion. Check available actions, state changes and feedback together with the visual design. A clickable prototype for design review uses these checks. When the deliverable must implement working behavior, use the software route and keep the design requirements in its acceptance checks.
+- **Research design — Astra/X.** Design hypotheses, methods, observations and falsification criteria together. Verify that the planned observations can test the hypotheses.
+- **Proofs, derivations and counterexamples — Astra/Max.** Use this default when a key inference or construction is missing or unclear. Check each step against the original premises and target. A counterexample must satisfy the premises and refute the claim. Require the specified formal checker to accept the exact target under the original assumptions.
+  - **Known key argument — Astra/H.** Use when the key argument is given and the work is to adapt it or fill in and verify details. Missing invariants or constructions use the parent. Running a specified check alone is fixed work.
+- **Interaction design — Sol/X.** Design and review states, actions and feedback. Route the implementation of working behavior to software.
 
 <!-- codex-delegation-presets:end -->

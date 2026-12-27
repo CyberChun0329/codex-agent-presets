@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "codex-agent-presets",
-  "version": "0.9.0",
+  "version": "0.10.0",
   "description": "Choose, inspect, switch or restore a Codex delegation preset for one project or your whole account on this device.",
   "author": {
     "name": "CyberChun0329"
@@ -13,14 +13,14 @@
       "onboardingSkill": "./skills/presets/SKILL.md",
       "interface": {
         "displayName": "Codex Agent Presets",
-        "shortDescription": "Manage four Codex delegation presets",
+        "shortDescription": "Manage three Codex delegation presets",
         "category": "Developer Tools",
         "capabilities": [
           "Read",
           "Write"
         ],
         "defaultPrompt": [
-          "Open the preset panel and compare all four tiers.",
+          "Open the preset panel and compare the three tiers.",
           "Preview Quality for this project.",
           "Check this plugin for an update."
         ]

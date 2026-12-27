@@ -1,8 +1,8 @@
 # Codex Agent Presets
 
-**v0.9.0** · [简体中文](README.zh-CN.md) · [Install](#install) · [Open the console](#open-the-console) · [Update and undo](#update-and-undo) · [Changelog](CHANGELOG.md)
+**v0.10.0** · [简体中文](README.zh-CN.md) · [Install](#install) · [Open the console](#open-the-console) · [Update and undo](#update-and-undo) · [Changelog](CHANGELOG.md)
 
-Choose a primary model and delegate work in Codex with one plugin. Four presets use the same decision tree to select a subagent model and reasoning effort for each deliverable and its acceptance criteria. Set a default on this device or choose a preset for one project.
+Choose a primary model and a delegation preset for this device or one project. Each preset routes work by what the subagent must deliver and how the result will be checked.
 
 ## Install
 
@@ -28,7 +28,7 @@ Check the installed version and enabled status, then open the console so I can c
 
 </details>
 
-**Installation leaves your settings in place.** If you use 0.7.3, its rules remain active until you apply a new preset. You can keep your existing roles, concurrency settings and `AGENTS.md`.
+**Installing or updating the plugin leaves applied presets in place.** To use the new rules, apply a tier in each scope you want to change. If you used Economy, choose one of the three current tiers or ask Codex to undo the old preset.
 
 ## Open the console
 
@@ -38,20 +38,19 @@ In the desktop app, go to **Plugins → Codex Agent Presets**. Click **Open plug
 2. Select a card to explore its rules. **Preview changes** optionally shows the subagent setting, the source of the concurrency limit and the files to be written.
 3. Click **Apply** on the tier you want. Codex may ask you to approve the write. The panel checks the saved files and reports the result.
 
-![Preset console with scope and preview controls above the cards, Apply on each card and the concurrency option below](docs/images/console.en.png)
+![Three presets with scope, Apply, preview and concurrency guidance](docs/images/console.en.png)
 
 The header shows the preset saved in the global file. The highlighted card is the tier you are viewing. A project can override the global preset. If the entry is missing after installation, restart the desktop app and check that the plugin is enabled. The standalone HTML file supports offline browsing only.
 
 ## Choose a tier
 
-| Tier | Preference | Default primary model | Suggested effort | Default subagent limit |
-| --- | --- | --- | --- | ---: |
-| [Economy](plugins/codex-agent-presets/profiles/economy.md) | Lower usage | GPT-6.2 Sol | Medium | 3 |
-| [Balance](plugins/codex-agent-presets/profiles/balance.md) | Quality for the cost | GPT-6.2 Sol | High | 6 |
-| [Quality](plugins/codex-agent-presets/profiles/quality.md) | Higher quality | GPT-6.3 Astra | High | 8 |
-| [Extra Quality](plugins/codex-agent-presets/profiles/extra-quality.md) | Pay more for difficult work | GPT-6.3 Astra | Xhigh | 8 |
+| Preset | Preference | Default primary | Suggested effort |
+| --- | --- | --- | --- |
+| [Balance](plugins/codex-agent-presets/profiles/balance.md) | Balance quality and cost | GPT-6.2 Sol | High |
+| [Quality](plugins/codex-agent-presets/profiles/quality.md) | Pay more for reliable results | GPT-6.3 Astra | High |
+| [Extra Quality](plugins/codex-agent-presets/profiles/extra-quality.md) | Prioritize demanding acceptance criteria | GPT-6.3 Astra | Xhigh |
 
-**Apply sets the default primary model and preserves your reasoning effort.** If you use Ultra, applying Quality keeps Ultra. If effort is unset, Codex chooses its default.
+**Apply** sets the default primary model and enables subagents. It preserves your reasoning effort, including Ultra. If you have no preference set, Codex chooses the effort.
 
 <details>
 <summary>Choosing by monthly subscription</summary>
@@ -62,49 +61,52 @@ Use these as starting points. Actual usage depends on the tasks and [plan limits
 | --- | --- |
 | Pro $500 | Quality or Extra Quality |
 | Pro $200 | Balance or Quality |
-| Pro $100 | Economy or Balance |
+| Pro $100 | Balance |
 | Plus $20 | Avoid using Ultra for routine work |
 
 </details>
 
-## Subagents and concurrency
+## How concurrency works
 
-**Apply** enables subagents in the selected scope's `config.toml`. A first application of Quality with no existing limit produces settings equivalent to the following.
+All three presets normally keep **up to 9 subagents active**. When extra independent work can shorten the critical path or cover an important gap, the primary can start more as soon as they are ready. A small task may need none.
+
+With no existing limit, Apply writes the following to the selected scope’s `config.toml`. It also updates a previous limit that the plugin still manages.
 
 ```toml
 [agents]
 enabled = true
-max_concurrent_threads_per_session = 8
+max_concurrent_threads_per_session = 16
 ```
 
-- **No custom limit.** The plugin writes the tier default. Switching from Quality to Balance changes the limit from 8 to 6.
-- **Custom or inherited limit.** The plugin preserves it by default, including the legacy `agents.max_threads` key. To use the tier value, select **Replace my concurrency limit with the tier default** below the cards before applying. The limit then follows future tier changes. Project changes stay in that project.
-- **The primary does not count toward the limit.** Codex caps open subagent threads. Each tier also caps active subagents in its instructions. With a custom limit of four, Quality can open at most four. Tasks may use fewer. See the [Codex subagent settings](https://learn.chatgpt.com/docs/agent-configuration/subagents#global-settings).
+**16 is capacity for open child threads.** The primary can use slots 10–16 without asking you to change settings. It does not rewrite the limit mid-task. Idle threads can occupy slots. The client and project may impose lower limits. [Codex subagent settings](https://learn.chatgpt.com/docs/agent-configuration/subagents#global-settings)
 
-The panel checks saved files. Existing chats may pick up global instructions on the next turn and keep their current primary model. Verify the active model, roles and concurrency in a new chat in the target directory. If instructions are missing, check project overrides, `AGENTS.override.md` and the project instruction size limit `project_doc_max_bytes`.
+Custom and inherited limits stay in place, including `agents.max_threads`. A custom 6 still limits the session to 6 children. A custom 20 stays at 20. Where an explicit V2 session total applies, that total includes the primary. **Preview changes** shows the saved limits before and after applying and their sources.
+
+The console reads files. If a limit comes only from a launch option or an active Codex profile, ask Codex to apply the preset in chat with `--keep-limit`. To check the active model, roles and limit, start a new chat in the target directory. If instructions are missing, check project overrides, `AGENTS.override.md` and `project_doc_max_bytes`.
 
 ## How agents work together
 
-Work can start as soon as its inputs are ready. If a check fails, the primary can ask the original owners to continue. For example, one agent can reproduce a bug on the failing revision while another prepares a fix in a separate copy. Only one agent at a time controls a shared interface or makes overlapping changes.
+One owner checks the combined result. For example, agents can check separate sets of records in parallel and report sources, gaps and conflicts. The owner reconciles them across sets. For linked deliverables, agree on shared figures first and check consistency at the end.
 
-Agents can share findings within their permissions. When a source changes, affected work is checked again. For example, a revised dataset may change both a chart and the conclusion drawn from it. One owner checks the combined result against the original request. The primary gives final approval. Blind reviewers receive only the agreed inputs and criteria.
+Only one writer controls a shared file or interface at a time. Agents can return failed checks to the original owner while independent work continues. Blind reviewers start with a fresh context and the agreed evidence and criteria.
 
 ## Explore routing and evidence
 
-Search the **Decision tree** and expand an entry to see its acceptance criteria. If no narrower condition applies, use the parent default. **Compare** can show only the differences across tiers. **Roles** describes the eight assignments.
+Search the **Decision tree** for a deliverable. When the narrower check does not apply, use the parent default. **Compare** shows differences across tiers. **Roles** describes the eight assignments.
 
-| Task | Economy | Balance | Quality | Extra Quality |
-| --- | --- | --- | --- | --- |
-| Copy data literally | Luna/M | Luna/H | Luna/H | Luna/H |
-| Deliver a component against its interface contract | Terra/M | Terra/H | Terra/H | Terra/H |
-| Verify a workflow across components | Terra/H | Sol/M | Sol/Max | Astra/H |
-| Repair a terminal environment and rerun the failing check | Terra/H | Astra/M | Astra/M | Astra/H |
+| Acceptance check | Balance | Quality | Extra Quality |
+| --- | --- | --- | --- |
+| Validate every copied value and key | Luna/L | Luna/H | Luna/H |
+| Proofread locally without changing meaning | Terra/H | Terra/H | Terra/H |
+| Rewrite a draft with settled claims | Sol/M | Sol/M | Astra/M |
+| Verify a workflow across components | Sol/X | Sol/X | Astra/H |
+| Recover a terminal environment and rerun the failed check | Astra/M | Astra/H | Astra/H |
 
-Luna, Terra, Sol and Astra refer to GPT-6 Luna, GPT-6.1 Terra, GPT-6.2 Sol and GPT-6.3 Astra. M, H and X stand for Medium, High and Xhigh.
+Luna, Terra, Sol and Astra refer to GPT-6 Luna, GPT-6.1 Terra, GPT-6.2 Sol and GPT-6.3 Astra. L, M, H, X and Max mean Low, Medium, High, Xhigh and Max.
 
-**Benchmarks** compares scores, costs per task and measured average times where available. A green dot marks a result for which no other priced entry on the chart is at least as good on both score and cost and better on at least one. Dollar costs do not translate directly into subscription usage.
+**Benchmarks** shows scores, USD costs and available time data. A green dot marks a result no other priced entry beats on one measure while matching or beating it on the other. Check the cost unit for each chart. API costs do not directly predict subscription usage.
 
-![Code migration scores, cost per task and average time](docs/images/benchmarks.en.png)
+![Benchmark comparison for a cross-language migration](docs/images/benchmarks.en.png)
 
 [All routes](benchmarks/routing.csv) · [Selection rationale](EVIDENCE.md) · [Industry benchmarks](INDUSTRY.md) · [Data and calculations](benchmarks/README.md)
 

@@ -1,0 +1,39 @@
+id,panel,cost,fit,checks
+01,II,single,context,Codex Fin Strategy Legal Medical Engineering Economics
+02,Bulk,single,context,Research Auto
+03,Bulk,single,related,
+05,MMMU,pass,context,Vials
+09,OI,single,context,Analysis Analyst Research Tax Legal Vials MMMU
+09p,Industry,single,review,II
+12,GDP,pass,related,GDPchecks LCR
+13,QA-hot,pass,context,QA-cold
+14,MLCR,pass,review,GDP QA-hot
+14c,QA,pass,direct,Codex
+18,SAGE,single,context,Rubric
+30,Harvey,single,review,HLAB HarveyCriteria Legal
+31,HLE,pass,context,Finance Analyst Crit
+31h,HLE,pass,related,OI
+33,Math,pass,direct,Sep Oct Nov
+35,Crit,pass,direct,PhysicsPass
+37,Life,single,context,Brief Auto Ops GDPval
+38,Rewrite,single,review,Tone News docx Prof
+38e,Bulk,single,context,Rewrite
+38v,Tone,single,related,ToneScore Voice News
+39,FC,single,context,FCgeneric Patch Vibe
+44,FC,single,review,Codex FCgeneric Vibe
+44m,Migration,single,direct,Migration130 FC-hot
+71,Arena3D,single,related,Vibe 3D
+73,3D,single,direct,Arena3D
+48,Auto,single,review,Calendar Inbox Ops
+56,Terminal,pass,related,TB TerminalVals TerminalOfficial
+56o,Ops,single,context,Life
+52,EMB,single,context,xlsx CAD
+55,CAD,single,context,Engineering
+57,Sci,pass,context,SciCode ScienceVals
+57t,Sci,pass,related,ScienceVals SciCode
+58,Sci,pass,context,SciCode
+60,Analysis,single,context,Presentation Vibe Mystery
+63,Mystery,single,context,Tinker20 Deep Physics
+64,Autoform,pass,review,Broken Lean Physics
+64a,Autoform,pass,context,Lean
+70,Vibe,single,context,Presentation

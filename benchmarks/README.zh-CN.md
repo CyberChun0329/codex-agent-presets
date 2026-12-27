@@ -1,46 +1,37 @@
-# 评测数据与复算
+# 评测数据和离线复算
 
-[English](README.md) · [当前分工表](routing.csv) · [选型依据](../EVIDENCE.zh-CN.md) · [行业指南](../INDUSTRY.zh-CN.md)
+[English](README.md) · [全部 38 条分工](routing.csv) · [选型方法](../EVIDENCE.zh-CN.md) · [行业指南](../INDUSTRY.zh-CN.md)
 
-## v0.8.0 数据表
+## 0.10.0
+
+在仓库根目录使用 Python 3.11 或以上版本运行。复算只读本地文件，省略 `--check` 可输出完整表格。
+
+```sh
+python3 -B benchmarks/v0.10.0/replay.py --check
+```
 
 | 文件 | 内容 |
 | --- | --- |
-| [routing.csv](v0.8.0/routing.csv) | 决策树中的 37 个任务节点和 13 项适用条件，包含中英文标签、验收条件和四档默认。[预设指引](../plugins/codex-agent-presets/profiles/)提供其他有条件的备选。 |
-| [observations.csv](v0.8.0/observations.csv) | 58 组评测数据中的 573 条标准化记录，保留得分、费用、耗时、风险及发布方链接。 |
-| [charts.json](v0.8.0/charts.json) | 插件面板 20 项评测图表的离线输入，含六个行业指数。 |
-| [codex-costs.csv](v0.8.0/codex-costs.csv) | 三项原生 Codex 评测的平均 token 数、单价、成绩及两种 API 费用估算，保留上一代 Astra 的版本对照。 |
-| [selection-tasks.csv](v0.8.0/selection-tasks.csv) 与 [initial.csv](v0.8.0/initial.csv) | 任务与评测的对应关系，及按公式得到的四档初选。 |
-| [sensitivity.csv](v0.8.0/sensitivity.csv) | 单项评测中改用线性距离或移除端点的初选变化。 |
-| [reviewed.csv](v0.8.0/reviewed.csv) 与 [changes.csv](v0.8.0/changes.csv) | 旧默认、公式初选、复核后选型及理由。另列变更选型的同口径数值对照，缺测的旧组合留空。 |
+| [观测](v0.10.0/observations.csv) | 83 组共 883 条有价格的观测，附可用的单位、日期、不确定性、风险指标和来源。同一评测可能分成多组。 |
+| [Codex 费用输入](v0.10.0/codex-costs.csv) | 三项 Codex 分项共 36 组平均 token 数和美元单价。输入和输出分别乘单价，相加后除以一百万。冷、热两种情景分别假设输入全部按普通价或全部按缓存读取价计算。 |
+| [行业](v0.10.0/industry.csv) · [写作](v0.10.0/writing.csv) | 六项行业指数及可用分项和缺测位置，另附按原单位记录的写作结果。部分写作评测未公布推理强度。 |
+| [任务](v0.10.0/tasks.csv) | 主要评测、计费口径、适用程度和辅助检查。辅助证据只供复核，不重复计分。 |
+| [复算脚本](v0.10.0/replay.py) · [选择结果](v0.10.0/selection.csv) | 逐项复算初选和敏感度，与从分工表读取的实际默认组合并列。 |
+| [控制台图表](v0.10.0/charts.json) | 29 张离线图表的数据。 |
 
-从仓库根目录用 Python 3 离线核对公式初选、端点敏感性、费用估算、图表数值和分工表。
+### 如何读表
 
-```sh
-python3 -B benchmarks/v0.8.0/replay.py
-```
+数据截至 2026 年 12 月 27 日。标有 `v0.8.0` 的记录沿用同一模型与强度的早期实测。比较前查看 `cost_basis` 和 `time_basis`。Codex 原生评测使用了不同客户端版本，成绩同时反映模型与客户端的表现。部分价格覆盖整套评测，估计耗时与实际运行时间可能不同。
 
-脚本只读取这里提供的数据表，以发布方观测值为输入。评测运行口径与复核判断见对应说明。[选型依据](../EVIDENCE.zh-CN.md) · [AA 代理评测方法](https://artificialanalysis.ai/methodology/coding-agents-benchmarking) · [AA 专项评测方法](https://artificialanalysis.ai/methodology/intelligence-benchmarking) · [Vals Index](https://www.vals.ai/benchmarks/vals_index)
+同一评测内取 `q / scale − k × log₂(C)` 最大的组合。比例、百分制或指数分、Omniscience 净分、Elo、单篇改稿的尺度依次为 1、100、200、1000、28。Balance、Quality、Extra Quality 的 `k` 依次为 0.05、0.025、0.0125。标为 `pass` 的评测用成本除以成功比例，估计每次通过的成本，前提是重试条件可比。`single` 列另列按单次成本的结果。
 
-## 选型方法
+有多个情景时，选取各情景中与当场最佳效用差距最大值最小的组合。比较缺测组合时，固定每个情景的已知最佳效用。新增结果可能改变这些参照值。`alternatives` 列展示权重上下浮动 25%、Elo 尺度取 700、1000、1250 及适用时改用单次费用得到的组合。缺测保留为空。
 
-按验收条件匹配任务。任务表的 `main` 用于公式初选，`checks` 提供旁证。综合分与组成评测分开使用，不同运行环境分别比较。原生分项分别复算普通输入与缓存读取两种费用情景。
-
-1. 在同一项评测中，先比较同时有成绩和成本数据的组合。取最便宜的组合为 `L`，同价取高分。最高分的组合为 `H`，同分取低价。得分为 `Q`、费用为 `C` 时，计算 `dQ = (Q_H − Q) / (Q_H − Q_L)` 与 `dC = log2(C/C_L) / log2(C_H/C_L)`。单点同时在质量与费用上占优时直接比较支配关系。
-2. 取 `dQ² + w × dC²` 最小的组合。Balance 的 `w = 1`，Economy 为 `2`，Quality 为 `0.5`，Extra Quality 为 `0.25`。所有有成本数据的组合均参加比较，四档沿用同一尺度表达不同偏好。
-3. 同一任务对应多项主要评测时，每两个组合只在双方都有得分和费用的评测中比较，等权平均距离差。仅在能和所有有成本数据的其他组合比较且未落败时列为初选。并列、循环与对照不足均单独标明。复算也对照线性距离 `dQ + w × dC`。
-4. 最后检查任务匹配、端点敏感性、风险、耗时及原默认。改选证据不足时保留原分工。实际验收仍以任务要求为准，较高的得分只说明相应评测设置下的表现。[变更与例子](../EVIDENCE.zh-CN.md#080-的选型变化)
-
-### 观测口径
-
-- `id` 标识一组比较，`panel` 标识评测或指标视图，`q` 保留发布方的 `unit`。`fraction` 的 0.6 展示为 60%，Elo 等分值保留原单位。`basis=measured` 表明成绩属于所列代际，费用和时长各有口径。`basis=floor` 表示同档位前代成绩，`source_model` 标明实际模型，费用和耗时留空。缺测行和缺价成绩都不进入成本比较。
-- `usd` 是发布方每题、每次测试或组合单位的美元费用，按可用的报告费用或来源公式复算。例如 Arena 用每次对战中位数，AA 行业指数用组合加权成本。Briefcase 的呈现、分析及评分项得分共用总评测成本。同面板内对照费用。[AA 费用口径](https://artificialanalysis.ai/methodology/intelligence-benchmarking) · [行业权重](https://artificialanalysis.ai/methodology/capability-indexes)
-- `FC`、`QA` 与 `Terminal` 行的 `cache` 有两种值。`0` 将全部平均输入按普通输入计价，`1` 按缓存读取计价。两种均用 Standard 短上下文每百万 token 单价计算 `(输入量 × 输入价 + 输出量 × 输出价) / 1,000,000`。这些情景未计缓存写入、长上下文或订阅价格。原生分项耗时缺失，综合榜耗时只适用于综合结果。[Codex 复算输入](v0.8.0/codex-costs.csv) · [AA Codex](https://artificialanalysis.ai/agents/coding-agents/codex) · [OpenAI 价目](https://developers.openai.com/api/docs/pricing#latest-models)
-- `seconds` 和 `time_basis` 标明实测或估算。图表使用 Codex 综合榜的平均代理运行时间，及有公布数据的 Vals 每题平均耗时。AA 的端点速度估时留在 CSV 供参考。`risk_metric` 和 `risk` 标明风险指标，如 AutomationBench 的违规事件总数和 Harvey 的每个已检查任务实质记录错误数。严格通过指标已考虑否决性错误，公式不重复扣分。[AutomationBench-AA](https://artificialanalysis.ai/evaluations/automationbench-aa) · [Harvey LAB-AA](https://artificialanalysis.ai/evaluations/harvey-lab-aa)
+对直接、相近或需要复核的证据，`adopt` 表示采用初选，`override` 表示复核后另选。标为 `context` 的评测只提供背景参照，`retain` 表示沿用原默认。脚本核对数值结果及其与实际默认的差异，评测能否代表任务仍需判断。
 
 ## 历史评测
 
-历史版本各自使用当时的模型代际、分工、计分和价格。为便于复算，保留原有路径。
+[0.8.0 数据](v0.8.0/) 和下方较早的表格及脚本用于复现旧版。当前默认组合以[分工表](routing.csv)和[三档指引](../plugins/codex-agent-presets/profiles/)为准。
 
 | 数据集 | 历史表格 |
 | --- | --- |

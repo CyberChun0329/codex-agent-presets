@@ -1,46 +1,37 @@
-# Benchmark data and reproduction
+# Benchmark data and replay
 
-[简体中文](README.zh-CN.md) · [Current routes](routing.csv) · [Selection rationale](../EVIDENCE.md) · [Industry guide](../INDUSTRY.md)
+[简体中文](README.zh-CN.md) · [All 38 routes](routing.csv) · [Selection rationale](../EVIDENCE.md) · [Industry guide](../INDUSTRY.md)
 
-## v0.8.0 tables
+## 0.10.0
+
+Run from the repository root with Python 3.11 or later. The calculation uses local files only. Omit `--check` to print the table.
+
+```sh
+python3 -B benchmarks/v0.10.0/replay.py --check
+```
 
 | File | Contents |
 | --- | --- |
-| [routing.csv](v0.8.0/routing.csv) | 37 task nodes and 13 conditions from the decision tree, with English and Chinese labels, acceptance checks and all four defaults. The [preset profiles](../plugins/codex-agent-presets/profiles/) include conditional alternatives. |
-| [observations.csv](v0.8.0/observations.csv) | 573 normalized score, cost, time and risk rows across 58 groups of benchmark results, with publisher URLs. |
-| [charts.json](v0.8.0/charts.json) | Offline inputs for the panel's 20 benchmark charts, including six industry indexes. |
-| [codex-costs.csv](v0.8.0/codex-costs.csv) | Mean tokens, price inputs, comparison scores and two API cost scenarios for three native Codex benchmarks. Includes previous-generation Astra for the release comparison. |
-| [selection-tasks.csv](v0.8.0/selection-tasks.csv) and [initial.csv](v0.8.0/initial.csv) | Task-to-test mapping and the four formula-based initial picks. |
-| [sensitivity.csv](v0.8.0/sensitivity.csv) | How single-panel picks respond to linear weighting and removal of an endpoint. |
-| [reviewed.csv](v0.8.0/reviewed.csv) and [changes.csv](v0.8.0/changes.csv) | Prior, initial and reviewed choices, with review notes and like-for-like numerical comparisons for changed routes. Blank historical results mark unavailable comparisons. |
+| [Observations](v0.10.0/observations.csv) | 883 priced observations in 83 result groups, with units, dates, uncertainty, risk fields and sources where available. Several groups describe the same evaluation. |
+| [Codex cost inputs](v0.10.0/codex-costs.csv) | 36 sets of mean token counts and USD rates for three Codex components. Multiply input and output tokens by the corresponding rates, add and divide by one million. Cold and hot use all regular input or all cached reads. |
+| [Industry](v0.10.0/industry.csv) · [Writing](v0.10.0/writing.csv) | Six capability indexes with available components and missing cells, plus writing results in their original units. Some writing tests do not report effort. |
+| [Tasks](v0.10.0/tasks.csv) | Primary comparison, cost basis, evidence fit and related checks. Related checks inform review and do not earn extra votes. |
+| [Replay](v0.10.0/replay.py) · [Selection](v0.10.0/selection.csv) | Recomputed signals and sensitivity for each task and preset, alongside the defaults read from the routing table. |
+| [Charts](v0.10.0/charts.json) | Data for the 29 offline console charts. |
 
-From the repository root, verify the formula outputs, endpoint sensitivity, cost scenarios, chart figures and routing tables offline using Python 3.
+### Reading the results
 
-```sh
-python3 -B benchmarks/v0.8.0/replay.py
-```
+The snapshot closes on 2026-12-27. Rows marked `v0.8.0` carry forward earlier measurements for the same model and effort. Check `cost_basis` and `time_basis` before comparing. Native Codex runs span different client versions. Scores reflect both the model and the client. Some prices cover an entire suite. Estimated durations may differ from wall time.
 
-The checker reads only the included tables. It takes the published observations as inputs. Evaluation settings and model choices are documented separately. [Evidence guide](../EVIDENCE.md) · [AA coding methodology](https://artificialanalysis.ai/methodology/coding-agents-benchmarking) · [AA evaluation methodology](https://artificialanalysis.ai/methodology/intelligence-benchmarking) · [Vals Index](https://www.vals.ai/benchmarks/vals_index)
+Within one comparison, maximize `q / scale − k × log₂(C)`. The scale is 1 for fractions, 100 for percentages and index points, 200 for the signed Omniscience score, 1000 for Elo and 28 for the single rewrite example. The values of `k` are 0.05, 0.025 and 0.0125 for Balance, Quality and Extra Quality. For `pass` rows use cost divided by the measured success fraction as a proxy for cost per pass. This assumes comparable retries. The `single` column also shows the choice at single-attempt cost.
 
-## Selection method
+For multiple scenarios, minimize the largest gap to each scenario’s best utility. For incomplete coverage the comparison fixes the best observed utility in each scenario. A new result may change these benchmarks. `alternatives` varies the weight by ±25%, tries Elo scales of 700, 1000 and 1250, and tests single-attempt cost where applicable. Missing measurements remain unknown.
 
-Pick a task by its acceptance check. In the task mapping, `main` names the panels used in the initial selection and `checks` names supporting comparisons. Keep composite scores separate from their constituents and keep different harnesses separate. For native components, compare the regular-input and cached-read scenarios independently.
-
-1. Within a panel, use the priced candidates. Let `L` be the least expensive candidate, with the higher score breaking a price tie. Let `H` be the highest-scoring candidate, with the lower price breaking a score tie. At score `Q` and cost `C`, compute `dQ = (Q_H − Q) / (Q_H − Q_L)` and `dC = log2(C/C_L) / log2(C_H/C_L)`. Use direct dominance when a single point wins on both dimensions.
-2. Minimize `dQ² + w × dC²` with `w = 1` for Balance, `2` for Economy, `0.5` for Quality and `0.25` for Extra Quality. All priced points remain eligible. The weights express preferences and use the same scale in every preset.
-3. For multiple main panels, compare pairs only on panels where both have a price and a score. Average the comparable loss differences with equal weight. An initial pick must be comparable with every priced competitor and never lose. Ties, cycles and incomplete comparisons remain visible. In the replay, try `dQ + w × dC` as a check on the shape of the formula.
-4. Review the initial answer against task fit, endpoint sensitivity, risk, time and the old default. Keep the previous route when the evidence is insufficient for a switch. The final acceptance test remains the task's check. A higher observed score gives conditional evidence under the measured setting. [Decisions and examples](../EVIDENCE.md#decisions-in-080)
-
-### Observation units
-
-- `id` identifies the comparison, `panel` identifies the test or result view, and `q` uses the publisher's `unit`. A `fraction` of 0.6 displays as 60%, while Elo and other points stay in their native units. `basis=measured` means the score uses the named generation, with API cost and duration following their own accounting conventions. `basis=floor` gives a previous-generation score for the same effort, identifies that generation in `source_model` and leaves time and cost empty. The same panel can have missing rows or unpriced scores. The formula excludes those candidates from its priced comparisons.
-- `usd` is USD per publisher task, test or portfolio unit. Where available, use a reported cost or the source's reconstruction. For example, the Arena comparison uses median cost per battle, and the AA industry indexes use weighted portfolio costs. Compare costs within the same panel. AA Briefcase presentation, analysis and rubric rows share the overall run cost. [AA cost methodology](https://artificialanalysis.ai/methodology/intelligence-benchmarking) · [AA index weights](https://artificialanalysis.ai/methodology/capability-indexes)
-- The `FC`, `QA` and `Terminal` rows have two values for `cache`. `0` prices all mean input tokens as regular input, `1` prices all as cached reads. In either case, compute `(input_tokens × input_rate + output_tokens × output_rate) / 1,000,000` using Standard short-context prices per million tokens. These scenarios omit cache writes and the effects of long-context or subscription pricing. Component latencies are unavailable and composite latency applies only to the combined index. [Codex inputs](v0.8.0/codex-costs.csv) · [AA Codex](https://artificialanalysis.ai/agents/coding-agents/codex) · [OpenAI pricing](https://developers.openai.com/api/docs/pricing#latest-models)
-- `seconds` and `time_basis` identify measured and estimated times. The charts use mean Codex agent wall time for the composite and mean reported Vals test duration where available. AA modeled time from endpoint rates remains in the CSV for context. `risk_metric` and `risk` identify measures such as total AutomationBench violation events and Harvey material record errors per checked task. The strict scores already account for disqualifying errors, so the formula adds no risk penalty. [AutomationBench-AA](https://artificialanalysis.ai/evaluations/automationbench-aa) · [Harvey LAB-AA](https://artificialanalysis.ai/evaluations/harvey-lab-aa)
+For direct, related and reviewed evidence, `adopt` accepts the signal and `override` records a reviewed alternative. For `context`, the signal describes a related benchmark only and `retain` keeps the prior default. The replay checks numerical results and their comparison to the defaults. It cannot establish whether a benchmark represents a task.
 
 ## Historical benchmarks
 
-The earlier releases use their own model generations, routes, score units and pricing assumptions. Their files remain at the original paths for reproduction.
+The [0.8.0 data](v0.8.0/) and earlier tables and scripts below reproduce past versions. Only the current [routing table](routing.csv) and [profiles](../plugins/codex-agent-presets/profiles/) describe current defaults.
 
 | Dataset | Archived tables |
 | --- | --- |

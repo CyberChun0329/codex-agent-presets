@@ -1,8 +1,8 @@
 # Codex Agent Presets
 
-**v0.9.0** · [English](README.md) · [安装](#安装) · [打开控制台](#打开控制台) · [更新和撤销](#更新和撤销) · [版本记录](CHANGELOG.md)
+**v0.10.0** · [English](README.md) · [安装](#安装) · [打开控制台](#打开控制台) · [更新和撤销](#更新和撤销) · [版本记录](CHANGELOG.md)
 
-用一个插件管理 Codex 的主模型和子代理分工。四档共用一棵决策树，按每项工作的交付物和验收条件选择模型与推理强度。可以给整台电脑设置默认档，也可以只为一个项目选档。
+为本机或单个项目选择默认主模型和子代理分工。三档共用一棵决策树，按每个子任务的交付物和验收条件选择模型与推理强度。
 
 ## 安装
 
@@ -28,32 +28,29 @@ codex plugin add codex-agent-presets@codex-agent-presets
 
 </details>
 
-**安装本身不改分工。** 从 0.7.3 升级时，原预设会保留到你首次应用新档位。无需提前删除角色、重置并发或清空 `AGENTS.md`。
+**安装或更新插件会保留已应用的分工。** 要启用新规则，请在相应范围重新应用档位。原来使用 Economy 的用户可改选现有三档之一，也可以让 Codex 撤销旧预设。
 
 ## 打开控制台
 
 在桌面端进入 **插件 → Codex Agent Presets**，点击详情页右上角的 **打开插件**。旁边的「设置」管理插件本身。也可以在新会话里说「打开 Agent Presets 面板」。
 
-![插件详情页右上角的“打开插件”按钮](docs/images/open-plugin.zh-CN.png)
-
 1. 在卡片上方选择 **本机全局** 或 **指定项目**。项目模式需要选中受信任的目录。
 2. 点卡片查看分工。想先核对开关、并发来源和目标文件时，点 **预览改动**。
 3. 直接点目标卡片下方的 **应用**。Codex 可能要求批准写入，完成后面板会显示回读结果。
 
-![四档控制台，右上方选择范围，卡片下方应用，右下角可替换自设并发](docs/images/console.zh-CN.png)
+![三档控制台，卡片下方显示常规并发与配置上限](docs/images/console.zh-CN.png)
 
 左上角显示全局文件中的预设。高亮卡片表示正在查看的档位，项目设置可覆盖全局设置。若安装后没有入口，请重启桌面端并检查插件是否已启用。直接打开 HTML 只能离线浏览。
 
 ## 选哪个档位
 
-| 档位 | 偏好 | 默认主模型 | 建议推理强度 | 默认子代理并发上限 |
-| --- | --- | --- | --- | ---: |
-| [Economy](plugins/codex-agent-presets/profiles/economy.md) | 优先节省用量 | GPT-6.2 Sol | Medium | 3 |
-| [Balance](plugins/codex-agent-presets/profiles/balance.md) | 平衡质量与费用 | GPT-6.2 Sol | High | 6 |
-| [Quality](plugins/codex-agent-presets/profiles/quality.md) | 优先交付质量 | GPT-6.3 Astra | High | 8 |
-| [Extra Quality](plugins/codex-agent-presets/profiles/extra-quality.md) | 愿为疑难工作付出更高成本 | GPT-6.3 Astra | Xhigh | 8 |
+| 档位 | 偏好 | 默认主模型 | 建议推理强度 |
+| --- | --- | --- | --- |
+| [Balance](plugins/codex-agent-presets/profiles/balance.md) | 兼顾质量和成本 | GPT-6.2 Sol | High |
+| [Quality](plugins/codex-agent-presets/profiles/quality.md) | 愿为更可靠的结果多付费 | GPT-6.3 Astra | High |
+| [Extra Quality](plugins/codex-agent-presets/profiles/extra-quality.md) | 优先满足高难度验收要求 | GPT-6.3 Astra | Xhigh |
 
-**应用会设置默认主模型，保留你选择的推理强度。** 例如原来用 Ultra，应用 Quality 后仍保留 Ultra。未指定强度时沿用 Codex 默认值。
+**应用**会设置默认主模型并启用子代理。已有的推理强度会保留，包括 Ultra。没有设置时由 Codex 选择。
 
 <details>
 <summary>按月订阅选择</summary>
@@ -64,51 +61,54 @@ codex plugin add codex-agent-presets@codex-agent-presets
 | --- | --- |
 | Pro $500 | Quality 或 Extra Quality |
 | Pro $200 | Balance 或 Quality |
-| Pro $100 | Economy 或 Balance |
+| Pro $100 | Balance |
 | Plus $20 | 避免日常工作一直使用 Ultra |
 
 </details>
 
-## 子代理开关和并发数
+## 并发怎么生效
 
-点 **应用** 时，插件会在所选范围的 `config.toml` 中启用子代理。以首次应用 Quality 且没有自设上限为例，相关设置等价于以下内容。
+三档通常安排 **最多 9 个子代理同时工作**。如果有更多已就绪的独立任务，增派能缩短工期或补上重要缺口，主代理就可以直接增派。小任务可以完全不派。
+
+未设置上限时，应用会把以下内容写入所选范围的 `config.toml`。旧版插件仍在管理的上限也会随之更新。
 
 ```toml
 [agents]
 enabled = true
-max_concurrent_threads_per_session = 8
+max_concurrent_threads_per_session = 16
 ```
 
-- **没有自设上限**时，插件写入档位默认值。以后从 Quality 切到 Balance，上限会从 8 改到 6。
-- **已有或继承了上限**时，默认保留，包括旧键 `agents.max_threads`。要改用档位值，先勾选卡片下方的 **用档位上限替换自设并发**，再点应用。以后上限随档位调整。指定项目时只写该项目。
-- **并发上限不含主代理**。Codex 限制同时打开的子代理线程，分工指引也限制同时工作的子代理数。自设上限 4 时，Quality 也只能同时开到 4 个。上限不保证每次都派满。[Codex 子代理设置](https://learn.chatgpt.com/docs/agent-configuration/subagents#global-settings)
+**16 是可同时打开的子线程数，不含主代理。** 使用第 10 到第 16 个名额无需手动改设置。执行过程中不会反复修改配置。空闲线程也可能占用名额，客户端或项目还可能有更低的限制。[Codex 子代理设置](https://learn.chatgpt.com/docs/agent-configuration/subagents#global-settings)
 
-面板核对的是已保存的文件。已有会话可能在下一轮读取全局分工，主模型仍沿用当前选择。请在目标目录新开会话核对实际模型、角色和并发。若指引缺失，检查项目覆盖、`AGENTS.override.md` 和项目指引的总字节上限 `project_doc_max_bytes`。
+已有自设和继承的上限会保留，包括旧键 `agents.max_threads`。例如原来设为 6，最多仍为 6 个子线程。设为 20 也会保留 20。若显式设置了优先级更高的 V2 会话总数，该总数包含主代理。点 **预览改动** 可查看应用前后的配置上限及来源。
 
-## 子代理如何协作
+面板核对的是磁盘文件。若上限只来自启动参数或当前启用的 Codex 配置档，请在会话中让 Codex 用 `--keep-limit` 应用预设。请在目标目录打开新会话，确认实际模型、角色和上限。若指引缺失，检查项目覆盖、`AGENTS.override.md` 和指引长度限制 `project_doc_max_bytes`。
 
-一项工作所需的输入就绪后就可以开始。检查失败时，主代理可以请原负责人继续处理。例如，一个子代理在出错的版本上复现问题，另一个在独立副本里修复。要修改同一处内容或操作同一个界面时，同一时间只由一个代理负责。
+## 子代理怎么协作
 
-代理可以在权限范围内交换发现。来源变化后，相关负责人会复核受影响的结果。例如，数据修订后，图表和据此得出的结论都可能需要更新。合并后由一个负责人对照原始要求检查整体结果，主代理最终验收。盲审者只接收约定的材料和审查标准。
+同一交付物指定一人做整体验收。例如，分片查证时，各人交回来源、缺口和冲突，由汇总者核对跨片遗漏。多个成品共用数字时，先统一数据来源，最后再核对成品是否一致。
+
+同一文件的重叠改动或共享界面一次只交给一人。检查失败后，可交回原负责人修正，其他独立任务继续推进。盲审使用新上下文，只提供约定的材料和标准。
 
 ## 查看分工和依据
 
-在 **决策树** 中搜索任务，展开条目查看验收条件。找不到更具体的分支时，使用上一级的默认组合。**四档对照** 可只看差异，**角色分工** 说明八个角色各自负责什么。
+在 **决策树** 中搜索交付物。更细的验收条件不适用时，就用上一级的默认组合。**档位对照** 可只看差异，**角色分工** 介绍八个角色。
 
-| 工作 | Economy | Balance | Quality | Extra Quality |
-| --- | --- | --- | --- | --- |
-| 逐项复制数据 | Luna/M | Luna/H | Luna/H | Luna/H |
-| 按接口契约交付组件 | Terra/M | Terra/H | Terra/H | Terra/H |
-| 验证真实的跨组件流程 | Terra/H | Sol/M | Sol/Max | Astra/H |
-| 在终端修复环境并复跑 | Terra/H | Astra/M | Astra/M | Astra/H |
+| 验收条件 | Balance | Quality | Extra Quality |
+| --- | --- | --- | --- |
+| 能逐项核对复制的值和键 | Luna/L | Luna/H | Luna/H |
+| 局部校对并保留原意 | Terra/H | Terra/H | Terra/H |
+| 在主张已定的前提下重写文稿 | Sol/M | Sol/M | Astra/M |
+| 验证跨组件的完整流程 | Sol/X | Sol/X | Astra/H |
+| 恢复终端环境并重跑原失败检查 | Astra/M | Astra/H | Astra/H |
 
-Luna、Terra、Sol、Astra 分别指 GPT-6、6.1、6.2、6.3 对应模型。M、H、X 分别表示 Medium、High、Xhigh。
+Luna、Terra、Sol、Astra 分别指 GPT-6 Luna、GPT-6.1 Terra、GPT-6.2 Sol、GPT-6.3 Astra。L、M、H、X、Max 分别表示 Low、Medium、High、Xhigh、Max。
 
-**评测对比** 按任务展示得分、每项费用和有实测数据的平均耗时。绿点表示同一张图中没有其他组合能在得分和费用两方面都不差、且至少一项更好。费用按美元计，无法直接换算为套餐额度。
+**选型依据** 展示成绩、美元费用和可用的耗时数据。绿点表示同图中没有其他组合能在分数和费用上同时做到一项更好、另一项不差。注意各图的计费单位，API 费用不能直接换算成套餐额度。
 
-![代码迁移评测中的质量、费用和平均耗时](docs/images/benchmarks.zh-CN.png)
+![跨语言迁移的评测对照](docs/images/benchmarks.zh-CN.png)
 
-[四档完整分工](benchmarks/routing.csv) · [选型依据](EVIDENCE.zh-CN.md) · [行业评测](INDUSTRY.zh-CN.md) · [数据与复算](benchmarks/README.zh-CN.md)
+[完整分工表](benchmarks/routing.csv) · [选型方法](EVIDENCE.zh-CN.md) · [行业评测](INDUSTRY.zh-CN.md) · [数据和复算](benchmarks/README.zh-CN.md)
 
 ## 更新和撤销
 
