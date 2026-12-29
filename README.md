@@ -1,6 +1,6 @@
 # Codex Agent Presets
 
-**v0.10.0** · [简体中文](README.zh-CN.md) · [Install](#install) · [Open the console](#open-the-console) · [Update and undo](#update-and-undo) · [Changelog](CHANGELOG.md)
+**v0.11.0** · [简体中文](README.zh-CN.md) · [Install](#install) · [Open the console](#open-the-console) · [Update and undo](#update-and-undo) · [Changelog](CHANGELOG.md)
 
 Choose a primary model and a delegation preset for this device or one project. Each preset routes work by what the subagent must deliver and how the result will be checked.
 
@@ -88,7 +88,15 @@ The console reads files. If a limit comes only from a launch option or an active
 
 One owner checks the combined result. For example, agents can check separate sets of records in parallel and report sources, gaps and conflicts. The owner reconciles them across sets. For linked deliverables, agree on shared figures first and check consistency at the end.
 
-Only one writer controls a shared file or interface at a time. Agents can return failed checks to the original owner while independent work continues. Blind reviewers start with a fresh context and the agreed evidence and criteria.
+**One direct repair and recheck per assignment.** The primary can assign both steps in advance to the original owner and checker, specifying the check, permitted edits and costly tests. A peer can trigger only the step already assigned. Only one writer controls a shared file or interface at a time.
+
+1. If the check fails, the checker alerts the primary and sends the owner the version and evidence.
+2. The owner sends the revision and evidence back to the same checker. Independent work continues.
+3. The checker reports the result for that revision. The primary verifies the complete deliverable and makes the final decision.
+
+Blind reviewers start fresh and work in isolation through their first verdict. The primary coordinates anonymous reviews and blind rechecks. It also takes over if a peer cannot continue, delivery is uncertain or the recheck fails.
+
+**Roles** shows this flow. Codex uses its native tools, including `followup_task` where available for idle peers. The preset leaves Message Board and automatic wake-up settings unchanged.
 
 ## Explore routing and evidence
 

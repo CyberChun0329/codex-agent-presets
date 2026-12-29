@@ -1,5 +1,15 @@
 # Changelog / 版本记录
 
+## 0.11.0
+
+### English
+
+- Let the original owner and checker handle one repair and recheck directly with prior approval from the primary. See the flow in **Roles**.
+
+### 简体中文
+
+- 经主代理预先授权，原负责人和复核人可直接完成一轮返修和复验。流程见 **角色分工**。
+
 ## 0.10.0
 
 ### English

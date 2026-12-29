@@ -2,7 +2,7 @@
 
 [简体中文](EVIDENCE.zh-CN.md)
 
-Balance, Quality and Extra Quality share 38 cases in v0.10.0, including fallback rows and narrower conditions. Start with the deliverable and the check that determines acceptance. Apply a narrower condition when its requirements are clear. Keep interdependent decisions and checks with one owner. The routing table gives the adopted defaults. [Routing table](benchmarks/routing.csv) · [Benchmark guide](benchmarks/README.md)
+Balance, Quality and Extra Quality share 38 cases, including fallback rows and narrower conditions. Start with the deliverable and the check that determines acceptance. Apply a narrower condition when its requirements are clear. Keep interdependent decisions and checks with one owner. The routing table gives the adopted defaults. [Routing table](benchmarks/routing.csv) · [Benchmark guide](benchmarks/README.md)
 
 The December 27, 2026 snapshot compares up to 20 pairs across GPT-6 Luna, GPT-6.1 Terra, GPT-6.2 Sol and GPT-6.3 Astra. The preset defaults use 13 pairs. L, M, H and X stand for Low, Medium, High and Xhigh. Max is the highest effort in these comparisons. [Observations](benchmarks/v0.10.0/observations.csv)
 

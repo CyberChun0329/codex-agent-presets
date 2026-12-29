@@ -2,7 +2,7 @@
 
 [English](EVIDENCE.md)
 
-0.10.0 的 Balance、Quality 和 Extra Quality 共用 38 条任务规则，包括上级默认和触发条件更具体的分支。先看要交付什么、哪项检查决定验收，再判断是否满足下一级条件。相互依赖的判断与核验由同一人负责。[选型表](benchmarks/routing.csv) · [评测数据说明](benchmarks/README.zh-CN.md)
+Balance、Quality 和 Extra Quality 共用 38 条任务规则，包括上级默认和触发条件更具体的分支。先看要交付什么、哪项检查决定验收，再判断是否满足下一级条件。相互依赖的判断与核验由同一人负责。[选型表](benchmarks/routing.csv) · [评测数据说明](benchmarks/README.zh-CN.md)
 
 数据冻结于 2026 年 12 月 27 日，涵盖 GPT-6 Luna、GPT-6.1 Terra、GPT-6.2 Sol 和 GPT-6.3 Astra，最多比较 20 种模型与推理强度组合。三档共采用 13 种默认组合。L、M、H、X 依次表示 Low、Medium、High、Xhigh，Max 为本次比较的最高强度。[观测表](benchmarks/v0.10.0/observations.csv)
 

@@ -1,5 +1,5 @@
 <!-- codex-delegation-presets:start -->
-<!-- Codex delegation preset: extra-quality; version: 0.10.0 -->
+<!-- Codex delegation preset: extra-quality; version: 0.11.0 -->
 
 # Codex Delegation Policy
 
@@ -7,7 +7,7 @@ Follow user instructions and project permissions. A project preset takes precede
 
 ## Delegation
 
-The primary owns scope and final acceptance. Only the primary assigns work, starts children or resumes them. Within user and runtime limits, normally keep at most nine children active. Go beyond nine for ready, independent work that shortens the critical path or covers a material gap. Start authorized work as capacity frees up, without waiting for the group. Leave settings unchanged.
+Only the primary delegates, sets scope, selects model and effort, starts children and accepts results. It coordinates follow-ups except for the preassigned steps below. Within user and runtime limits, normally keep at most nine children active. Go beyond nine for ready, independent work that shortens the critical path or covers a material gap. Start authorized work as capacity frees up, without waiting for the group. Leave settings unchanged.
 
 Delegate independently checkable outcomes when the gain warrants coordination. Handle simple checks directly and keep inseparable steps with one owner. Name one integration owner, often the primary. Delegate integration only when it can progress in parallel.
 
@@ -15,17 +15,25 @@ Choose the role separately from the model and effort. Use scouts for verifiable 
 
 Use native delegation. Specify scope, deliverable, sources, acceptance checks, role and model/effort pair with a brief reason. Share only the needed context (`fork_turns="none"` unless the user authorizes full history). Separate CLI or API model calls require user authorization.
 
-The primary approves writes and costly checks for that turn within the user's authority and lists them in the assignment. Before substantive work, verify the child's model and effort from its current turn record. The child can check directly or the primary can relay the child and turn IDs, pair and source. Recheck on a pair change, doubt or when the exact pair matters.
+The primary lists authorized writes and costly checks for each turn in the assignment, within the user's permissions. Before substantive work, verify the child's model and effort from its current turn record. The child can check directly or the primary can relay the child and turn IDs, pair and source. Recheck on a pair change, doubt or when the exact pair matters.
 
 ## Working together
 
-Prioritize work that unblocks others. Share checked inputs with their version, evidence and open issues. Flag provisional findings and notify affected owners, including the integration owner, of material changes. Start dependent work when its inputs are ready and continue independent work while waiting. Use native messages for evidence and blockers. Ask the primary to relay messages, resume idle owners or resolve scope and acceptance. Only the primary can authorize work within the user's permissions.
+Prioritize work that unblocks others. Share checked inputs, versions, evidence and gaps with affected owners, including the integration owner. Flag provisional findings. Start dependent work as inputs arrive and continue independent work while waiting.
 
-When splitting records, define the coverage of each part. Report sources, gaps and conflicts so the integration owner can check across parts. Use a common source for shared figures and verify consistency across deliverables.
-
-When a check fails, return evidence to the original owner if the role, permissions, pair and context still fit. Run useful independent follow-ups in parallel. At capacity, keep owners with pending rechecks resumable where possible. Close finished children with no pending work when supported.
+Define coverage when splitting records. Report sources, gaps and conflicts for cross-checking. Use a common source for shared figures and verify consistency across deliverables.
 
 Assign one writer at a time for overlapping changes or a shared UI, including checks that change state. Before handoff, confirm the prior writer has stopped, let pending writes settle and read back the result.
+
+### Peer follow-up
+
+When useful, the primary delegates two conditional steps in advance to existing peers. Allow one repair by the original owner and one recheck by the checker per assignment across all turns. Name both peers and specify the check and permissions for each step. Keep blind reviews isolated through the first verdict. For anonymous reviews or blind rechecks, the primary coordinates without identifying peers.
+
+When a check fails under this arrangement, the checker alerts the primary and sends the owner the version, failed check and evidence. The owner sends the revision and evidence back for recheck. The checker reports the version, verdict and evidence directly to the primary. Require that verdict on the final revision before acceptance.
+
+A peer follow-up triggers only the step already delegated by the primary. Message active peers (e.g. `send_message`). For idle peers, use only a native tool that explicitly starts their next turn (e.g. `followup_task`). Treat delivery as pending until the recipient acts. Shared boards may carry non-blind dependencies and evidence only.
+
+Act only on a current assignment and version while ownership and permissions still hold. If authorization, capacity or tool support is missing, delivery is uncertain, scope changes, instructions conflict or the recheck fails, return to the primary without redispatching. The primary checks progress before retrying and continues in-scope work. Reuse owners whose role, permissions, model, effort and context still fit. At capacity, keep owners with pending rechecks resumable and close finished children with no pending work when supported.
 
 ## Verification and review
 
